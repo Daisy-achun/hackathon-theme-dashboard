@@ -1,0 +1,1408 @@
+[
+  {
+    "id": "pr-JaRJD6N5TORtqr2",
+    "src": "hm",
+    "title": "Co-Z",
+    "desc": "AI AirBNB",
+    "theme": "",
+    "tracks": [
+      "Beginner"
+    ],
+    "tags": [
+      "Beginner",
+      "Windsurf Challenge",
+      "Anthropic: Best Use Of Claude",
+      "YC Challenge: Challenge an Iconic YC Company with AI"
+    ]
+  },
+  {
+    "id": "pr-ILKK78CJkJOwdDU",
+    "src": "hm",
+    "title": "CoScribe",
+    "desc": "Multi-model Agentic Personalized Learning",
+    "theme": "",
+    "tracks": [
+      "Education"
+    ],
+    "tags": [
+      "Education",
+      "Fetch.ai: Bridge Intent and Action: Build AI Agents That Think, Plan, and Deliver",
+      "Voloridge Challenge",
+      "Windsurf Challenge",
+      "Wispr: Yap ur App",
+      "Rox Challenge",
+      "Anthropic: Best Use Of Claude",
+      "YC Challenge: Challenge an Iconic YC Company with AI",
+      "Cerebras: Best Use of the Cerebras API"
+    ]
+  },
+  {
+    "id": "pr-YS0HETcB4O7KCt5",
+    "src": "hm",
+    "title": "CodeBeat",
+    "desc": "CodeBeat automatically generates music that matches your code complexity, celebrates successes, and responds to your development workflow.",
+    "theme": "",
+    "tracks": [
+      "Entertainment"
+    ],
+    "tags": [
+      "Entertainment",
+      "Suno: Best Musical Hack",
+      "Warp Dev: Best Developer Tool",
+      "Wispr: Yap ur App",
+      "Tandemn Challenge"
+    ]
+  },
+  {
+    "id": "pr-ThIzKBoMYC1totq",
+    "src": "hm",
+    "title": "CodeByte",
+    "desc": "Personalized Codecademy built for your company",
+    "theme": "",
+    "tracks": [
+      "Education"
+    ],
+    "tags": [
+      "Education",
+      "Fetch.ai: Bridge Intent and Action: Build AI Agents That Think, Plan, and Deliver",
+      "Warp Dev: Best Developer Tool",
+      "EigenCloud Challenge #1: Build a Domain-Specific AI Judge",
+      "Windsurf Challenge",
+      "Rox Challenge",
+      "Anthropic: Best Use Of Claude",
+      "YC Challenge: Challenge an Iconic YC Company with AI",
+      "Interaction: Best MCP Automation"
+    ]
+  },
+  {
+    "id": "pr-0jQvowk7upoMnQo",
+    "src": "hm",
+    "title": "Cognify",
+    "desc": "Easy Learning Made Hard",
+    "theme": "",
+    "tracks": [
+      "Education"
+    ],
+    "tags": [
+      "Education",
+      "Windsurf Challenge",
+      "Anthropic: Best Use Of Claude",
+      "Cerebras: Best Use of the Cerebras API"
+    ]
+  },
+  {
+    "id": "pr-jdvjYL1O3o5NKYu",
+    "src": "hm",
+    "title": "Colmena Maps",
+    "desc": "A swarm intelligence that sweeps a region and identifies anything",
+    "theme": "",
+    "tracks": [
+      "General"
+    ],
+    "tags": [
+      "General",
+      "Fetch.ai: Bridge Intent and Action: Build AI Agents That Think, Plan, and Deliver",
+      "Windsurf Challenge",
+      "Rox Challenge",
+      "Anthropic: Best Use Of Claude",
+      "Mentra Challenge",
+      "Cerebras: Best Use of the Cerebras API"
+    ]
+  },
+  {
+    "id": "pr-dITOvNAJoPGkgPH",
+    "src": "hm",
+    "title": "Confusion Bank",
+    "desc": "Confusion Bank is a web-based study companion that transforms student–AI conversations into personalized review sessions. By analyzing where students get confused, it generates targeted practice questions aligned with course syllabi and gives instant feedback to help close knowle",
+    "theme": "",
+    "tracks": [
+      "Education"
+    ],
+    "tags": [
+      "Education",
+      "Anthropic: Best Use Of Claude",
+      "YC Challenge: Challenge an Iconic YC Company with AI"
+    ]
+  },
+  {
+    "id": "pr-O3LI9OnUEUmbCIJ",
+    "src": "hm",
+    "title": "ConnectU.ai",
+    "desc": "ConnectU.ai is a peer-to-peer social coordination network powered by General User Models (GUMs). Each user’s device observes local activity (e.g., browsing, calendar, messages), converts it into structured propositions with confidence scores, and then:\n\t•\tDiscovers overlap in int",
+    "theme": "",
+    "tracks": [
+      "Entertainment"
+    ],
+    "tags": [
+      "Entertainment",
+      "EigenCloud Challenge #1: Build a Domain-Specific AI Judge",
+      "Windsurf Challenge",
+      "Wispr: Yap ur App",
+      "Rox Challenge",
+      "Anthropic: Best Use Of Claude",
+      "Arrowstreet: Best Graph Visualization Hack"
+    ]
+  },
+  {
+    "id": "pr-CHnr3yl9EHY7C3k",
+    "src": "hm",
+    "title": "ContextFM",
+    "desc": "Turn life into a soundtrack",
+    "theme": "",
+    "tracks": [
+      "Entertainment"
+    ],
+    "tags": [
+      "Entertainment",
+      "Suno: Best Musical Hack",
+      "Anthropic: Best Use Of Claude"
+    ]
+  },
+  {
+    "id": "pr-XzepUruZPexKmDZ",
+    "src": "hm",
+    "title": "CourseMate",
+    "desc": "CourseMate learns how you learn best—it studies the style of classes you’ve done well in and transforms material from harder classes into that same style, making studying more effective.",
+    "theme": "",
+    "tracks": [
+      "Education"
+    ],
+    "tags": [
+      "Education",
+      "Rox Challenge",
+      "Anthropic: Best Use Of Claude",
+      "Infosys: Carbon-Conscious Intelligence – Building Smarter AI with a Smaller Footprint",
+      "Arrowstreet: Best Graph Visualization Hack"
+    ]
+  },
+  {
+    "id": "pr-wqxhg31g9EHAQyi",
+    "src": "hm",
+    "title": "Crescendo",
+    "desc": "Crescendo is an AR music practice tool that lets you see, play, and perfect your music in real time. Built for the Mentra Glasses (Even Realities G1), Crescendo overlays visual music cues on the lenses while listening to your performance through pitch detection.  Powered by a lig",
+    "theme": "",
+    "tracks": [
+      "Entertainment"
+    ],
+    "tags": [
+      "Entertainment",
+      "Suno: Best Musical Hack",
+      "Mentra Challenge"
+    ]
+  },
+  {
+    "id": "pr-FP0A6b6d7GQy9df",
+    "src": "hm",
+    "title": "Critter Smotting ",
+    "desc": "Crowdsourced Animal Sighting Tracker!",
+    "theme": "",
+    "tracks": [
+      "General"
+    ],
+    "tags": [
+      "General"
+    ]
+  },
+  {
+    "id": "pr-vhC3XR2a0qf9IKU",
+    "src": "hm",
+    "title": "CureConnect",
+    "desc": "Connecting patients with researchers",
+    "theme": "",
+    "tracks": [
+      "Beginner"
+    ],
+    "tags": [
+      "Beginner"
+    ]
+  },
+  {
+    "id": "pr-Y9QfiHPIfb63ZtA",
+    "src": "hm",
+    "title": "DanceOnDaGo",
+    "desc": "An entertainment app that you can take anywhere and dance on the go ",
+    "theme": "",
+    "tracks": [
+      "Entertainment"
+    ],
+    "tags": [
+      "Entertainment",
+      "Suno: Best Musical Hack",
+      "Windsurf Challenge",
+      "Anthropic: Best Use Of Claude"
+    ]
+  },
+  {
+    "id": "pr-WSQzYiv4XFF0zcX",
+    "src": "hm",
+    "title": "DashOS",
+    "desc": "DashOS is the AI operating system for the future of delivery. The invisible web that connects people, kitchens, fleets, and health. Built to ensure DoorDash doesn’t just survive but thrives as the orchestrator of global food and grocery logistics.",
+    "theme": "",
+    "tracks": [
+      "Beginner"
+    ],
+    "tags": [
+      "Beginner",
+      "Anthropic: Best Use Of Claude",
+      "YC Challenge: Challenge an Iconic YC Company with AI"
+    ]
+  },
+  {
+    "id": "pr-6GKnkeD8BXT8gzv",
+    "src": "hm",
+    "title": "Datagent",
+    "desc": "A no‑code, drag‑and‑drop data platform that creates project‑specific AI agents to turn messy financial data into clean, shareable insights.",
+    "theme": "",
+    "tracks": [
+      "General"
+    ],
+    "tags": [
+      "General",
+      "Fetch.ai: Bridge Intent and Action: Build AI Agents That Think, Plan, and Deliver",
+      "Warp: Best Financial Visualization Agent",
+      "Warp Dev: Best Developer Tool",
+      "Windsurf Challenge",
+      "Tandemn Challenge",
+      "Rox Challenge",
+      "Anthropic: Best Use Of Claude"
+    ]
+  },
+  {
+    "id": "pr-PXmo0QCzJUi4XQk",
+    "src": "hm",
+    "title": "DealFlow: An AI VC Tool ",
+    "desc": "Predict the next interaction of companies!",
+    "theme": "",
+    "tracks": [
+      "Education"
+    ],
+    "tags": [
+      "Education",
+      "Fetch.ai: Bridge Intent and Action: Build AI Agents That Think, Plan, and Deliver",
+      "Warp: Best Financial Visualization Agent",
+      "Voloridge Challenge",
+      "Windsurf Challenge",
+      "Tandemn Challenge",
+      "Rox Challenge",
+      "Anthropic: Best Use Of Claude",
+      "YC Challenge: Challenge an Iconic YC Company with AI",
+      "Infosys: Carbon-Conscious Intelligence – Building Smarter AI with a Smaller Footprint",
+      "Interaction: Best MCP Automation",
+      "Extraordinary: Deep Research Challenge",
+      "Arrowstreet: Best Graph Visualization Hack",
+      "Cerebras: Best Use of the Cerebras API",
+      "Modal Challenge"
+    ]
+  },
+  {
+    "id": "pr-R15fLgp6BDgt9zP",
+    "src": "hm",
+    "title": "DeepInsure",
+    "desc": "http://deepinsure.me/",
+    "theme": "",
+    "tracks": [
+      "Healthcare"
+    ],
+    "tags": [
+      "Healthcare",
+      "Voloridge Challenge",
+      "EigenCloud Challenge #1: Build a Domain-Specific AI Judge",
+      "Windsurf Challenge",
+      "Anthropic: Best Use Of Claude",
+      "Extraordinary: Deep Research Challenge",
+      "Modal Challenge"
+    ]
+  },
+  {
+    "id": "pr-Xysv1h2aLHa1rwC",
+    "src": "hm",
+    "title": "Defense Startup",
+    "desc": "",
+    "theme": "",
+    "tracks": [
+      "NO TRACK"
+    ],
+    "tags": []
+  },
+  {
+    "id": "pr-dMruBwMPCPiE64k",
+    "src": "hm",
+    "title": "DeskPet",
+    "desc": "Productivity for Procrastinators",
+    "theme": "",
+    "tracks": [
+      "Beginner"
+    ],
+    "tags": [
+      "Beginner"
+    ]
+  },
+  {
+    "id": "pr-Vu0jSTiLY0tk0tp",
+    "src": "hm",
+    "title": "Dexter",
+    "desc": "Dual expression tracking & environment reconstruction!",
+    "theme": "",
+    "tracks": [
+      "Entertainment"
+    ],
+    "tags": [
+      "Entertainment",
+      "Mentra Challenge"
+    ]
+  },
+  {
+    "id": "pr-eQuJkDGABOr8zxe",
+    "src": "hm",
+    "title": "Diagonalize",
+    "desc": "A privacy-preserving, verifiable alternative to OAuth built on EigenCloud",
+    "theme": "",
+    "tracks": [
+      "Healthcare"
+    ],
+    "tags": [
+      "Healthcare",
+      "EigenCloud Challenge #2 - Build an Autonomous AI Agent or Private Verifiable App"
+    ]
+  },
+  {
+    "id": "pr-NKzlIj6OsvoppVA",
+    "src": "hm",
+    "title": "Dill",
+    "desc": "DILL is an AI-powered agent that transforms any PDF into a polished presentation-ready slide deck in under a minute, intelligently structuring content, maintaining formatting, and producing professional-looking slides, saving time and letting users focus on delivering their messa",
+    "theme": "",
+    "tracks": [
+      "Education"
+    ],
+    "tags": [
+      "Education",
+      "Windsurf Challenge",
+      "Wispr: Yap ur App",
+      "Lica Challenge",
+      "Rox Challenge"
+    ]
+  },
+  {
+    "id": "pr-ivUH6zofGV7n3Qv",
+    "src": "hm",
+    "title": "Distributed Log Analyzer",
+    "desc": "",
+    "theme": "",
+    "tracks": [
+      "NO TRACK"
+    ],
+    "tags": []
+  },
+  {
+    "id": "pr-j4aWVyKPkNUlyix",
+    "src": "hm",
+    "title": "Easel",
+    "desc": "",
+    "theme": "",
+    "tracks": [
+      "Education"
+    ],
+    "tags": [
+      "Education",
+      "Mentra Challenge"
+    ]
+  },
+  {
+    "id": "pr-Oq1tJXThdLJbz3A",
+    "src": "hm",
+    "title": "Easy Key-Z",
+    "desc": "Our project was inspired by a close family friend with nonverbal autism and impaired fine motor skills, for whom tablets, keyboards, and sign language weren’t practical options. Existing assistive solutions proved either too rigid or inaccessible, and his experience revealed a la",
+    "theme": "",
+    "tracks": [
+      "Education"
+    ],
+    "tags": [
+      "Education",
+      "Fetch.ai: Bridge Intent and Action: Build AI Agents That Think, Plan, and Deliver",
+      "Windsurf Challenge",
+      "Cerebras: Best Use of the Cerebras API"
+    ]
+  },
+  {
+    "id": "pr-875cyq6ddQMrzK0",
+    "src": "hm",
+    "title": "Echo",
+    "desc": "Digitilize Spaces, Humanly",
+    "theme": "",
+    "tracks": [
+      "General"
+    ],
+    "tags": [
+      "General",
+      "Anthropic: Best Use Of Claude",
+      "Mentra Challenge",
+      "Modal Challenge"
+    ]
+  },
+  {
+    "id": "pr-aUPH3CDYxS3NMyK",
+    "src": "hm",
+    "title": "EcoAI",
+    "desc": "EcoAI is a drop-in SDK and interactive prompt studio that makes AI usage sustainable without sacrificing quality. It continuously monitors, optimizes, and transparently reports the carbon impact of LLM workflows.  Our system doesn’t just use rules—it leverages machine learning al",
+    "theme": "",
+    "tracks": [
+      "Sustainability"
+    ],
+    "tags": [
+      "Sustainability",
+      "Infosys: Carbon-Conscious Intelligence – Building Smarter AI with a Smaller Footprint"
+    ]
+  },
+  {
+    "id": "pr-40hIP4VB66RNZbP",
+    "src": "hm",
+    "title": "EcoGen",
+    "desc": "The rapid growth of generative AI has driven a surge in electricity demand from data centers, raising concerns about its carbon footprint. This project addresses that challenge by creating a platform that measures and reduces the emissions associated with LLM usage.  The system e",
+    "theme": "",
+    "tracks": [
+      "Sustainability"
+    ],
+    "tags": [
+      "Sustainability",
+      "Infosys: Carbon-Conscious Intelligence – Building Smarter AI with a Smaller Footprint"
+    ]
+  },
+  {
+    "id": "pr-gxdhLfJhqADLhrg",
+    "src": "hm",
+    "title": "EcoPrompt",
+    "desc": "A lightweight browser extension that estimates CO₂ per AI prompt in real time and trims token waste. It converts watt-hours into relatable analogies, so people keep efficiency top-of-mind without losing quality.",
+    "theme": "",
+    "tracks": [
+      "Sustainability"
+    ],
+    "tags": [
+      "Sustainability",
+      "Warp Dev: Best Developer Tool",
+      "Infosys: Carbon-Conscious Intelligence – Building Smarter AI with a Smaller Footprint"
+    ]
+  },
+  {
+    "id": "pr-dgx14eQk0OYEyCC",
+    "src": "hm",
+    "title": "EcoTrack",
+    "desc": "EcoTrack is an app that helps users track the carbon footprint of their purchases and earn rewards for sustainable choices. As users accumulate eco points, they can unlock milestones in a virtual garden, like planting and growing digital plants, making sustainability feel tangibl",
+    "theme": "",
+    "tracks": [
+      "Sustainability"
+    ],
+    "tags": [
+      "Sustainability",
+      "Knot: Build a product using Knot's TransactionLink product"
+    ]
+  },
+  {
+    "id": "pr-zMyEg0WkBkHrODn",
+    "src": "hm",
+    "title": "Eden - AI Sustainability Tool",
+    "desc": " Eden is a Chrome extension for claude.ai that monitors user’s AI conversations and analyzes the environmental impact, shares better prompt engineering practices, and encourages users to think about AI sustainability. ",
+    "theme": "",
+    "tracks": [
+      "Sustainability"
+    ],
+    "tags": [
+      "Sustainability",
+      "Anthropic: Best Use Of Claude",
+      "Infosys: Carbon-Conscious Intelligence – Building Smarter AI with a Smaller Footprint"
+    ]
+  },
+  {
+    "id": "pr-pqAiWCVQmeO9sXw",
+    "src": "hm",
+    "title": "EduGraph: Interactive Graphs For Helping Students Navigate Video Lectures",
+    "desc": "It takes unstructured video data (Professor Lectures, Informational Videos such as Crash Course), and contextualizes it into your previous educational knowledge base (i.e. the previous lectures in your course and your degree path). Then it creates a multilayered graph of the conc",
+    "theme": "",
+    "tracks": [
+      "Education"
+    ],
+    "tags": [
+      "Education",
+      "Arrowstreet: Best Graph Visualization Hack"
+    ]
+  },
+  {
+    "id": "pr-O7QvVPIOCJoQaKb",
+    "src": "hm",
+    "title": "Eixam",
+    "desc": "Eixam lets you share computing power with friends—sustainable, distributed, and connected like a hive.",
+    "theme": "",
+    "tracks": [
+      "Sustainability"
+    ],
+    "tags": [
+      "Sustainability",
+      "Warp Dev: Best Developer Tool",
+      "Tandemn Challenge"
+    ]
+  },
+  {
+    "id": "pr-6EzQDOH6jizLuYo",
+    "src": "hm",
+    "title": "EnergyLens",
+    "desc": "Power Grid Visualization and Simulation",
+    "theme": "",
+    "tracks": [
+      "Sustainability"
+    ],
+    "tags": [
+      "Sustainability",
+      "Arrowstreet: Best Graph Visualization Hack"
+    ]
+  },
+  {
+    "id": "pr-0PrHtebAXNd25NF",
+    "src": "hm",
+    "title": "EquiCare",
+    "desc": "EquiCare is an AI-powered platform that detects and addresses bias in real time during doctor-patient conversations. By analyzing communication, clinical thoroughness, and patient validation, it transforms hidden inequities into actionable insights.",
+    "theme": "",
+    "tracks": [
+      "Healthcare"
+    ],
+    "tags": [
+      "Healthcare",
+      "Windsurf Challenge",
+      "Wispr: Yap ur App",
+      "Anthropic: Best Use Of Claude"
+    ]
+  },
+  {
+    "id": "pr-l4taViAVDk3ZmWH",
+    "src": "hm",
+    "title": "Evergreen",
+    "desc": "helpfully attaches attachments to your gmail emails for you if you forget",
+    "theme": "",
+    "tracks": [
+      "Healthcare"
+    ],
+    "tags": [
+      "Healthcare",
+      "Anthropic: Best Use Of Claude"
+    ]
+  },
+  {
+    "id": "pr-187YD0WTK9myJ0h",
+    "src": "hm",
+    "title": "FiARe",
+    "desc": "Smart firefighter helmet and interface",
+    "theme": "",
+    "tracks": [
+      "General"
+    ],
+    "tags": [
+      "General",
+      "Mentra Challenge"
+    ]
+  },
+  {
+    "id": "pr-bu7OKFKooszpndu",
+    "src": "hm",
+    "title": "FinHog",
+    "desc": "Better PostHog: Insights Made Simple,  Visuals Made Automatic.",
+    "theme": "",
+    "tracks": [
+      "General"
+    ],
+    "tags": [
+      "General",
+      "Warp: Best Financial Visualization Agent",
+      "Warp Dev: Best Developer Tool",
+      "EigenCloud Challenge #1: Build a Domain-Specific AI Judge",
+      "Windsurf Challenge",
+      "Anthropic: Best Use Of Claude",
+      "YC Challenge: Challenge an Iconic YC Company with AI"
+    ]
+  },
+  {
+    "id": "pr-E4RhKAkMVINPuXb",
+    "src": "hm",
+    "title": "FlashStudy",
+    "desc": "Convert your notes into flashcards!",
+    "theme": "",
+    "tracks": [
+      "Beginner"
+    ],
+    "tags": [
+      "Beginner",
+      "Anthropic: Best Use Of Claude"
+    ]
+  },
+  {
+    "id": "pr-OJA0Nf2yDtCXwE7",
+    "src": "hm",
+    "title": "Flashback 🧠 📸",
+    "desc": "Social networks without screens, using smart glasses to automatically capture your favorite memories with the people that you care about.",
+    "theme": "",
+    "tracks": [
+      "Entertainment"
+    ],
+    "tags": [
+      "Entertainment",
+      "Wispr: Yap ur App",
+      "Rox Challenge",
+      "Anthropic: Best Use Of Claude",
+      "YC Challenge: Challenge an Iconic YC Company with AI",
+      "Interaction: Best MCP Automation",
+      "Mentra Challenge",
+      "Arrowstreet: Best Graph Visualization Hack",
+      "Cerebras: Best Use of the Cerebras API",
+      "Modal Challenge"
+    ]
+  },
+  {
+    "id": "pr-U7or7RMmVAupMgS",
+    "src": "hm",
+    "title": "FoodWell",
+    "desc": "The Solution to Meal-Planning",
+    "theme": "",
+    "tracks": [
+      "Sustainability"
+    ],
+    "tags": [
+      "Sustainability",
+      "Windsurf Challenge",
+      "Anthropic: Best Use Of Claude",
+      "YC Challenge: Challenge an Iconic YC Company with AI",
+      "EigenCloud Challenge #2 - Build an Autonomous AI Agent or Private Verifiable App"
+    ]
+  },
+  {
+    "id": "pr-IVX9bWAaP4Uff9D",
+    "src": "hm",
+    "title": "Foodie",
+    "desc": "We want to streamline the process of discovering and creating food for our users. Based on the users’ characteristics, our app generates a specialized meal plan over the course of a week and a shopping list optimized by the location of the user. The app collects users’ habits to ",
+    "theme": "",
+    "tracks": [
+      "Beginner"
+    ],
+    "tags": [
+      "Beginner"
+    ]
+  },
+  {
+    "id": "pr-SqFKhMA6ie2acPJ",
+    "src": "hm",
+    "title": "Foodly",
+    "desc": "Re-imagining the way you interact with food",
+    "theme": "",
+    "tracks": [
+      "Entertainment"
+    ],
+    "tags": [
+      "Entertainment",
+      "Windsurf Challenge",
+      "Rox Challenge",
+      "Anthropic: Best Use Of Claude",
+      "YC Challenge: Challenge an Iconic YC Company with AI"
+    ]
+  },
+  {
+    "id": "pr-eueVu142AwsQZ6S",
+    "src": "hm",
+    "title": "Fortify",
+    "desc": "automated security testing",
+    "theme": "",
+    "tracks": [
+      "Education"
+    ],
+    "tags": [
+      "Education",
+      "Warp Dev: Best Developer Tool",
+      "EigenCloud Challenge #1: Build a Domain-Specific AI Judge"
+    ]
+  },
+  {
+    "id": "pr-I0yG3RE2FOCHCoQ",
+    "src": "hm",
+    "title": "Fovea",
+    "desc": "AI-powered eye tracking for focus improvement",
+    "theme": "",
+    "tracks": [
+      "Education"
+    ],
+    "tags": [
+      "Education",
+      "Windsurf Challenge",
+      "Anthropic: Best Use Of Claude"
+    ]
+  },
+  {
+    "id": "pr-aIJzu6WNwHfE22h",
+    "src": "hm",
+    "title": "GapLess",
+    "desc": "Upload anything and get matched with unique jobs you haven’t considered yet",
+    "theme": "",
+    "tracks": [
+      "Beginner"
+    ],
+    "tags": [
+      "Beginner",
+      "Anthropic: Best Use Of Claude"
+    ]
+  },
+  {
+    "id": "pr-dqeFXXkjOaX6ACS",
+    "src": "hm",
+    "title": "GesteDJ",
+    "desc": "GesteDJ turns your Mac’s camera into a DJ controller—wave, pinch, and twist to mix, filter, and fade with no hardware and party-ready latency. It’s blazingly quick to set up and ridiculously fun to use.",
+    "theme": "",
+    "tracks": [
+      "Entertainment"
+    ],
+    "tags": [
+      "Entertainment",
+      "Suno: Best Musical Hack"
+    ]
+  },
+  {
+    "id": "pr-JcENgwbupgnDIQz",
+    "src": "hm",
+    "title": "Get It Together!",
+    "desc": "A click-based game with original graphics and music.",
+    "theme": "",
+    "tracks": [
+      "Entertainment"
+    ],
+    "tags": [
+      "Entertainment",
+      "Suno: Best Musical Hack"
+    ]
+  },
+  {
+    "id": "pr-NeSgwfwODT8D4LJ",
+    "src": "hm",
+    "title": "GhostWriter",
+    "desc": "Ghostwriter allows users to write inline AI prompts into their writing documents, which are then evaluated and re-embedded into the text seamlessly. However, our API uses a decision tree to use less costly non-AI tools (etc. calculators, public databases) whenever possible for th",
+    "theme": "",
+    "tracks": [
+      "Education"
+    ],
+    "tags": [
+      "Education",
+      "Windsurf Challenge",
+      "Anthropic: Best Use Of Claude",
+      "Infosys: Carbon-Conscious Intelligence – Building Smarter AI with a Smaller Footprint"
+    ]
+  },
+  {
+    "id": "pr-pSBXgNUnjDapBbr",
+    "src": "hm",
+    "title": "GlobeChef",
+    "desc": "The Cooking Community",
+    "theme": "",
+    "tracks": [
+      "Beginner"
+    ],
+    "tags": [
+      "Beginner"
+    ]
+  },
+  {
+    "id": "pr-VIbPQF9337CBO2G",
+    "src": "hm",
+    "title": "Grant Access",
+    "desc": "A web-based application were philanthropists, companies and institutions can help equitably fund and give grants to Title I schools around the nation that are severely udnerfunded. ",
+    "theme": "",
+    "tracks": [
+      "Beginner"
+    ],
+    "tags": [
+      "Beginner"
+    ]
+  },
+  {
+    "id": "pr-2puYSfj6k1KnaR6",
+    "src": "hm",
+    "title": "Green Roast",
+    "desc": "Carbon Footprint Roaster for AI Prompts",
+    "theme": "",
+    "tracks": [
+      "Entertainment"
+    ],
+    "tags": [
+      "Entertainment",
+      "Suno: Best Musical Hack",
+      "Anthropic: Best Use Of Claude",
+      "Infosys: Carbon-Conscious Intelligence – Building Smarter AI with a Smaller Footprint"
+    ]
+  },
+  {
+    "id": "pr-swrYJKHzQOIQleK",
+    "src": "hm",
+    "title": "GreenMindAi",
+    "desc": "Tiered AI system that routes queries through different models based on complexity, efficiency, and carbon footprint",
+    "theme": "",
+    "tracks": [
+      "Beginner"
+    ],
+    "tags": [
+      "Beginner",
+      "Fetch.ai: Bridge Intent and Action: Build AI Agents That Think, Plan, and Deliver",
+      "Anthropic: Best Use Of Claude",
+      "Infosys: Carbon-Conscious Intelligence – Building Smarter AI with a Smaller Footprint",
+      "Interaction: Best MCP Automation"
+    ]
+  },
+  {
+    "id": "pr-RA0yZ7ZalUJcNIz",
+    "src": "hm",
+    "title": "GreenPlanner",
+    "desc": "A climate-conscious urban planning tool",
+    "theme": "",
+    "tracks": [
+      "Beginner"
+    ],
+    "tags": [
+      "Beginner",
+      "Arrowstreet: Best Graph Visualization Hack"
+    ]
+  },
+  {
+    "id": "pr-ukSPHAz1aeQBlba",
+    "src": "hm",
+    "title": "Greener",
+    "desc": "Greener helps farmers maximize yield while reducing waste and carbon impact.",
+    "theme": "",
+    "tracks": [
+      "Sustainability"
+    ],
+    "tags": [
+      "Sustainability",
+      "Anthropic: Best Use Of Claude"
+    ]
+  },
+  {
+    "id": "pr-P9HV1cs9ba55Rqm",
+    "src": "hm",
+    "title": "Greener",
+    "desc": "Your carbon footprint assistant providing actionable sustainability insights on every purchase.",
+    "theme": "",
+    "tracks": [
+      "Sustainability"
+    ],
+    "tags": [
+      "Sustainability",
+      "Knot: Build a product using Knot's TransactionLink product"
+    ]
+  },
+  {
+    "id": "pr-yxbFS9V1rMmONN1",
+    "src": "hm",
+    "title": "Griddy",
+    "desc": "It orchestrates a power grid with an algorithm we designed (using multi integer linear programming) in a far more efficient manner than the existing US power grid while also being highly economically incentivizing for any private or public infra developers to actually implement. ",
+    "theme": "",
+    "tracks": [
+      "Sustainability"
+    ],
+    "tags": [
+      "Sustainability",
+      "Infosys: Carbon-Conscious Intelligence – Building Smarter AI with a Smaller Footprint",
+      "Cerebras: Best Use of the Cerebras API"
+    ]
+  },
+  {
+    "id": "pr-dYGinHuPUC6fHn3",
+    "src": "hm",
+    "title": "HAL 3000 - Complete Agent Autonomy",
+    "desc": "An agent that has access to every digital tool a human does by having complete control and access of desktop and mobile environments.",
+    "theme": "",
+    "tracks": [
+      "General"
+    ],
+    "tags": [
+      "General",
+      "Windsurf Challenge",
+      "Anthropic: Best Use Of Claude",
+      "YC Challenge: Challenge an Iconic YC Company with AI",
+      "Cerebras: Best Use of the Cerebras API"
+    ]
+  },
+  {
+    "id": "pr-dyck8YKayVrTzMp",
+    "src": "hm",
+    "title": "Hack My Heart",
+    "desc": "Bringing reliable healthcare to your fingertips!",
+    "theme": "",
+    "tracks": [
+      "Beginner"
+    ],
+    "tags": [
+      "Beginner"
+    ]
+  },
+  {
+    "id": "pr-ciHyr5DtOJx3TFm",
+    "src": "hm",
+    "title": "Hackopoly",
+    "desc": "For When Your Recursion Ends, But Your Exams Don't.",
+    "theme": "",
+    "tracks": [
+      "Education"
+    ],
+    "tags": [
+      "Education",
+      "Warp Dev: Best Developer Tool"
+    ]
+  },
+  {
+    "id": "pr-2o4g4hnRaGRpzI1",
+    "src": "hm",
+    "title": "HakiPay",
+    "desc": "HakiPay is a platform built on the belief that transparency is the first step toward justice. We collect anonymous wage data from workers across Tanzania and compare it to fair market standards, helping individuals understand their true earning potential. By shedding light on pay",
+    "theme": "",
+    "tracks": [
+      "Beginner"
+    ],
+    "tags": [
+      "Beginner"
+    ]
+  },
+  {
+    "id": "pr-6fcgRgjQ61N8qUC",
+    "src": "hm",
+    "title": "Heaven's Kitchen ",
+    "desc": "Never cooked before? No worries, our app uses your dietary restrictions and cuisine preferences to find the most savory recipes. With our AI Chef Assistant that helps with any recipe,  you'll be able to cook anything!",
+    "theme": "",
+    "tracks": [
+      "Education"
+    ],
+    "tags": [
+      "Education",
+      "Fetch.ai: Bridge Intent and Action: Build AI Agents That Think, Plan, and Deliver",
+      "Wispr: Yap ur App",
+      "Anthropic: Best Use Of Claude",
+      "YC Challenge: Challenge an Iconic YC Company with AI",
+      "Mentra Challenge",
+      "Cerebras: Best Use of the Cerebras API"
+    ]
+  },
+  {
+    "id": "pr-QfWHSuEpPC32cJn",
+    "src": "hm",
+    "title": "HumanCLI",
+    "desc": "This project is an early step toward coding purely in natural language. Instead of writing or seeing code, users describe changes in plain English, which are then translated into executable code. The prototype proves the core idea: natural language edits that sync directly with u",
+    "theme": "",
+    "tracks": [
+      "Education"
+    ],
+    "tags": [
+      "Education",
+      "Warp Dev: Best Developer Tool",
+      "EigenCloud Challenge #1: Build a Domain-Specific AI Judge",
+      "Rox Challenge",
+      "Anthropic: Best Use Of Claude",
+      "YC Challenge: Challenge an Iconic YC Company with AI"
+    ]
+  },
+  {
+    "id": "pr-x7EFTLYa86IVKvY",
+    "src": "hm",
+    "title": "Hyperfeed",
+    "desc": "Hyperfeed is an agent-based product that takes in large amounts of photos and videos and uses them alongside user prompts to generate social media content.",
+    "theme": "",
+    "tracks": [
+      "Beginner"
+    ],
+    "tags": [
+      "Beginner",
+      "Fetch.ai: Bridge Intent and Action: Build AI Agents That Think, Plan, and Deliver",
+      "Windsurf Challenge",
+      "Anthropic: Best Use Of Claude"
+    ]
+  },
+  {
+    "id": "pr-Pn0Bp4TLje1DsKC",
+    "src": "hm",
+    "title": "Infinicare",
+    "desc": "Bettering patient outcomes through efficient patient discharge",
+    "theme": "",
+    "tracks": [
+      "Healthcare"
+    ],
+    "tags": [
+      "Healthcare",
+      "EigenCloud Challenge #1: Build a Domain-Specific AI Judge",
+      "Windsurf Challenge",
+      "Rox Challenge",
+      "Anthropic: Best Use Of Claude",
+      "Cerebras: Best Use of the Cerebras API",
+      "Modal Challenge"
+    ]
+  },
+  {
+    "id": "pr-Fj3tLgOo4hAdWHj",
+    "src": "hm",
+    "title": "Insomnia Coach",
+    "desc": "Insomnia Platform is an AI-powered sleep optimization system that combines wearable device data, machine learning analysis, and personalized music generation to improve sleep quality. The platform collects sleep data from Apple Watch via HealthKit, analyzes it using OpenAI's adva",
+    "theme": "",
+    "tracks": [
+      "Healthcare"
+    ],
+    "tags": [
+      "Healthcare",
+      "Suno: Best Musical Hack"
+    ]
+  },
+  {
+    "id": "pr-8373mBsHsSsNXqh",
+    "src": "hm",
+    "title": "Instafood",
+    "desc": "Instafood is a better version of Instacart ",
+    "theme": "",
+    "tracks": [
+      "Entertainment"
+    ],
+    "tags": [
+      "Entertainment",
+      "YC Challenge: Challenge an Iconic YC Company with AI"
+    ]
+  },
+  {
+    "id": "pr-HeB5G4QaTFrE6Aa",
+    "src": "hm",
+    "title": "Intel-ReAI: Keeping Integrity while Maintaining Intelligence",
+    "desc": "Our project reimagines Reddit as if born in 2025 with AI at its core, prioritizing human-centered discussion in today's AI-dominated age.",
+    "theme": "",
+    "tracks": [
+      "Beginner"
+    ],
+    "tags": [
+      "Beginner",
+      "Anthropic: Best Use Of Claude",
+      "YC Challenge: Challenge an Iconic YC Company with AI"
+    ]
+  },
+  {
+    "id": "pr-W2yhzpRNePijtHC",
+    "src": "hm",
+    "title": "Jarvis",
+    "desc": "Smart AI Assistant in your Glasses",
+    "theme": "",
+    "tracks": [
+      "Entertainment"
+    ],
+    "tags": [
+      "Entertainment",
+      "Suno: Best Musical Hack",
+      "Voloridge Challenge",
+      "Knot: Build a product using Knot's TransactionLink product",
+      "Windsurf Challenge",
+      "Rox Challenge",
+      "Anthropic: Best Use Of Claude",
+      "Mentra Challenge",
+      "Cerebras: Best Use of the Cerebras API"
+    ]
+  },
+  {
+    "id": "pr-4reXhItgmOkWZeX",
+    "src": "hm",
+    "title": "Jolt",
+    "desc": "Jolt enables Poke to be your one stop health coach!",
+    "theme": "",
+    "tracks": [
+      "Healthcare"
+    ],
+    "tags": [
+      "Healthcare",
+      "Interaction: Best MCP Automation"
+    ]
+  },
+  {
+    "id": "pr-JOMRSFq1CtxmTOU",
+    "src": "hm",
+    "title": "Jova",
+    "desc": "Our platform transforms how teams work together by combining messaging, file storage, and AI agents into one intelligent workspace.",
+    "theme": "",
+    "tracks": [
+      "Education"
+    ],
+    "tags": [
+      "Education",
+      "Wispr: Yap ur App",
+      "YC Challenge: Challenge an Iconic YC Company with AI",
+      "Infosys: Carbon-Conscious Intelligence – Building Smarter AI with a Smaller Footprint"
+    ]
+  },
+  {
+    "id": "pr-6rYRz5Kb3T3mREj",
+    "src": "hm",
+    "title": "KaraokeHelper",
+    "desc": "",
+    "theme": "",
+    "tracks": [
+      "Beginner"
+    ],
+    "tags": [
+      "Beginner",
+      "Suno: Best Musical Hack"
+    ]
+  },
+  {
+    "id": "pr-yBQ8DMNZxx6Pgqq",
+    "src": "hm",
+    "title": "Kava",
+    "desc": "Kava is an AI claims agent that helps wildfire-affected renters and homeowners quickly prepare complete, trustworthy insurance claims. It guides users through three simple steps—uploading documents, checking for missing items, and downloading a ready-to-submit claim packet. Using",
+    "theme": "",
+    "tracks": [
+      "Education"
+    ],
+    "tags": [
+      "Education",
+      "Fetch.ai: Bridge Intent and Action: Build AI Agents That Think, Plan, and Deliver",
+      "EigenCloud Challenge #1: Build a Domain-Specific AI Judge",
+      "Knot: Build a product using Knot's TransactionLink product",
+      "Windsurf Challenge",
+      "Anthropic: Best Use Of Claude",
+      "YC Challenge: Challenge an Iconic YC Company with AI",
+      "EigenCloud Challenge #2 - Build an Autonomous AI Agent or Private Verifiable App"
+    ]
+  },
+  {
+    "id": "pr-E8U1eFhTR56QxBS",
+    "src": "hm",
+    "title": "Keel",
+    "desc": "",
+    "theme": "",
+    "tracks": [
+      "General"
+    ],
+    "tags": [
+      "General"
+    ]
+  },
+  {
+    "id": "pr-xTl1bbmHcgOyhrf",
+    "src": "hm",
+    "title": "Kikai",
+    "desc": "Kikai is Japanese for opportunity and machine. We chose this name to emphasize how Artificial Intelligence provides and creates new opportunities to learn. With Kikai we want to provide users the flexibility to learn their target language at their own pace while giving them the t",
+    "theme": "",
+    "tracks": [
+      "Education"
+    ],
+    "tags": [
+      "Education",
+      "YC Challenge: Challenge an Iconic YC Company with AI"
+    ]
+  },
+  {
+    "id": "pr-QAQrIC8FjxmhsRm",
+    "src": "hm",
+    "title": "Knowledge Knockout",
+    "desc": "Beginner Track",
+    "theme": "",
+    "tracks": [
+      "Beginner"
+    ],
+    "tags": [
+      "Beginner"
+    ]
+  },
+  {
+    "id": "pr-ER3R53m1LoBewB3",
+    "src": "hm",
+    "title": "KnowledgeKnots",
+    "desc": "Mind Mapping, digitalized! Tell us what topic you want to untangle, and KnowledgeKnots will take care of the rest.",
+    "theme": "",
+    "tracks": [
+      "General"
+    ],
+    "tags": [
+      "General",
+      "Anthropic: Best Use Of Claude",
+      "Arrowstreet: Best Graph Visualization Hack"
+    ]
+  },
+  {
+    "id": "pr-JBIWOqC6lLxmDeE",
+    "src": "hm",
+    "title": "Koppy",
+    "desc": "",
+    "theme": "",
+    "tracks": [
+      "NO TRACK"
+    ],
+    "tags": []
+  },
+  {
+    "id": "pr-r5yH0WkTzzuHnXt",
+    "src": "hm",
+    "title": "LaTalk",
+    "desc": "Speech to LaTeX.",
+    "theme": "",
+    "tracks": [
+      "Education"
+    ],
+    "tags": [
+      "Education",
+      "Wispr: Yap ur App",
+      "Anthropic: Best Use Of Claude",
+      "Mentra Challenge",
+      "Cerebras: Best Use of the Cerebras API"
+    ]
+  },
+  {
+    "id": "pr-fzteGC9u6RNvoJh",
+    "src": "hm",
+    "title": "Labyrinth",
+    "desc": "visual research organizer",
+    "theme": "",
+    "tracks": [
+      "Education"
+    ],
+    "tags": [
+      "Education",
+      "Windsurf Challenge",
+      "Anthropic: Best Use Of Claude"
+    ]
+  },
+  {
+    "id": "pr-DgPLfdou82kZKLn",
+    "src": "hm",
+    "title": "LeClash",
+    "desc": "Challenge your friends to a duel",
+    "theme": "",
+    "tracks": [
+      "Entertainment"
+    ],
+    "tags": [
+      "Entertainment",
+      "Anthropic: Best Use Of Claude",
+      "Mentra Challenge"
+    ]
+  },
+  {
+    "id": "pr-ZpqaleOWJA8NfUC",
+    "src": "hm",
+    "title": "Lexipic",
+    "desc": "Lexipic is a mobile language-learning app built with Expo Go that transforms the world around you into your classroom. By pointing your phone’s camera at objects, the app recognizes them in real time and quizzes you on their names in the language you’re learning. Lexipic bridges ",
+    "theme": "",
+    "tracks": [
+      "Education"
+    ],
+    "tags": [
+      "Education",
+      "Anthropic: Best Use Of Claude",
+      "YC Challenge: Challenge an Iconic YC Company with AI"
+    ]
+  },
+  {
+    "id": "pr-eFUUa3tu9oudq2v",
+    "src": "hm",
+    "title": "Liora",
+    "desc": "Liora is a healthcare web app designed to bridge the health literacy gap by simplifying complex medical information into clear, accessible language. Built with compliance, security, and accessibility in mind, it empowers patients to better understand their health while supporting",
+    "theme": "",
+    "tracks": [
+      "Beginner"
+    ],
+    "tags": [
+      "Beginner"
+    ]
+  },
+  {
+    "id": "pr-qcC3r8EfD6sTE80",
+    "src": "hm",
+    "title": "LociLearningMethod",
+    "desc": "An interactive 3d virtual library that mirrors the memory technique \"Method of Loci\"",
+    "theme": "",
+    "tracks": [
+      "Education"
+    ],
+    "tags": [
+      "Education",
+      "Windsurf Challenge",
+      "Anthropic: Best Use Of Claude"
+    ]
+  },
+  {
+    "id": "pr-ZUYI8fPrXOX1wYs",
+    "src": "hm",
+    "title": "Lock-In",
+    "desc": "Lock-In Focus is an AI-powered study platform that creates distraction-free study sessions with intelligent assistance. It features a fullscreen PDF viewer for study materials, an AI study buddy that understands your content and provides contextual help, focus tracking with viola",
+    "theme": "",
+    "tracks": [
+      "Beginner"
+    ],
+    "tags": [
+      "Beginner",
+      "Cerebras: Best Use of the Cerebras API"
+    ]
+  },
+  {
+    "id": "pr-2ndTBrvXZaNxKTn",
+    "src": "hm",
+    "title": "LogInsight",
+    "desc": "LogInsight is an AI-powered log processing pipeline that transforms chaotic raw logs into clean, structured data. Using Anthropic's Claude and parallel processing, it intelligently normalizes timestamps, standardizes log levels, extracts service information, and removes duplicate",
+    "theme": "",
+    "tracks": [
+      "General"
+    ],
+    "tags": [
+      "General",
+      "Warp Dev: Best Developer Tool",
+      "Voloridge Challenge",
+      "Rox Challenge",
+      "Anthropic: Best Use Of Claude"
+    ]
+  },
+  {
+    "id": "pr-hlA4FVAGtmhIm81",
+    "src": "hm",
+    "title": "LootMap",
+    "desc": "LootMap is a real-time 'free stuff' feed where students can share and discover information about free items on campus through e-mail notifications!",
+    "theme": "",
+    "tracks": [
+      "Beginner"
+    ],
+    "tags": [
+      "Beginner"
+    ]
+  },
+  {
+    "id": "pr-xOf1Q1Byltv612v",
+    "src": "hm",
+    "title": "LoveBomb",
+    "desc": "Bettering the World, One Compliment at a Time!",
+    "theme": "",
+    "tracks": [
+      "Beginner"
+    ],
+    "tags": [
+      "Beginner"
+    ]
+  },
+  {
+    "id": "pr-uoMrXTxECsmx3rQ",
+    "src": "hm",
+    "title": "Luminara",
+    "desc": "Interactive learning platform that makes studying more engaging through quizzes and mini-games. It allows students to learn in a fun and motivating way while tracking their progress and exploring knowledge in a more dynamic format.",
+    "theme": "",
+    "tracks": [
+      "Beginner"
+    ],
+    "tags": [
+      "Beginner",
+      "Windsurf Challenge",
+      "Anthropic: Best Use Of Claude"
+    ]
+  },
+  {
+    "id": "pr-FRZffI5b8JqRpFD",
+    "src": "hm",
+    "title": "Lumos",
+    "desc": "A student-spesific LLM agent to promote learning outside of the classroom.",
+    "theme": "",
+    "tracks": [
+      "Education"
+    ],
+    "tags": [
+      "Education",
+      "Windsurf Challenge",
+      "Anthropic: Best Use Of Claude",
+      "Cerebras: Best Use of the Cerebras API"
+    ]
+  }
+]

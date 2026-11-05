@@ -1,0 +1,297 @@
+[
+  {
+    "id": "7541abb3-1cbf-4fcc-9bc4-0e3f60900118",
+    "topic": "科研与效率工具",
+    "confidence": "high"
+  },
+  {
+    "id": "cmrzr5p85000j02l7bgs1csnt",
+    "topic": "心理健康与情绪陪伴",
+    "confidence": "high"
+  },
+  {
+    "id": "74ec38f0-52a0-4e1b-8ea8-2146420c08fc",
+    "topic": "游戏与互动叙事",
+    "confidence": "high"
+  },
+  {
+    "id": "n1a7xzqrbk71akh9du8246bh",
+    "topic": "文化 / 非遗 / 城市",
+    "confidence": "high"
+  },
+  {
+    "id": "cmrzu0imy000i02l5ijpc7m3x",
+    "topic": "内容创作与视频",
+    "confidence": "high"
+  },
+  {
+    "id": "565a54cc-b998-47fb-b8b7-897c322ebaa6",
+    "topic": "社交与连接",
+    "confidence": "mid"
+  },
+  {
+    "id": "58b79cc1-3bd9-42a3-b4fa-607db6d10754",
+    "topic": "科研与效率工具",
+    "confidence": "mid"
+  },
+  {
+    "id": "cmrzsf338001802lbtsol5yi9",
+    "topic": "安全与反诈",
+    "confidence": "high"
+  },
+  {
+    "id": "mdpy8pyq6jntoyzq422gwpun",
+    "topic": "校园学习与教务",
+    "confidence": "low"
+  },
+  {
+    "id": "cmryml1mo000f02jshxcgnj72",
+    "topic": "就业与职业",
+    "confidence": "high"
+  },
+  {
+    "id": "cmrzve26r001v02k2477400sl",
+    "topic": "农业与产业",
+    "confidence": "high"
+  },
+  {
+    "id": "cmrz8u5es000602kyxhv5nukh",
+    "topic": "消费与生活服务",
+    "confidence": "high"
+  },
+  {
+    "id": "cmrzwesk7000h02lbf5rlj367",
+    "topic": "科研与效率工具",
+    "confidence": "mid"
+  },
+  {
+    "id": "cmrzwf0ce002902k23fccd18y",
+    "topic": "无障碍 / 助老 / 公益",
+    "confidence": "high"
+  },
+  {
+    "id": "cms0k6bhe001p02jvziv4v67b",
+    "topic": "科研与效率工具",
+    "confidence": "high"
+  },
+  {
+    "id": "cmrzs98kl000v02l5jcpmaese",
+    "topic": "科研与效率工具",
+    "confidence": "high"
+  },
+  {
+    "id": "cmrzsv88t000902k2hac87gmy",
+    "topic": "社交与连接",
+    "confidence": "high"
+  },
+  {
+    "id": "c6rvnuxsl7btffn4anuugcst",
+    "topic": "文化 / 非遗 / 城市",
+    "confidence": "mid"
+  },
+  {
+    "id": "cms01ac5w000d02l2x6h3hnsf",
+    "topic": "无障碍 / 助老 / 公益",
+    "confidence": "high"
+  },
+  {
+    "id": "kkqb5owa9zlc9ynleyulc2y9",
+    "topic": "无障碍 / 助老 / 公益",
+    "confidence": "high"
+  },
+  {
+    "id": "cmryv5urz000602l5qpvxef6z",
+    "topic": "文化 / 非遗 / 城市",
+    "confidence": "high"
+  },
+  {
+    "id": "cmrzuw3dw000502jgp8xnwgcb",
+    "topic": "健康 / 运动 / 医疗",
+    "confidence": "high"
+  },
+  {
+    "id": "397aeb15-a1e6-4c53-b9e6-a1c6d429a97b",
+    "topic": "游戏与互动叙事",
+    "confidence": "mid"
+  },
+  {
+    "id": "cms0fuhhv000v02jqaa04g6el",
+    "topic": "心理健康与情绪陪伴",
+    "confidence": "high"
+  },
+  {
+    "id": "cmrztz2b6001802k20d4j8tt1",
+    "topic": "校园学习与教务",
+    "confidence": "high"
+  },
+  {
+    "id": "c675cea1-667e-4ebc-a94f-6c7790247173",
+    "topic": "内容创作与视频",
+    "confidence": "mid"
+  },
+  {
+    "id": "cmryvlrrv000302l7rn5hal6d",
+    "topic": "科研与效率工具",
+    "confidence": "high"
+  },
+  {
+    "id": "1bb48a78-6ea1-4297-9d20-b6eb6ff5845d",
+    "topic": "消费与生活服务",
+    "confidence": "high"
+  },
+  {
+    "id": "1a8b700f-0499-4fa8-8675-19013d9d4675",
+    "topic": "消费与生活服务",
+    "confidence": "mid"
+  },
+  {
+    "id": "cmrzwdw63000w02l4sjb4m27a",
+    "topic": "游戏与互动叙事",
+    "confidence": "high"
+  },
+  {
+    "id": "cmrzrwmoo001402jioqn4eqne",
+    "topic": "心理健康与情绪陪伴",
+    "confidence": "high"
+  },
+  {
+    "id": "ff4502ec-576b-4d7e-abac-faa852dfd1b1",
+    "topic": "科研与效率工具",
+    "confidence": "low"
+  },
+  {
+    "id": "08ffa05f-f980-4e15-b564-74883c984ca9",
+    "topic": "游戏与互动叙事",
+    "confidence": "high"
+  },
+  {
+    "id": "cmrym6l4m000602jsj0bsnhcy",
+    "topic": "无障碍 / 助老 / 公益",
+    "confidence": "high"
+  },
+  {
+    "id": "cms0dct0g000502l1bknsd5rf",
+    "topic": "就业与职业",
+    "confidence": "high"
+  },
+  {
+    "id": "cmrylxvg6000002l2wx74e1l7",
+    "topic": "游戏与互动叙事",
+    "confidence": "high"
+  },
+  {
+    "id": "cmrzd2zl1000302ktk65stymo",
+    "topic": "心理健康与情绪陪伴",
+    "confidence": "high"
+  },
+  {
+    "id": "cmtz66aks006p01nm3chprhts",
+    "topic": "心理健康与情绪陪伴",
+    "confidence": "mid"
+  },
+  {
+    "id": "q13cp639yy4gwhyciuudpyly",
+    "topic": "文化 / 非遗 / 城市",
+    "confidence": "mid"
+  },
+  {
+    "id": "xu8gb25k4v21kuq8x60bl310",
+    "topic": "文化 / 非遗 / 城市",
+    "confidence": "high"
+  },
+  {
+    "id": "cfafc9uer182zntaam4d90u0",
+    "topic": "文化 / 非遗 / 城市",
+    "confidence": "high"
+  },
+  {
+    "id": "w313qme8nhyfka3rzlhr7bqb",
+    "topic": "健康 / 运动 / 医疗",
+    "confidence": "low"
+  },
+  {
+    "id": "cms03tfri000h02jvypw5wiex",
+    "topic": "无障碍 / 助老 / 公益",
+    "confidence": "high"
+  },
+  {
+    "id": "cmrzseuo2000b02kz4valfwdu",
+    "topic": "社交与连接",
+    "confidence": "high"
+  },
+  {
+    "id": "cmrzsoian000h02jsdcmqoal6",
+    "topic": "消费与生活服务",
+    "confidence": "high"
+  },
+  {
+    "id": "cms0gm1n2000i02jvu6wb1sam",
+    "topic": "无障碍 / 助老 / 公益",
+    "confidence": "high"
+  },
+  {
+    "id": "cmrx8dugq000002l9onp7sqgb",
+    "topic": "消费与生活服务",
+    "confidence": "mid"
+  },
+  {
+    "id": "l139p59a8e4qw7drgpjj8x89",
+    "topic": "校园学习与教务",
+    "confidence": "high"
+  },
+  {
+    "id": "cmrzk6z0s000102lbzekf057k",
+    "topic": "心理健康与情绪陪伴",
+    "confidence": "high"
+  },
+  {
+    "id": "cms0kkdd5001b02jtvkbg8cgz",
+    "topic": "消费与生活服务",
+    "confidence": "low"
+  },
+  {
+    "id": "92031e80-70df-4216-8783-264cf789a912",
+    "topic": "文化 / 非遗 / 城市",
+    "confidence": "high"
+  },
+  {
+    "id": "cmrz7tsne000q02jr9fu15jf1",
+    "topic": "科研与效率工具",
+    "confidence": "high"
+  },
+  {
+    "id": "27f2a20b-fb90-45ff-8d09-c41536cd45f1",
+    "topic": "心理健康与情绪陪伴",
+    "confidence": "high"
+  },
+  {
+    "id": "h4cirmyekgouba73uyxlvxze",
+    "topic": "文化 / 非遗 / 城市",
+    "confidence": "high"
+  },
+  {
+    "id": "cms0kfcei000t02jovggnlqhq",
+    "topic": "文化 / 非遗 / 城市",
+    "confidence": "high"
+  },
+  {
+    "id": "cmryv82mb000302jpellx4sl7",
+    "topic": "心理健康与情绪陪伴",
+    "confidence": "mid"
+  },
+  {
+    "id": "9ee37da3-0112-411d-8816-4fd6c81a57c6",
+    "topic": "游戏与互动叙事",
+    "confidence": "high"
+  },
+  {
+    "id": "9307da61-0e45-4745-8780-5727653e9fac",
+    "topic": "科研与效率工具",
+    "confidence": "high"
+  },
+  {
+    "id": "cmrzsi35u000802js25r6ji71",
+    "topic": "游戏与互动叙事",
+    "confidence": "mid"
+  }
+]

@@ -1,0 +1,213 @@
+{
+  "event": "腾讯PCG校园AI产品创意大赛",
+  "source_results": "https://join.qq.com/pcgai/results",
+  "source_topics": "https://docs.qq.com/sheet/DRmhOd1FHUWd6UnZ6?tab=pnz3qd",
+  "note": "公开页目前只有最终获奖名单（非全量投稿）。腾讯文档为官方赛题包，不是作品库。赛题编号仅保留结果页明确写出的；未并排标注的不臆测。",
+  "count": 12,
+  "topics": {
+    "赛题①": "腾讯视频·交互叙事",
+    "赛题②": "腾讯视频·广告体验",
+    "赛题③": "QQ·AI社交",
+    "赛题④": "视觉互动·发图回图",
+    "赛题⑤": "KOC涨粉·智能营销",
+    "开放": "开放赛道·校园AI原生"
+  },
+  "projects": [
+    {
+      "id": "pcgai-champ",
+      "title": "Q留意：留意新鲜，更留意你",
+      "author": "徐筱",
+      "award": "冠军",
+      "prize": 100000,
+      "topic_code": "赛题③",
+      "url": "https://join.qq.com/pcgai/results",
+      "theme": "QQ·AI社交",
+      "src": "pcgai",
+      "event": "腾讯PCG校园AI产品创意大赛",
+      "desc": "冠军 · 徐筱 · QQ·AI社交",
+      "cover": null,
+      "tracks": [
+        "QQ·AI社交"
+      ]
+    },
+    {
+      "id": "pcgai-2",
+      "title": "QQ数字分身秀 ——从虚拟形象到AI社交引擎的全面进化",
+      "author": "王诗溢",
+      "award": "亚军",
+      "prize": 60000,
+      "topic_code": "开放",
+      "url": "https://join.qq.com/pcgai/results",
+      "theme": "开放赛道·校园AI原生",
+      "src": "pcgai",
+      "event": "腾讯PCG校园AI产品创意大赛",
+      "desc": "亚军 · 王诗溢 · 开放赛道·校园AI原生",
+      "cover": null,
+      "tracks": [
+        "开放赛道·校园AI原生"
+      ]
+    },
+    {
+      "id": "pcgai-3",
+      "title": "荒岛求生 ——3D沉浸式实时语音交互视频",
+      "author": "李欣荣",
+      "award": "季军",
+      "prize": 30000,
+      "topic_code": "赛题①",
+      "url": "https://join.qq.com/pcgai/results",
+      "theme": "腾讯视频·交互叙事",
+      "src": "pcgai",
+      "event": "腾讯PCG校园AI产品创意大赛",
+      "desc": "季军 · 李欣荣 · 腾讯视频·交互叙事",
+      "cover": null,
+      "tracks": [
+        "腾讯视频·交互叙事"
+      ]
+    },
+    {
+      "id": "pcgai-e1",
+      "title": "音素回响 ——大学生期末高分利器",
+      "author": "葛天恺",
+      "award": "优秀奖",
+      "prize": 5000,
+      "topic_code": null,
+      "url": "https://join.qq.com/pcgai/results",
+      "theme": "未在结果页标注赛题",
+      "src": "pcgai",
+      "event": "腾讯PCG校园AI产品创意大赛",
+      "desc": "优秀奖 · 葛天恺",
+      "cover": null,
+      "tracks": []
+    },
+    {
+      "id": "pcgai-e2",
+      "title": "影游共生 —— 腾讯视频 AI 互动广告引擎",
+      "author": "李易诺",
+      "award": "优秀奖",
+      "prize": 5000,
+      "topic_code": "赛题②",
+      "url": "https://join.qq.com/pcgai/results",
+      "theme": "腾讯视频·广告体验",
+      "src": "pcgai",
+      "event": "腾讯PCG校园AI产品创意大赛",
+      "desc": "优秀奖 · 李易诺 · 腾讯视频·广告体验",
+      "cover": null,
+      "tracks": [
+        "腾讯视频·广告体验"
+      ]
+    },
+    {
+      "id": "pcgai-e3",
+      "title": "Watcher守望者 ——随身 AI 视觉代理",
+      "author": "熊洋",
+      "award": "优秀奖",
+      "prize": 5000,
+      "topic_code": null,
+      "url": "https://join.qq.com/pcgai/results",
+      "theme": "未在结果页标注赛题",
+      "src": "pcgai",
+      "event": "腾讯PCG校园AI产品创意大赛",
+      "desc": "优秀奖 · 熊洋",
+      "cover": null,
+      "tracks": []
+    },
+    {
+      "id": "pcgai-e4",
+      "title": "入境INSCENE ——专属番外生成器",
+      "author": "徐怡彤",
+      "award": "优秀奖",
+      "prize": 5000,
+      "topic_code": "赛题①",
+      "url": "https://join.qq.com/pcgai/results",
+      "theme": "腾讯视频·交互叙事",
+      "src": "pcgai",
+      "event": "腾讯PCG校园AI产品创意大赛",
+      "desc": "优秀奖 · 徐怡彤 · 腾讯视频·交互叙事",
+      "cover": null,
+      "tracks": [
+        "腾讯视频·交互叙事"
+      ]
+    },
+    {
+      "id": "pcgai-e5",
+      "title": "Koc_copilot ——面向普通koc的AI账号成长顾问系统",
+      "author": "查恒懿",
+      "award": "优秀奖",
+      "prize": 5000,
+      "topic_code": "赛题⑤",
+      "url": "https://join.qq.com/pcgai/results",
+      "theme": "KOC涨粉·智能营销",
+      "src": "pcgai",
+      "event": "腾讯PCG校园AI产品创意大赛",
+      "desc": "优秀奖 · 查恒懿 · KOC涨粉·智能营销",
+      "cover": null,
+      "tracks": [
+        "KOC涨粉·智能营销"
+      ]
+    },
+    {
+      "id": "pcgai-e6",
+      "title": "AdBlend ——基于多模态感知的零打断原生广告引擎",
+      "author": "林佳乐",
+      "award": "优秀奖",
+      "prize": 5000,
+      "topic_code": "赛题②",
+      "url": "https://join.qq.com/pcgai/results",
+      "theme": "腾讯视频·广告体验",
+      "src": "pcgai",
+      "event": "腾讯PCG校园AI产品创意大赛",
+      "desc": "优秀奖 · 林佳乐 · 腾讯视频·广告体验",
+      "cover": null,
+      "tracks": [
+        "腾讯视频·广告体验"
+      ]
+    },
+    {
+      "id": "pcgai-e7",
+      "title": "嘴替 ——斗图数字人分身",
+      "author": "邢晓婷",
+      "award": "优秀奖",
+      "prize": 5000,
+      "topic_code": "赛题④",
+      "url": "https://join.qq.com/pcgai/results",
+      "theme": "视觉互动·发图回图",
+      "src": "pcgai",
+      "event": "腾讯PCG校园AI产品创意大赛",
+      "desc": "优秀奖 · 邢晓婷 · 视觉互动·发图回图",
+      "cover": null,
+      "tracks": [
+        "视觉互动·发图回图"
+      ]
+    },
+    {
+      "id": "pcgai-e8",
+      "title": "光合日历 ——AI人生协同系统",
+      "author": "王诗然",
+      "award": "优秀奖",
+      "prize": 5000,
+      "topic_code": null,
+      "url": "https://join.qq.com/pcgai/results",
+      "theme": "未在结果页标注赛题",
+      "src": "pcgai",
+      "event": "腾讯PCG校园AI产品创意大赛",
+      "desc": "优秀奖 · 王诗然",
+      "cover": null,
+      "tracks": []
+    },
+    {
+      "id": "pcgai-e9",
+      "title": "“Q小搭” ——生活在QQ群里的专属“好搭子”",
+      "author": "邹佳怡",
+      "award": "优秀奖",
+      "prize": 5000,
+      "topic_code": null,
+      "url": "https://join.qq.com/pcgai/results",
+      "theme": "未在结果页标注赛题",
+      "src": "pcgai",
+      "event": "腾讯PCG校园AI产品创意大赛",
+      "desc": "优秀奖 · 邹佳怡",
+      "cover": null,
+      "tracks": []
+    }
+  ]
+}

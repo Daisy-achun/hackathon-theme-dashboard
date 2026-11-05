@@ -1,0 +1,198 @@
+[
+  {
+    "id": "pcgai-champ",
+    "src": "pcgai",
+    "title": "Q留意：留意新鲜，更留意你",
+    "desc": "冠军 · 徐筱 · QQ·AI社交",
+    "topic": "社交与连接",
+    "topic_conf": "high",
+    "event_theme": "QQ·AI社交",
+    "tracks": [
+      "QQ·AI社交"
+    ],
+    "cover": "assets/pcgai_covers/pcgai-champ.jpg",
+    "url": "https://join.qq.com/pcgai/results",
+    "award": "冠军",
+    "author": "徐筱",
+    "video": "https://cdn.multilingualres.hr.tencent.com/tencentjoin/9fc10b5b-bd9e-4c89-9043-658b421b70bf.mp4"
+  },
+  {
+    "id": "pcgai-2",
+    "src": "pcgai",
+    "title": "QQ数字分身秀 ——从虚拟形象到AI社交引擎的全面进化",
+    "desc": "亚军 · 王诗溢 · 开放赛道·校园AI原生",
+    "topic": "社交与连接",
+    "topic_conf": "high",
+    "event_theme": "开放赛道·校园AI原生",
+    "tracks": [
+      "开放赛道·校园AI原生"
+    ],
+    "cover": "assets/pcgai_covers/pcgai-2.jpg",
+    "url": "https://join.qq.com/pcgai/results",
+    "award": "亚军",
+    "author": "王诗溢",
+    "video": "https://cdn.multilingualres.hr.tencent.com/tencentjoin/6004a07a-f9a1-4d71-b3ce-f9519a3430a4.mp4"
+  },
+  {
+    "id": "pcgai-3",
+    "src": "pcgai",
+    "title": "荒岛求生 ——3D沉浸式实时语音交互视频",
+    "desc": "季军 · 李欣荣 · 腾讯视频·交互叙事",
+    "topic": "游戏与互动叙事",
+    "topic_conf": "high",
+    "event_theme": "腾讯视频·交互叙事",
+    "tracks": [
+      "腾讯视频·交互叙事"
+    ],
+    "cover": "assets/pcgai_covers/pcgai-3.jpg",
+    "url": "https://join.qq.com/pcgai/results",
+    "award": "季军",
+    "author": "李欣荣",
+    "video": "https://cdn.multilingualres.hr.tencent.com/tencentjoin/790993a2-5218-4f03-a2eb-7b318edf0295.mp4"
+  },
+  {
+    "id": "pcgai-e1",
+    "src": "pcgai",
+    "title": "音素回响 ——大学生期末高分利器",
+    "desc": "优秀奖 · 葛天恺",
+    "topic": "校园学习与教务",
+    "topic_conf": "mid",
+    "event_theme": "未在结果页标注赛题",
+    "tracks": [],
+    "cover": "assets/pcgai_covers/pcgai-e1.jpg",
+    "url": "https://join.qq.com/pcgai/results",
+    "award": "优秀奖",
+    "author": "葛天恺",
+    "video": "https://cdn.multilingualres.hr.tencent.com/tencentjoin/54871f6a-7734-4bb3-bfb8-63710d562352.mp4"
+  },
+  {
+    "id": "pcgai-e2",
+    "src": "pcgai",
+    "title": "影游共生 —— 腾讯视频 AI 互动广告引擎",
+    "desc": "优秀奖 · 李易诺 · 腾讯视频·广告体验",
+    "topic": "内容创作与视频",
+    "topic_conf": "high",
+    "event_theme": "腾讯视频·广告体验",
+    "tracks": [
+      "腾讯视频·广告体验"
+    ],
+    "cover": "assets/pcgai_covers/pcgai-e2.jpg",
+    "url": "https://join.qq.com/pcgai/results",
+    "award": "优秀奖",
+    "author": "李易诺",
+    "video": "https://cdn.multilingualres.hr.tencent.com/tencentjoin/6b07c761-bf10-4ba1-b6af-b9dc5f42c773.mp4"
+  },
+  {
+    "id": "pcgai-e3",
+    "src": "pcgai",
+    "title": "Watcher守望者 ——随身 AI 视觉代理",
+    "desc": "优秀奖 · 熊洋",
+    "topic": "科研与效率工具",
+    "topic_conf": "mid",
+    "event_theme": "未在结果页标注赛题",
+    "tracks": [],
+    "cover": "assets/pcgai_covers/pcgai-e3.jpg",
+    "url": "https://join.qq.com/pcgai/results",
+    "award": "优秀奖",
+    "author": "熊洋",
+    "video": "https://cdn.multilingualres.hr.tencent.com/tencentjoin/3fcf5c4c-ca78-4a87-a9cc-fc2444db7e11.mp4"
+  },
+  {
+    "id": "pcgai-e4",
+    "src": "pcgai",
+    "title": "入境INSCENE ——专属番外生成器",
+    "desc": "优秀奖 · 徐怡彤 · 腾讯视频·交互叙事",
+    "topic": "内容创作与视频",
+    "topic_conf": "high",
+    "event_theme": "腾讯视频·交互叙事",
+    "tracks": [
+      "腾讯视频·交互叙事"
+    ],
+    "cover": "assets/pcgai_covers/pcgai-e4.jpg",
+    "url": "https://join.qq.com/pcgai/results",
+    "award": "优秀奖",
+    "author": "徐怡彤",
+    "video": "https://cdn.multilingualres.hr.tencent.com/tencentjoin/d4e8cfe1-949b-440f-ab7e-ce247cf9351b.mp4"
+  },
+  {
+    "id": "pcgai-e5",
+    "src": "pcgai",
+    "title": "Koc_copilot ——面向普通koc的AI账号成长顾问系统",
+    "desc": "优秀奖 · 查恒懿 · KOC涨粉·智能营销",
+    "topic": "就业与职业",
+    "topic_conf": "high",
+    "event_theme": "KOC涨粉·智能营销",
+    "tracks": [
+      "KOC涨粉·智能营销"
+    ],
+    "cover": "assets/pcgai_covers/pcgai-e5.jpg",
+    "url": "https://join.qq.com/pcgai/results",
+    "award": "优秀奖",
+    "author": "查恒懿",
+    "video": "https://cdn.multilingualres.hr.tencent.com/tencentjoin/956b901a-9e28-4c64-bf0f-293519066fca.mp4"
+  },
+  {
+    "id": "pcgai-e6",
+    "src": "pcgai",
+    "title": "AdBlend ——基于多模态感知的零打断原生广告引擎",
+    "desc": "优秀奖 · 林佳乐 · 腾讯视频·广告体验",
+    "topic": "内容创作与视频",
+    "topic_conf": "high",
+    "event_theme": "腾讯视频·广告体验",
+    "tracks": [
+      "腾讯视频·广告体验"
+    ],
+    "cover": "assets/pcgai_covers/pcgai-e6.jpg",
+    "url": "https://join.qq.com/pcgai/results",
+    "award": "优秀奖",
+    "author": "林佳乐",
+    "video": "https://cdn.multilingualres.hr.tencent.com/tencentjoin/1d6ed069-1140-4fa9-adb7-22281a9b174b.mp4"
+  },
+  {
+    "id": "pcgai-e7",
+    "src": "pcgai",
+    "title": "嘴替 ——斗图数字人分身",
+    "desc": "优秀奖 · 邢晓婷 · 视觉互动·发图回图",
+    "topic": "社交与连接",
+    "topic_conf": "high",
+    "event_theme": "视觉互动·发图回图",
+    "tracks": [
+      "视觉互动·发图回图"
+    ],
+    "cover": "assets/pcgai_covers/pcgai-e7.jpg",
+    "url": "https://join.qq.com/pcgai/results",
+    "award": "优秀奖",
+    "author": "邢晓婷",
+    "video": "https://cdn.multilingualres.hr.tencent.com/tencentjoin/5e2cb7d3-5f22-47dd-bdc2-58fa88af8de5.mp4"
+  },
+  {
+    "id": "pcgai-e8",
+    "src": "pcgai",
+    "title": "光合日历 ——AI人生协同系统",
+    "desc": "优秀奖 · 王诗然",
+    "topic": "消费与生活服务",
+    "topic_conf": "mid",
+    "event_theme": "未在结果页标注赛题",
+    "tracks": [],
+    "cover": "assets/pcgai_covers/pcgai-e8.jpg",
+    "url": "https://join.qq.com/pcgai/results",
+    "award": "优秀奖",
+    "author": "王诗然",
+    "video": "https://cdn.multilingualres.hr.tencent.com/tencentjoin/9444a13e-75b5-455b-ab61-d4b7daf8c965.mp4"
+  },
+  {
+    "id": "pcgai-e9",
+    "src": "pcgai",
+    "title": "“Q小搭” ——生活在QQ群里的专属“好搭子”",
+    "desc": "优秀奖 · 邹佳怡",
+    "topic": "社交与连接",
+    "topic_conf": "high",
+    "event_theme": "未在结果页标注赛题",
+    "tracks": [],
+    "cover": "assets/pcgai_covers/pcgai-e9.jpg",
+    "url": "https://join.qq.com/pcgai/results",
+    "award": "优秀奖",
+    "author": "邹佳怡",
+    "video": "https://cdn.multilingualres.hr.tencent.com/tencentjoin/2430d94b-7365-4ff6-a241-539b528863c3.mp4"
+  }
+]

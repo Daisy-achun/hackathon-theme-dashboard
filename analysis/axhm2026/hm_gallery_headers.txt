@@ -1,0 +1,13 @@
+HTTP/2 200 
+date: Thu, 05 Nov 2026 06:21:19 GMT
+content-type: application/json
+content-length: 225972
+server: cloudflare
+access-control-allow-origin: https://plume.hackmit.org
+access-control-allow-credentials: true
+cf-cache-status: DYNAMIC
+nel: {"report_to":"cf-nel","success_fraction":0.0,"max_age":604800}
+report-to: {"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://a.nel.cloudflare.com/report/v4?s=un%2Bpo3sEZD0ZnhV0IlCnM6YBK9ueLX%2F2PkTV%2FKDWhnzmGLZXp4YFUDRaBt6RH%2BEARszb8HViRQDLz1vzwSbH9gcvHqvTRV4pxujkOII3qhjNnezz6TOYLTPkC9pdbAF8JQuS6A%3D%3D"}]}
+cf-ray: a559c1f2ecb8c523-LAX
+alt-svc: h3=":443"; ma=86400
+

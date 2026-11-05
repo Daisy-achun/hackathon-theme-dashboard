@@ -1,0 +1,35 @@
+{
+  "title": "高校黑客松 · 作品主题看板",
+  "subtitle": "LLM 主题标注 · AX / HM 分年对照 + 知乎 + 腾讯PCG",
+  "topicMode": "LLM 15 类互斥",
+  "refTitles": {
+    "ax": [
+      "AdventureX Theme",
+      "AdventureX Tracks（多选）"
+    ],
+    "hm": [
+      "（HackMIT 无 Theme）",
+      "HackMIT Tracks"
+    ],
+    "zh": [
+      "知乎官方赛道 Theme",
+      "知乎 Tracks（可多选）"
+    ],
+    "pcgai": [
+      "腾讯PCG 赛题",
+      "腾讯PCG Tracks"
+    ],
+    "both": [
+      "混合官方 Theme",
+      "混合 Tracks"
+    ],
+    "ax26": [
+      "AdventureX 2026 Theme",
+      "AdventureX 2026 Tracks（多选）"
+    ],
+    "hm26": [
+      "（HackMIT 2026 无 Theme）",
+      "HackMIT 2026 Tracks"
+    ]
+  }
+}

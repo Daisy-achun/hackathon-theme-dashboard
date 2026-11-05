@@ -1,0 +1,457 @@
+[
+  {
+    "id": "ac8bf73b-2a16-4579-a0d6-c2d97d89ce8e",
+    "topic": "消费与生活服务",
+    "confidence": "high"
+  },
+  {
+    "id": "53afd753-eff3-44d4-bbd7-31829e543a6f",
+    "topic": "游戏与互动叙事",
+    "confidence": "low"
+  },
+  {
+    "id": "f71bae31-587a-489e-8523-ab872d541390",
+    "topic": "内容创作与视频",
+    "confidence": "mid"
+  },
+  {
+    "id": "8a028389-4203-4f5f-809a-cf26e0c4d922",
+    "topic": "心理健康与情绪陪伴",
+    "confidence": "high"
+  },
+  {
+    "id": "05e617c2-7379-4df0-9b57-7d519308220e",
+    "topic": "游戏与互动叙事",
+    "confidence": "high"
+  },
+  {
+    "id": "37e0794b-b906-4188-b742-d12dcd204896",
+    "topic": "科研与效率工具",
+    "confidence": "high"
+  },
+  {
+    "id": "5ef9f4e0-0932-4199-8a73-288bfeba1d5c",
+    "topic": "科研与效率工具",
+    "confidence": "mid"
+  },
+  {
+    "id": "6ed46053-4b20-40b3-80bd-349d1950c463",
+    "topic": "文化 / 非遗 / 城市",
+    "confidence": "high"
+  },
+  {
+    "id": "6a1ab667-93e7-4705-8d23-f644a3965b34",
+    "topic": "社交与连接",
+    "confidence": "high"
+  },
+  {
+    "id": "13c1e943-a8d3-46bb-bac9-3cedd35401f6",
+    "topic": "农业与产业",
+    "confidence": "high"
+  },
+  {
+    "id": "53c376f1-c3d8-4f7a-9841-5e9ef662bb4e",
+    "topic": "科研与效率工具",
+    "confidence": "high"
+  },
+  {
+    "id": "453e7f4d-74ae-4f93-a154-501a474fd1fc",
+    "topic": "心理健康与情绪陪伴",
+    "confidence": "high"
+  },
+  {
+    "id": "df6def62-f7b1-41cb-bd56-c197782341b9",
+    "topic": "游戏与互动叙事",
+    "confidence": "high"
+  },
+  {
+    "id": "42b0447a-8e40-42fe-9f8b-4236c9ac858a",
+    "topic": "社交与连接",
+    "confidence": "high"
+  },
+  {
+    "id": "b14d7d6d-3a11-4aa8-a294-a7d2b879cea6",
+    "topic": "社交与连接",
+    "confidence": "high"
+  },
+  {
+    "id": "8f64b6ab-c8d9-4d47-b053-abeeb9748ea8",
+    "topic": "环保与可持续",
+    "confidence": "mid"
+  },
+  {
+    "id": "7f39d95e-2e4b-4cf4-b44f-b067b02d1e97",
+    "topic": "科研与效率工具",
+    "confidence": "high"
+  },
+  {
+    "id": "5ae9d3d0-a352-4c14-a740-42c5904e5d10",
+    "topic": "科研与效率工具",
+    "confidence": "high"
+  },
+  {
+    "id": "f2667112-9082-48bf-ad8a-60518a9cc1b3",
+    "topic": "科研与效率工具",
+    "confidence": "high"
+  },
+  {
+    "id": "26e15f97-6d2a-4c64-933b-7f7ef71834d8",
+    "topic": "心理健康与情绪陪伴",
+    "confidence": "mid"
+  },
+  {
+    "id": "a283e64d-abfa-4b51-9e6b-3be95760bb63",
+    "topic": "心理健康与情绪陪伴",
+    "confidence": "mid"
+  },
+  {
+    "id": "963103a0-4cd2-4ed0-ba4a-ff4df5daa992",
+    "topic": "社交与连接",
+    "confidence": "high"
+  },
+  {
+    "id": "d5015fc9-e980-4f0a-a959-c181c8ddc50f",
+    "topic": "科研与效率工具",
+    "confidence": "high"
+  },
+  {
+    "id": "4251924a-f51c-4c63-a7e0-004f80e78e9c",
+    "topic": "无障碍 / 助老 / 公益",
+    "confidence": "high"
+  },
+  {
+    "id": "f400f8ff-80c9-462c-ad34-84ea274ab4fe",
+    "topic": "校园学习与教务",
+    "confidence": "high"
+  },
+  {
+    "id": "6bf5fb91-47de-449c-8ef7-88647a74193a",
+    "topic": "消费与生活服务",
+    "confidence": "high"
+  },
+  {
+    "id": "c7ce36f6-03e4-4dde-b1a5-75913a5bd97d",
+    "topic": "消费与生活服务",
+    "confidence": "high"
+  },
+  {
+    "id": "0cecb4ac-f03c-4917-9faa-10b042fcf5c9",
+    "topic": "无障碍 / 助老 / 公益",
+    "confidence": "high"
+  },
+  {
+    "id": "5f60fc71-6230-49c5-9d2c-6d43e51ff98c",
+    "topic": "内容创作与视频",
+    "confidence": "mid"
+  },
+  {
+    "id": "5762f618-8bf9-46fc-b0ee-378b9361b745",
+    "topic": "心理健康与情绪陪伴",
+    "confidence": "mid"
+  },
+  {
+    "id": "b2cc6e50-8e28-4481-a0ab-bf879bb5ad98",
+    "topic": "就业与职业",
+    "confidence": "mid"
+  },
+  {
+    "id": "f8078be7-ee8a-4f4e-a62a-3b4078667363",
+    "topic": "社交与连接",
+    "confidence": "high"
+  },
+  {
+    "id": "eafdc18c-ab05-468f-a0de-615034803f96",
+    "topic": "内容创作与视频",
+    "confidence": "high"
+  },
+  {
+    "id": "ea275232-43d7-4d43-a912-b2c8f9789af3",
+    "topic": "游戏与互动叙事",
+    "confidence": "high"
+  },
+  {
+    "id": "88dc3d0d-a312-4bdc-a42c-9aeb8a7a9979",
+    "topic": "消费与生活服务",
+    "confidence": "high"
+  },
+  {
+    "id": "9ff7060d-8e9e-4469-8b18-f29fdf64c639",
+    "topic": "科研与效率工具",
+    "confidence": "high"
+  },
+  {
+    "id": "b5d849ca-7bea-4c5d-a5ac-ad3890b1a554",
+    "topic": "环保与可持续",
+    "confidence": "high"
+  },
+  {
+    "id": "f231752c-ee3e-4e91-9e9b-c7ba47c0b177",
+    "topic": "消费与生活服务",
+    "confidence": "mid"
+  },
+  {
+    "id": "05046c83-03ce-466b-af2b-388d535e4846",
+    "topic": "科研与效率工具",
+    "confidence": "high"
+  },
+  {
+    "id": "185fc3a0-f58c-47dd-a99a-1d3ccbc7c718",
+    "topic": "科研与效率工具",
+    "confidence": "high"
+  },
+  {
+    "id": "46902918-e089-48f2-88fe-fcce04d56d08",
+    "topic": "心理健康与情绪陪伴",
+    "confidence": "high"
+  },
+  {
+    "id": "550d28db-d082-42a3-99c0-f1f8c0d90633",
+    "topic": "游戏与互动叙事",
+    "confidence": "mid"
+  },
+  {
+    "id": "9fd8086f-fd4e-42b0-a5df-b3fdf1a6e541",
+    "topic": "游戏与互动叙事",
+    "confidence": "high"
+  },
+  {
+    "id": "5df1073c-cbba-43c8-86cb-42fcfb66417e",
+    "topic": "科研与效率工具",
+    "confidence": "mid"
+  },
+  {
+    "id": "209a0938-1fa1-47f6-9ee4-7a7978f8ff91",
+    "topic": "游戏与互动叙事",
+    "confidence": "mid"
+  },
+  {
+    "id": "f9535787-6e2b-4230-8842-db67492ca758",
+    "topic": "消费与生活服务",
+    "confidence": "high"
+  },
+  {
+    "id": "bb7920a1-892e-49f5-9367-98cbbf13b178",
+    "topic": "游戏与互动叙事",
+    "confidence": "high"
+  },
+  {
+    "id": "4cece809-c1cd-4819-a687-863c8d5917a0",
+    "topic": "科研与效率工具",
+    "confidence": "high"
+  },
+  {
+    "id": "4408066d-58c0-4964-bbf0-c3ba75039323",
+    "topic": "消费与生活服务",
+    "confidence": "mid"
+  },
+  {
+    "id": "ae2ee51c-d407-4e79-b4ba-fedcb8b5b034",
+    "topic": "消费与生活服务",
+    "confidence": "low"
+  },
+  {
+    "id": "79cd7ab6-e570-4429-afca-afdfd8d54504",
+    "topic": "内容创作与视频",
+    "confidence": "mid"
+  },
+  {
+    "id": "7b01b273-0093-428a-bd4b-233ac061667a",
+    "topic": "心理健康与情绪陪伴",
+    "confidence": "high"
+  },
+  {
+    "id": "c1119d37-151b-43e1-90bb-73df2eee095c",
+    "topic": "游戏与互动叙事",
+    "confidence": "high"
+  },
+  {
+    "id": "d224b7e1-f3b0-4a0d-bc12-6611deebe294",
+    "topic": "科研与效率工具",
+    "confidence": "high"
+  },
+  {
+    "id": "bd03a4b8-ede2-4084-b4d4-5c4488484a23",
+    "topic": "社交与连接",
+    "confidence": "high"
+  },
+  {
+    "id": "a5a52ca0-6799-4218-a83c-3256f26e7b33",
+    "topic": "游戏与互动叙事",
+    "confidence": "high"
+  },
+  {
+    "id": "cebf4008-069f-4eae-b6cf-b71f2c8a3b8c",
+    "topic": "健康 / 运动 / 医疗",
+    "confidence": "high"
+  },
+  {
+    "id": "28b86072-d080-433a-871d-7dbe03953391",
+    "topic": "游戏与互动叙事",
+    "confidence": "high"
+  },
+  {
+    "id": "7ee2e805-3263-4c76-bcc2-e5f53574d8cf",
+    "topic": "心理健康与情绪陪伴",
+    "confidence": "high"
+  },
+  {
+    "id": "05cd645d-f14e-4d7c-96a3-152db08bb566",
+    "topic": "无障碍 / 助老 / 公益",
+    "confidence": "high"
+  },
+  {
+    "id": "fa3254cb-3bbb-4a1a-b9db-557ddb6d5fff",
+    "topic": "科研与效率工具",
+    "confidence": "high"
+  },
+  {
+    "id": "0c861b18-ef1f-4b18-bb91-f731d539e00f",
+    "topic": "文化 / 非遗 / 城市",
+    "confidence": "high"
+  },
+  {
+    "id": "d7d75f9a-a556-4455-80c5-5d6f1fdec026",
+    "topic": "科研与效率工具",
+    "confidence": "high"
+  },
+  {
+    "id": "4a0069e5-3559-4cf1-a0ec-ffa9556b99fa",
+    "topic": "就业与职业",
+    "confidence": "high"
+  },
+  {
+    "id": "3c308455-af31-4fd7-9925-ca3aad6e6e5c",
+    "topic": "消费与生活服务",
+    "confidence": "mid"
+  },
+  {
+    "id": "193ca15f-d66c-4f1d-a66f-48965a5eb4e1",
+    "topic": "社交与连接",
+    "confidence": "high"
+  },
+  {
+    "id": "f133d380-7509-4c6f-a7cf-3c55353375bf",
+    "topic": "校园学习与教务",
+    "confidence": "high"
+  },
+  {
+    "id": "4fb7fb15-80ef-475c-9ae2-444038f787b3",
+    "topic": "无障碍 / 助老 / 公益",
+    "confidence": "high"
+  },
+  {
+    "id": "e3f51e36-9d7a-40fc-b75d-dde955b29b84",
+    "topic": "科研与效率工具",
+    "confidence": "high"
+  },
+  {
+    "id": "50edcb4a-6148-405f-a9a0-d73f659dc422",
+    "topic": "游戏与互动叙事",
+    "confidence": "mid"
+  },
+  {
+    "id": "57422009-9f7a-4668-80c0-12d62530bea3",
+    "topic": "内容创作与视频",
+    "confidence": "high"
+  },
+  {
+    "id": "740c3615-b18b-4b9a-b644-00ba2734e896",
+    "topic": "社交与连接",
+    "confidence": "high"
+  },
+  {
+    "id": "6e42271a-fd79-4156-a5fa-9946813d4c3f",
+    "topic": "科研与效率工具",
+    "confidence": "high"
+  },
+  {
+    "id": "3e3bcc4d-25d3-4b5f-b086-732d8cc17b7f",
+    "topic": "文化 / 非遗 / 城市",
+    "confidence": "high"
+  },
+  {
+    "id": "87f44508-2367-4893-9dfb-4b00feb866c2",
+    "topic": "科研与效率工具",
+    "confidence": "high"
+  },
+  {
+    "id": "5bf0fb44-3f46-46fe-931e-74853a144f22",
+    "topic": "科研与效率工具",
+    "confidence": "high"
+  },
+  {
+    "id": "326099f5-9605-4907-adfc-bc78e8479a1b",
+    "topic": "社交与连接",
+    "confidence": "mid"
+  },
+  {
+    "id": "75e94bfd-ba1d-4e80-b6dc-6d5d23b501c7",
+    "topic": "社交与连接",
+    "confidence": "high"
+  },
+  {
+    "id": "8b6bf54c-69b1-4a09-92cb-0b77db01a6f5",
+    "topic": "科研与效率工具",
+    "confidence": "high"
+  },
+  {
+    "id": "33820b82-5121-4b61-a64c-824cfa58d95f",
+    "topic": "社交与连接",
+    "confidence": "high"
+  },
+  {
+    "id": "838abb9f-a9b2-4793-bbad-2f5db8dcf616",
+    "topic": "社交与连接",
+    "confidence": "high"
+  },
+  {
+    "id": "28a25742-31e2-4c10-8657-ff16a4818948",
+    "topic": "社交与连接",
+    "confidence": "high"
+  },
+  {
+    "id": "a27383f4-c551-48f5-aa76-7571539be757",
+    "topic": "科研与效率工具",
+    "confidence": "high"
+  },
+  {
+    "id": "fd694201-3ca3-40bb-842e-389fbc721d78",
+    "topic": "内容创作与视频",
+    "confidence": "mid"
+  },
+  {
+    "id": "f30fba2d-ccb7-4285-86f3-08e1bce80611",
+    "topic": "健康 / 运动 / 医疗",
+    "confidence": "high"
+  },
+  {
+    "id": "c0f33ff3-9914-454c-8b53-84fa3feab040",
+    "topic": "社交与连接",
+    "confidence": "mid"
+  },
+  {
+    "id": "202c70ea-3e95-4d03-a0c6-f16b21d11a40",
+    "topic": "科研与效率工具",
+    "confidence": "high"
+  },
+  {
+    "id": "4ded73b5-2d05-4434-8abc-2e4aba6cd046",
+    "topic": "科研与效率工具",
+    "confidence": "high"
+  },
+  {
+    "id": "21368281-5813-4fb2-a5b7-e8d8cc9d7c72",
+    "topic": "无障碍 / 助老 / 公益",
+    "confidence": "high"
+  },
+  {
+    "id": "6f651853-d6fd-4788-bdfc-4c456cb6ae06",
+    "topic": "文化 / 非遗 / 城市",
+    "confidence": "high"
+  },
+  {
+    "id": "dbb1551f-9c36-4019-8ff9-53a7740d5fad",
+    "topic": "内容创作与视频",
+    "confidence": "high"
+  }
+]

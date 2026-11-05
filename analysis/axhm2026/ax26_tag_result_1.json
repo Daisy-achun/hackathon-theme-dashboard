@@ -1,0 +1,297 @@
+[
+  {
+    "id": "cms00bhfu000l02kympkmmwa0",
+    "topic": "消费与生活服务",
+    "confidence": "mid"
+  },
+  {
+    "id": "cmrzqlpe7000902jimqlknsel",
+    "topic": "消费与生活服务",
+    "confidence": "high"
+  },
+  {
+    "id": "cmrz6mwmj000b02k2ssivhfqd",
+    "topic": "消费与生活服务",
+    "confidence": "mid"
+  },
+  {
+    "id": "cmrzzlykp000702litvnt1fji",
+    "topic": "心理健康与情绪陪伴",
+    "confidence": "mid"
+  },
+  {
+    "id": "pdv8jvv9oe684vl3nvt95o3p",
+    "topic": "无障碍 / 助老 / 公益",
+    "confidence": "low"
+  },
+  {
+    "id": "cmrzbhyq1000302lds2fugnbr",
+    "topic": "科研与效率工具",
+    "confidence": "high"
+  },
+  {
+    "id": "31f8c618-d235-4886-bf08-60f5e1540081",
+    "topic": "科研与效率工具",
+    "confidence": "high"
+  },
+  {
+    "id": "cmrxj7o61000002l7mhfrdgqa",
+    "topic": "消费与生活服务",
+    "confidence": "mid"
+  },
+  {
+    "id": "f730046a-9424-414d-a535-34eb2b36121f",
+    "topic": "科研与效率工具",
+    "confidence": "high"
+  },
+  {
+    "id": "cms0drmdi000002jrklbi93ez",
+    "topic": "校园学习与教务",
+    "confidence": "high"
+  },
+  {
+    "id": "9eb47155-4098-4681-92b2-4e8e28f79eba",
+    "topic": "内容创作与视频",
+    "confidence": "high"
+  },
+  {
+    "id": "cmrz5msgp000802jr5y2iym6x",
+    "topic": "内容创作与视频",
+    "confidence": "high"
+  },
+  {
+    "id": "cmrz2jm3y000302l86zt07y8n",
+    "topic": "游戏与互动叙事",
+    "confidence": "high"
+  },
+  {
+    "id": "0701c3f2-51f3-4844-97dd-1604c5a08de9",
+    "topic": "科研与效率工具",
+    "confidence": "mid"
+  },
+  {
+    "id": "cmrz42bzj000302l1jh6gafrh",
+    "topic": "科研与效率工具",
+    "confidence": "high"
+  },
+  {
+    "id": "cmrzrzo7c000e02l5pqh5g6yq",
+    "topic": "游戏与互动叙事",
+    "confidence": "high"
+  },
+  {
+    "id": "cms0egpgc000802kymgt5emdd",
+    "topic": "科研与效率工具",
+    "confidence": "mid"
+  },
+  {
+    "id": "cmtz5lfs6002z01nmbf58kkew",
+    "topic": "宠物与动物",
+    "confidence": "high"
+  },
+  {
+    "id": "aewujmarjkaztxdzokrjh2l1",
+    "topic": "校园学习与教务",
+    "confidence": "low"
+  },
+  {
+    "id": "fa60066f-5c63-4b94-968c-f4feb0ec3345",
+    "topic": "游戏与互动叙事",
+    "confidence": "high"
+  },
+  {
+    "id": "cmrzr2lgi000a02l7cm5hwveq",
+    "topic": "心理健康与情绪陪伴",
+    "confidence": "high"
+  },
+  {
+    "id": "cmryvp8cz000602l2upraujqb",
+    "topic": "科研与效率工具",
+    "confidence": "high"
+  },
+  {
+    "id": "cms06pa1z000s02jqhlx4t6u5",
+    "topic": "消费与生活服务",
+    "confidence": "high"
+  },
+  {
+    "id": "cmrzwjxa3000j02jpv7d2vxio",
+    "topic": "消费与生活服务",
+    "confidence": "mid"
+  },
+  {
+    "id": "cmrzr5zfn000f02l951k0xdqz",
+    "topic": "科研与效率工具",
+    "confidence": "mid"
+  },
+  {
+    "id": "cmrypyu5e000002i9ojv43inb",
+    "topic": "内容创作与视频",
+    "confidence": "high"
+  },
+  {
+    "id": "cmrz1arx9000002l4ah286wz7",
+    "topic": "文化 / 非遗 / 城市",
+    "confidence": "high"
+  },
+  {
+    "id": "cmryv1idm000002l2haws9pf2",
+    "topic": "就业与职业",
+    "confidence": "high"
+  },
+  {
+    "id": "0a0e5585-a5c8-4442-bb0e-4dd3ea0e16f6",
+    "topic": "游戏与互动叙事",
+    "confidence": "high"
+  },
+  {
+    "id": "cmrytyjei000a02l13ah4u55p",
+    "topic": "内容创作与视频",
+    "confidence": "high"
+  },
+  {
+    "id": "cms0ctic2000602iht3ivrcbh",
+    "topic": "健康 / 运动 / 医疗",
+    "confidence": "mid"
+  },
+  {
+    "id": "cmrzc8nkx000002ktw7jfhhe4",
+    "topic": "校园学习与教务",
+    "confidence": "high"
+  },
+  {
+    "id": "ea455d90-1b35-48e4-89b1-98ff48749925",
+    "topic": "游戏与互动叙事",
+    "confidence": "low"
+  },
+  {
+    "id": "cmryllkjn000002l7czmgmv4g",
+    "topic": "校园学习与教务",
+    "confidence": "high"
+  },
+  {
+    "id": "cmrz6l8cb000502jp4l063fea",
+    "topic": "心理健康与情绪陪伴",
+    "confidence": "mid"
+  },
+  {
+    "id": "cmrwwb17v000002ibg645ehjy",
+    "topic": "校园学习与教务",
+    "confidence": "mid"
+  },
+  {
+    "id": "4a062213-57b6-4f2b-8048-33a6f7494b92",
+    "topic": "消费与生活服务",
+    "confidence": "high"
+  },
+  {
+    "id": "cmrzs82q2001202lb7psdnvdz",
+    "topic": "消费与生活服务",
+    "confidence": "mid"
+  },
+  {
+    "id": "cmrzp22xu000702kybv6p3op7",
+    "topic": "心理健康与情绪陪伴",
+    "confidence": "mid"
+  },
+  {
+    "id": "cmrzwnc9f001602l48ljgpc2x",
+    "topic": "科研与效率工具",
+    "confidence": "high"
+  },
+  {
+    "id": "71c3ef48-5a33-4d42-be2e-0c32d839f65a",
+    "topic": "消费与生活服务",
+    "confidence": "high"
+  },
+  {
+    "id": "cms0le99w000e02laxjoed94k",
+    "topic": "社交与连接",
+    "confidence": "low"
+  },
+  {
+    "id": "b007d11c-3f00-430a-8061-eed1b12375ed",
+    "topic": "游戏与互动叙事",
+    "confidence": "high"
+  },
+  {
+    "id": "d3180c9d-e247-4739-b7ea-2eee89fbd4a9",
+    "topic": "心理健康与情绪陪伴",
+    "confidence": "high"
+  },
+  {
+    "id": "cmrylpdyy000602jumkp5d6ho",
+    "topic": "消费与生活服务",
+    "confidence": "high"
+  },
+  {
+    "id": "cmrzsswgb000402k2bkjeo0yo",
+    "topic": "科研与效率工具",
+    "confidence": "mid"
+  },
+  {
+    "id": "cmrylmh4l000002jv9ntggbie",
+    "topic": "健康 / 运动 / 医疗",
+    "confidence": "high"
+  },
+  {
+    "id": "cmryvv43d000302l5sawci4yc",
+    "topic": "游戏与互动叙事",
+    "confidence": "high"
+  },
+  {
+    "id": "cmrzs1kwy000o02l5mkzo4y4j",
+    "topic": "内容创作与视频",
+    "confidence": "high"
+  },
+  {
+    "id": "cms02yban000m02kxt6z1focu",
+    "topic": "游戏与互动叙事",
+    "confidence": "high"
+  },
+  {
+    "id": "cmrz1zd63000002l84fphwjd3",
+    "topic": "消费与生活服务",
+    "confidence": "high"
+  },
+  {
+    "id": "cmrz90l7t000702jr7in9ox8o",
+    "topic": "科研与效率工具",
+    "confidence": "high"
+  },
+  {
+    "id": "cmrzw7byr000m02jgjk13vp0a",
+    "topic": "健康 / 运动 / 医疗",
+    "confidence": "high"
+  },
+  {
+    "id": "cms0j4u9z000302k1fbmkcixo",
+    "topic": "科研与效率工具",
+    "confidence": "mid"
+  },
+  {
+    "id": "cmrzu8mmj000v02l5fwl7srqx",
+    "topic": "心理健康与情绪陪伴",
+    "confidence": "high"
+  },
+  {
+    "id": "cmrylp94j000302juqw59a47a",
+    "topic": "消费与生活服务",
+    "confidence": "high"
+  },
+  {
+    "id": "cmrzz76xe000302l7i2m9uebg",
+    "topic": "健康 / 运动 / 医疗",
+    "confidence": "high"
+  },
+  {
+    "id": "cms00kn7c000002i9m763wdkn",
+    "topic": "科研与效率工具",
+    "confidence": "high"
+  },
+  {
+    "id": "cmryvrum9000602l7g4o7boke",
+    "topic": "健康 / 运动 / 医疗",
+    "confidence": "high"
+  }
+]

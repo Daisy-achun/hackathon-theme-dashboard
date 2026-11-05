@@ -1,0 +1,12 @@
+{
+  "fetched_at": "2026-11-05T06:26:30.477683+00:00",
+  "pages": [
+    {
+      "page": 8,
+      "url": "https://plume.hackmit.org/api/v3/projects/gallery?hackathon_id=hack-2026&page=8",
+      "count": 24,
+      "total": 299,
+      "error": null
+    }
+  ]
+}

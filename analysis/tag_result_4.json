@@ -1,0 +1,457 @@
+[
+  {
+    "id": "pr-AfJYZQKslDpcDKI",
+    "topic": "科研与效率工具",
+    "confidence": "high"
+  },
+  {
+    "id": "pr-k13DLUcqHhpsGae",
+    "topic": "健康 / 运动 / 医疗",
+    "confidence": "high"
+  },
+  {
+    "id": "pr-wbC5V5JvDWItwHb",
+    "topic": "游戏与互动叙事",
+    "confidence": "high"
+  },
+  {
+    "id": "pr-IJlYOrIwqgMOrjS",
+    "topic": "内容创作与视频",
+    "confidence": "high"
+  },
+  {
+    "id": "pr-WeoYdUHHk82VZRq",
+    "topic": "消费与生活服务",
+    "confidence": "high"
+  },
+  {
+    "id": "pr-h7TdexXdN5eCcFz",
+    "topic": "健康 / 运动 / 医疗",
+    "confidence": "high"
+  },
+  {
+    "id": "pr-5DWfgyGuRuaJot4",
+    "topic": "健康 / 运动 / 医疗",
+    "confidence": "high"
+  },
+  {
+    "id": "pr-y8oPX42R8H5Z0Fq",
+    "topic": "健康 / 运动 / 医疗",
+    "confidence": "high"
+  },
+  {
+    "id": "pr-1QcxKZORkwdZrki",
+    "topic": "校园学习与教务",
+    "confidence": "high"
+  },
+  {
+    "id": "pr-JY27X7HPkEeNHV6",
+    "topic": "就业与职业",
+    "confidence": "high"
+  },
+  {
+    "id": "pr-9KSWItcYPXJIkdZ",
+    "topic": "无障碍 / 助老 / 公益",
+    "confidence": "high"
+  },
+  {
+    "id": "pr-J0wqDmwPR3QcxZu",
+    "topic": "内容创作与视频",
+    "confidence": "high"
+  },
+  {
+    "id": "pr-jSDCYnMXJFk7OG9",
+    "topic": "环保与可持续",
+    "confidence": "mid"
+  },
+  {
+    "id": "pr-p2eQedFQNbO7J2w",
+    "topic": "消费与生活服务",
+    "confidence": "high"
+  },
+  {
+    "id": "pr-i58Hvu0XxiFuJN9",
+    "topic": "心理健康与情绪陪伴",
+    "confidence": "high"
+  },
+  {
+    "id": "pr-2SrOTvAOq2FGXdP",
+    "topic": "科研与效率工具",
+    "confidence": "high"
+  },
+  {
+    "id": "pr-PCbKcSlePEXu1d8",
+    "topic": "游戏与互动叙事",
+    "confidence": "high"
+  },
+  {
+    "id": "pr-U68oP74umoEO2fk",
+    "topic": "内容创作与视频",
+    "confidence": "high"
+  },
+  {
+    "id": "pr-AGs4tVkn0GYqqlE",
+    "topic": "科研与效率工具",
+    "confidence": "mid"
+  },
+  {
+    "id": "pr-TeT0ppk22bzaLzm",
+    "topic": "科研与效率工具",
+    "confidence": "high"
+  },
+  {
+    "id": "pr-sgfkLFBgCMRk9ff",
+    "topic": "内容创作与视频",
+    "confidence": "high"
+  },
+  {
+    "id": "pr-7dIdh0ZBh0fOtm9",
+    "topic": "健康 / 运动 / 医疗",
+    "confidence": "high"
+  },
+  {
+    "id": "pr-xAUpRuU3McvfxVM",
+    "topic": "科研与效率工具",
+    "confidence": "high"
+  },
+  {
+    "id": "pr-fsbwGptWodMWGe5",
+    "topic": "就业与职业",
+    "confidence": "mid"
+  },
+  {
+    "id": "pr-FZisBLkGKXNRcO4",
+    "topic": "内容创作与视频",
+    "confidence": "high"
+  },
+  {
+    "id": "pr-pWtJwCjB0kGXt1p",
+    "topic": "校园学习与教务",
+    "confidence": "low"
+  },
+  {
+    "id": "pr-yS4lS1wFYdqyOGh",
+    "topic": "环保与可持续",
+    "confidence": "high"
+  },
+  {
+    "id": "pr-wZcTr0blpNiAY9q",
+    "topic": "校园学习与教务",
+    "confidence": "high"
+  },
+  {
+    "id": "pr-dS6XSxg0cX6tbVm",
+    "topic": "科研与效率工具",
+    "confidence": "high"
+  },
+  {
+    "id": "pr-QNB1WfrWKgmX4EZ",
+    "topic": "科研与效率工具",
+    "confidence": "high"
+  },
+  {
+    "id": "pr-hmCjsezsCtHuuJr",
+    "topic": "无障碍 / 助老 / 公益",
+    "confidence": "high"
+  },
+  {
+    "id": "pr-Hj74OUBOrbJwzEP",
+    "topic": "环保与可持续",
+    "confidence": "high"
+  },
+  {
+    "id": "pr-w01gQs2r3cCBcFe",
+    "topic": "游戏与互动叙事",
+    "confidence": "high"
+  },
+  {
+    "id": "pr-10lyxmV7lmcOnli",
+    "topic": "科研与效率工具",
+    "confidence": "mid"
+  },
+  {
+    "id": "pr-J9UB9lyO3dyJ4ky",
+    "topic": "健康 / 运动 / 医疗",
+    "confidence": "high"
+  },
+  {
+    "id": "pr-dLk8VeUsWV2voA7",
+    "topic": "消费与生活服务",
+    "confidence": "high"
+  },
+  {
+    "id": "pr-KhKDMe6taqL6NPV",
+    "topic": "就业与职业",
+    "confidence": "high"
+  },
+  {
+    "id": "pr-PrK19SkhzqolKOW",
+    "topic": "消费与生活服务",
+    "confidence": "mid"
+  },
+  {
+    "id": "pr-43EuvwN2IARfyvj",
+    "topic": "科研与效率工具",
+    "confidence": "high"
+  },
+  {
+    "id": "pr-SOanHtEIzGhw5Pk",
+    "topic": "游戏与互动叙事",
+    "confidence": "high"
+  },
+  {
+    "id": "pr-6r2fMrRKrz8xTVN",
+    "topic": "消费与生活服务",
+    "confidence": "high"
+  },
+  {
+    "id": "pr-YPNhQLzuEznDeOv",
+    "topic": "健康 / 运动 / 医疗",
+    "confidence": "high"
+  },
+  {
+    "id": "pr-SHlZiKD1oAJtlph",
+    "topic": "校园学习与教务",
+    "confidence": "high"
+  },
+  {
+    "id": "pr-ju3qOYVFVBGSnLz",
+    "topic": "环保与可持续",
+    "confidence": "high"
+  },
+  {
+    "id": "pr-OldXFH3ovMmOtC1",
+    "topic": "校园学习与教务",
+    "confidence": "high"
+  },
+  {
+    "id": "pr-HPf0ZNVxDpxRldz",
+    "topic": "科研与效率工具",
+    "confidence": "high"
+  },
+  {
+    "id": "pr-9lMOWSlRgxjoiMf",
+    "topic": "消费与生活服务",
+    "confidence": "high"
+  },
+  {
+    "id": "pr-93CsQUKQp0D4rcN",
+    "topic": "安全与反诈",
+    "confidence": "mid"
+  },
+  {
+    "id": "pr-LNJZnnQkAFIXwbu",
+    "topic": "安全与反诈",
+    "confidence": "high"
+  },
+  {
+    "id": "pr-Tr5nqi6JaVpY6gS",
+    "topic": "心理健康与情绪陪伴",
+    "confidence": "high"
+  },
+  {
+    "id": "pr-aYMqn5E2Uaq2k6V",
+    "topic": "环保与可持续",
+    "confidence": "low"
+  },
+  {
+    "id": "pr-wbTmFxSP4xc1fkU",
+    "topic": "无障碍 / 助老 / 公益",
+    "confidence": "high"
+  },
+  {
+    "id": "pr-pSBOQmUVoCtFk0o",
+    "topic": "消费与生活服务",
+    "confidence": "mid"
+  },
+  {
+    "id": "pr-JnH01K7STIjm5JO",
+    "topic": "消费与生活服务",
+    "confidence": "high"
+  },
+  {
+    "id": "pr-CZsfdUnJpHoNUNf",
+    "topic": "无障碍 / 助老 / 公益",
+    "confidence": "high"
+  },
+  {
+    "id": "pr-0aEvVDafp6I6HIi",
+    "topic": "科研与效率工具",
+    "confidence": "high"
+  },
+  {
+    "id": "pr-pyhCkDMDue6FqvO",
+    "topic": "环保与可持续",
+    "confidence": "high"
+  },
+  {
+    "id": "pr-EJs4Kcudx7yHUlV",
+    "topic": "消费与生活服务",
+    "confidence": "high"
+  },
+  {
+    "id": "pr-sAHEoFxq1eYh05W",
+    "topic": "科研与效率工具",
+    "confidence": "low"
+  },
+  {
+    "id": "pr-IPtMQggRL982zOC",
+    "topic": "科研与效率工具",
+    "confidence": "high"
+  },
+  {
+    "id": "pr-ZYgnSlvvu8NxIHW",
+    "topic": "健康 / 运动 / 医疗",
+    "confidence": "high"
+  },
+  {
+    "id": "pr-u3h59XMHG9KrXKw",
+    "topic": "心理健康与情绪陪伴",
+    "confidence": "mid"
+  },
+  {
+    "id": "pr-vZ5UYvmAVHvlnkL",
+    "topic": "校园学习与教务",
+    "confidence": "high"
+  },
+  {
+    "id": "pr-Xl0IazIWCcrw1zP",
+    "topic": "农业与产业",
+    "confidence": "high"
+  },
+  {
+    "id": "pr-O6ja2Ofu1jvCZqB",
+    "topic": "环保与可持续",
+    "confidence": "high"
+  },
+  {
+    "id": "pr-6TI1KsGOfJZBGgq",
+    "topic": "安全与反诈",
+    "confidence": "high"
+  },
+  {
+    "id": "pr-MOUcD8VjeVwDeHA",
+    "topic": "科研与效率工具",
+    "confidence": "high"
+  },
+  {
+    "id": "pr-G78bkC4xYxdEON4",
+    "topic": "校园学习与教务",
+    "confidence": "high"
+  },
+  {
+    "id": "pr-3LGrTUW3fjBspMM",
+    "topic": "健康 / 运动 / 医疗",
+    "confidence": "mid"
+  },
+  {
+    "id": "pr-77jCKdIFZ2ZHMFj",
+    "topic": "无障碍 / 助老 / 公益",
+    "confidence": "high"
+  },
+  {
+    "id": "pr-cHpWhXPnkwQipuq",
+    "topic": "内容创作与视频",
+    "confidence": "high"
+  },
+  {
+    "id": "pr-Xzs9apTSjqv2DE6",
+    "topic": "文化 / 非遗 / 城市",
+    "confidence": "high"
+  },
+  {
+    "id": "pr-5q3AeRyfF3UVQzI",
+    "topic": "环保与可持续",
+    "confidence": "high"
+  },
+  {
+    "id": "pr-ejAdpX4rABwscvO",
+    "topic": "健康 / 运动 / 医疗",
+    "confidence": "low"
+  },
+  {
+    "id": "pr-xuneO8lQwEiVByi",
+    "topic": "内容创作与视频",
+    "confidence": "high"
+  },
+  {
+    "id": "pr-9tNyv5oUvIn4ZNK",
+    "topic": "科研与效率工具",
+    "confidence": "high"
+  },
+  {
+    "id": "pr-cRZ1L7y8udLTIpV",
+    "topic": "健康 / 运动 / 医疗",
+    "confidence": "high"
+  },
+  {
+    "id": "pr-zfP5pkRl4RJsnyQ",
+    "topic": "游戏与互动叙事",
+    "confidence": "high"
+  },
+  {
+    "id": "pr-RUop8RD82DFOlwn",
+    "topic": "健康 / 运动 / 医疗",
+    "confidence": "high"
+  },
+  {
+    "id": "pr-DgmqiTxmyKSCmXS",
+    "topic": "内容创作与视频",
+    "confidence": "high"
+  },
+  {
+    "id": "pr-HvrmpGlsa5h27Zy",
+    "topic": "健康 / 运动 / 医疗",
+    "confidence": "high"
+  },
+  {
+    "id": "pr-fDRGZMYsRT9lxDT",
+    "topic": "科研与效率工具",
+    "confidence": "high"
+  },
+  {
+    "id": "pr-D3EO9WHIW2xcQnK",
+    "topic": "社交与连接",
+    "confidence": "mid"
+  },
+  {
+    "id": "pr-H6bikw7u3rqt4o9",
+    "topic": "校园学习与教务",
+    "confidence": "high"
+  },
+  {
+    "id": "pr-qbj6WS7WyyUIB9W",
+    "topic": "健康 / 运动 / 医疗",
+    "confidence": "high"
+  },
+  {
+    "id": "pr-TKyZDCwdRcdp8wx",
+    "topic": "校园学习与教务",
+    "confidence": "high"
+  },
+  {
+    "id": "pr-wzwd5XQcpbheHM0",
+    "topic": "健康 / 运动 / 医疗",
+    "confidence": "high"
+  },
+  {
+    "id": "pr-GTDgzvHu6UNaCWa",
+    "topic": "社交与连接",
+    "confidence": "low"
+  },
+  {
+    "id": "pr-nGExHOWcOjWdv84",
+    "topic": "消费与生活服务",
+    "confidence": "mid"
+  },
+  {
+    "id": "pr-H426v3rdu843Vvz",
+    "topic": "科研与效率工具",
+    "confidence": "high"
+  },
+  {
+    "id": "pr-v2nL0TZrtHFGc2m",
+    "topic": "内容创作与视频",
+    "confidence": "high"
+  }
+]

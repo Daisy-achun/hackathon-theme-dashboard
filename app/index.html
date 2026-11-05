@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>高校黑客松 · 作品主题看板</title>
+<link rel="stylesheet" href="./css/tokens.css"/>
+<link rel="stylesheet" href="./css/base.css"/>
+<link rel="stylesheet" href="./css/components.css"/>
+</head>
+<body>
+<header class="top">
+  <div class="brand">
+    <b>高校黑客松 · 作品主题看板</b>
+    <span>LLM 主题标注 · AX / HM 分年对照 + 知乎 + 腾讯PCG</span>
+  </div>
+  <nav class="tabs" id="tabs" aria-label="看板分区">
+    <button type="button" data-tab="overview" class="active">总览图表</button>
+    <button type="button" data-tab="browse">原帖浏览</button>
+    <button type="button" data-tab="events">赛事说明</button>
+  </nav>
+</header>
+<main>
+  <section id="tab-overview" class="tab active">
+    <div class="card">
+      <div class="section-head">
+        <h2>口径与数据状态</h2>
+        <div class="seg-wrap">
+          <div class="seg" id="src-seg" role="group" aria-label="赛事"></div>
+        </div>
+      </div>
+      <p class="hint">按作品标题与简介，用大模型打<strong>单一主主题</strong>标签（15 类互斥）。腾讯PCG 仅为<strong>获奖短名单</strong>（N=12），非全量投稿。</p>
+      <div class="badge-row">
+        <span class="badge ok">作品级 LLM 标注 · 15 主题互斥</span>
+        <span class="badge ok" id="pool-badge">—</span>
+        <span class="badge" id="src-badge">当前：全部</span>
+        <span class="badge warn" id="conf-badge">置信度统计</span>
+      </div>
+      <div class="callout ok">
+        <strong>主分类 = LLM topic。</strong>
+        点击条形可跳转浏览。新增赛事：改 <code>data/sources.json</code> 并放入 works JSON 即可。
+      </div>
+      <div class="kpis" id="overview-kpis"></div>
+    </div>
+
+    <div class="card" id="topic-card">
+      <h2>作品主题分布 <span class="tag llm">LLM · 单选互斥</span></h2>
+      <p class="hint" id="topic-hint">对当前数据源内嵌作品按 topic 现场计数。分母 = 当前 N。</p>
+      <p class="topic-order-note">排序：按数量降序；分类体系固定为 15 类。</p>
+      <div id="topic-bars"></div>
+    </div>
+
+    <div class="card" id="compare-card">
+      <div class="section-head">
+        <h2><span id="compare-title">赛事对照 · 主题占比热力图</span> <span class="tag">行=15 主题 · 列=赛事</span></h2>
+        <div class="seg" id="compare-metric" role="group" aria-label="热力图统计口径">
+          <button type="button" data-metric="share" class="active" aria-pressed="true">占比</button>
+          <button type="button" data-metric="count" aria-pressed="false">数量</button>
+        </div>
+      </div>
+      <p class="hint" id="compare-hint">格子 = 该赛作品中该主题占比。深蓝更高；腾讯PCG 样本极小（获奖 12），占比波动大，仅供参考。</p>
+      <div id="compare-bars"></div>
+    </div>
+  </section>
+
+  <section id="tab-browse" class="tab">
+    <div class="card">
+      <div class="section-head">
+        <h2>原帖浏览</h2>
+        <div class="seg-wrap">
+          <div class="seg" id="browse-src-seg" role="group" aria-label="赛事"></div>
+        </div>
+      </div>
+      <p class="hint">按 <strong>LLM 主题</strong>筛选；卡片展示主题标签，可选看官方 Theme/Track。</p>
+      <div id="chart-filter-chip" class="chart-filter-chip" aria-live="polite">
+        <span id="chart-filter-text"></span>
+        <button type="button" id="chart-filter-clear">清除筛选</button>
+      </div>
+      <div class="toolbar" id="browse-toolbar">
+        <input type="search" id="q" placeholder="搜索标题 / 简介 / 主题…" />
+        <select id="topic-filter" aria-label="主题"><option value="">全部主题</option></select>
+        <span class="count">显示 <b id="shown-n">0</b> / <span id="total-n">0</span></span>
+      </div>
+      <div id="work-grid" class="work-grid"></div>
+      <div id="browse-empty" class="empty" hidden>
+        <h3>没有匹配作品</h3>
+        <p>试试清空筛选或换数据源。</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="tab-events" class="tab">
+    <div class="card">
+      <h2>赛事说明</h2>
+      <p class="hint">精选有公开参赛数的场次。工程国赛与游戏／小程序／公益黑客松应分层看，勿混成假主题占比。</p>
+      <div class="cards" id="event-cards"></div>
+    </div>
+  </section>
+
+  <footer class="page">加载中…</footer>
+</main>
+
+<script type="module" src="./js/app.js"></script>
+</body>
+</html>

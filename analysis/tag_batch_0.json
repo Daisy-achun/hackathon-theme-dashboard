@@ -1,0 +1,1953 @@
+[
+  {
+    "id": "ac8bf73b-2a16-4579-a0d6-c2d97d89ce8e",
+    "src": "ax",
+    "title": "「四时」Forbites",
+    "desc": "留学生定制化做饭支持平台",
+    "theme": "One World 智能向善",
+    "tracks": [
+      "Paraflow：没有设计师？",
+      "让AI真正进入生活，生活中的每个需求都能被开发者重做一次。",
+      "赛博乡愁：AI重构地域文化密码",
+      "如果记忆能说话，请让我们听到它的声音"
+    ],
+    "tags": [
+      "JavaScript",
+      "HTML5",
+      "CSS3",
+      "Python",
+      "Flask",
+      "SQLite",
+      "SQLAlchemy"
+    ]
+  },
+  {
+    "id": "53afd753-eff3-44d4-bbd7-31829e543a6f",
+    "src": "ax",
+    "title": "<<button>>",
+    "desc": "<<<一个按钮>>>",
+    "theme": "Just Do It 脑洞",
+    "tracks": [
+      "Paraflow：没有设计师？"
+    ],
+    "tags": [
+      "Node.js"
+    ]
+  },
+  {
+    "id": "f71bae31-587a-489e-8523-ab872d541390",
+    "src": "ax",
+    "title": "0123灵感即刻打印",
+    "desc": "客户使用图片，利用AI进行3D建模，然后加上3D打印形成模型",
+    "theme": "Just Do It 脑洞",
+    "tracks": [
+      "幽灵合作者（Ghost Collaborator）——构建多智能体协作机制，从工具到协同智能的跃迁"
+    ],
+    "tags": [
+      "Next.js",
+      "TypeScript"
+    ]
+  },
+  {
+    "id": "8a028389-4203-4f5f-809a-cf26e0c4d922",
+    "src": "ax",
+    "title": "2000年7月27日 天气 🌧",
+    "desc": "私人定制疗愈游戏：童年创伤靶向药",
+    "theme": "Gamify 游戏万物",
+    "tracks": [
+      "Paraflow：没有设计师？",
+      "脑洞狂欢节：召唤未来AI App",
+      "和MiniMax Agent一起重构人机协作的边界",
+      "Kimi For Vibe Coding 赛道",
+      "Clacky · Product v0.1：Build Something real",
+      "共享算力",
+      "让AI真正进入生活，生活中的每个需求都能被开发者重做一次。"
+    ],
+    "tags": [
+      "Stable Diffusion"
+    ]
+  },
+  {
+    "id": "05e617c2-7379-4df0-9b57-7d519308220e",
+    "src": "ax",
+    "title": "2分之3次方（xDIMScreen）",
+    "desc": "2分之3次方是一款视错觉解谜裸眼3d游戏。三体人将地球画进了画里面，而你具有罕见的跃升维度的能力，你需移动裸眼视角，利用视差，拼合三维宇宙碎片，体验成为歌者文明的快乐，将二维的画变成三维世界吧！",
+    "theme": "Just Do It 脑洞",
+    "tracks": [
+      "Reimagining Spatial Interaction/重新思考空间计算交互方式"
+    ],
+    "tags": [
+      "MediaPipe",
+      "GitHub"
+    ]
+  },
+  {
+    "id": "37e0794b-b906-4188-b742-d12dcd204896",
+    "src": "ax",
+    "title": "A-Sync Agent & V-Link Network",
+    "desc": "“会整理、会行动、会撮合”的AI秘书。用户只需授权 Notion，并把任何信息在微信中转发给企业微信客服“知桥”，后端就会用大模型自动解析、提取并结构化入库到个人 Notion，同时触发智能代理进行行程规划、数据整理与日程安排。知桥还提供一个撮合平台，让用户把需求转化为“可被匹配的人与服务”，逐步形成跨行业的可信生态。所有数据存放于专属数据库，强调安全可控。",
+    "theme": "ReMake 重新发明",
+    "tracks": [
+      "幽灵合作者（Ghost Collaborator）——构建多智能体协作机制，从工具到协同智能的跃迁",
+      "脑洞狂欢节：召唤未来AI App",
+      "让AI真正进入生活，生活中的每个需求都能被开发者重做一次。",
+      "Clacky · Product v0.1：Build Something real",
+      "Break the “No” - EvenRealities AR Challenge --- 「破界而行」: 用EvenRealities探索虚拟与现实的边界",
+      "Phantom Hunter AI Agent",
+      "AI创新应用赛道：用AI Coding，推动世界前进一小步",
+      "Multi-Agent赛道：与CAMEL-AI一起构建强大多智能体系统"
+    ],
+    "tags": [
+      "React",
+      "Node.js",
+      "Express"
+    ]
+  },
+  {
+    "id": "5ef9f4e0-0932-4199-8a73-288bfeba1d5c",
+    "src": "ax",
+    "title": "a42z.ai",
+    "desc": "世界首个 Agentic AI 黑客松评委",
+    "theme": "ReMake 重新发明",
+    "tracks": [
+      "Paraflow：没有设计师？",
+      "Clacky · Product v0.1：Build Something real",
+      "用 Dify 打造你的 AI 智能操作官 (Build Your Intelligent Operating Layer with Dify)：构建能执行、能判断、能接入设备的智能工作系统",
+      "AI 时代的云部署实操挑战",
+      "和MiniMax Agent一起重构人机协作的边界",
+      "Phantom Hunter AI Agent",
+      "幽灵合作者（Ghost Collaborator）——构建多智能体协作机制，从工具到协同智能的跃迁"
+    ],
+    "tags": [
+      "Next.js",
+      "React",
+      "Python",
+      "RAG",
+      "Multi-Agent"
+    ]
+  },
+  {
+    "id": "6ed46053-4b20-40b3-80bd-349d1950c463",
+    "src": "ax",
+    "title": "Afterlife",
+    "desc": "Afterlife是基于Apple Vision Pro的艺术重生系统，通过VR艺术重建与双智能体交互，让消失的艺术作品在数字世界获得政治能动性，成为探索后人类可能性的实验载体。",
+    "theme": "Just Do It 脑洞",
+    "tracks": [
+      "赛博乡愁：AI重构地域文化密码",
+      "Unstoppable Markets 永动市场",
+      "Reimagining Spatial Interaction/重新思考空间计算交互方式"
+    ],
+    "tags": [
+      "Unity",
+      "Supabase",
+      "GPT",
+      "DeepSeek",
+      "Web3.js",
+      "AR/VR"
+    ]
+  },
+  {
+    "id": "6a1ab667-93e7-4705-8d23-f644a3965b34",
+    "src": "ax",
+    "title": "AgentCrossing",
+    "desc": "AI 驱动的体验交换平台，让你“成为另一个人”过一天。",
+    "theme": "ReMake 重新发明",
+    "tracks": [
+      "Clacky · Product v0.1：Build Something real",
+      "Kimi For Vibe Coding 赛道",
+      "赛博乡愁：AI重构地域文化密码",
+      "用 Dify 打造你的 AI 智能操作官 (Build Your Intelligent Operating Layer with Dify)：构建能执行、能判断、能接入设备的智能工作系统",
+      "和MiniMax Agent一起重构人机协作的边界",
+      "让AI真正进入生活，生活中的每个需求都能被开发者重做一次。"
+    ],
+    "tags": [
+      "多智能体",
+      "开发工具"
+    ]
+  },
+  {
+    "id": "13c1e943-a8d3-46bb-bac9-3cedd35401f6",
+    "src": "ax",
+    "title": "Agentic Factoria",
+    "desc": "The NLDF project represents a cutting-edge fusion of artificial intelligence and industrial automation, creating an intelligent factory simulation system that demonstrates the future of Industry 4.0. This system uses natural language processing and AI agents to autonomously manag",
+    "theme": "ReMake 重新发明",
+    "tracks": [
+      "设备不是孤岛：语言即指令",
+      "AI x 区块链：AI Agent 自主协作与链上经济系统",
+      "Multi-Agent赛道：与CAMEL-AI一起构建强大多智能体系统",
+      "和MiniMax Agent一起重构人机协作的边界",
+      "Kimi For Vibe Coding 赛道",
+      "幽灵合作者（Ghost Collaborator）——构建多智能体协作机制，从工具到协同智能的跃迁",
+      "BNB Chain AI 先锋：重塑链上智能未来"
+    ],
+    "tags": [
+      "SQLite",
+      "OpenAI",
+      "GPT"
+    ]
+  },
+  {
+    "id": "53c376f1-c3d8-4f7a-9841-5e9ef662bb4e",
+    "src": "ax",
+    "title": "Agora",
+    "desc": "把知识做成有性格的容器，它们在思考、争辩、交流中生长出新的想法",
+    "theme": "Just Do It 脑洞",
+    "tracks": [
+      "和MiniMax Agent一起重构人机协作的边界",
+      "幽灵合作者（Ghost Collaborator）——构建多智能体协作机制，从工具到协同智能的跃迁",
+      "如果记忆能说话，请让我们听到它的声音",
+      "脑洞狂欢节：召唤未来AI App",
+      "Kimi For Vibe Coding 赛道",
+      "Multi-Agent赛道：与CAMEL-AI一起构建强大多智能体系统",
+      "Phantom Hunter AI Agent"
+    ],
+    "tags": [
+      "AR/VR"
+    ]
+  },
+  {
+    "id": "453e7f4d-74ae-4f93-a154-501a474fd1fc",
+    "src": "ax",
+    "title": "AI Watch Buddy",
+    "desc": "AI Watch Buddy 是全球首个实时同步看视频的 Live2D AI 伙伴。具备同步陪看视频、主动语音交互、长期学习成长三大能力，将单向内容消费变成双向情感陪伴。",
+    "theme": "ReMake 重新发明",
+    "tracks": [
+      "Paraflow：没有设计师？",
+      "让AI真正进入生活，生活中的每个需求都能被开发者重做一次。",
+      "Kimi For Vibe Coding 赛道",
+      "AI 时代的云部署实操挑战",
+      "和MiniMax Agent一起重构人机协作的边界",
+      "对话式 AI Agent：基于 TEN Framework 的语音 AI 交互创作"
+    ],
+    "tags": [
+      "Next.js",
+      "React",
+      "CSS3",
+      "Tailwind CSS",
+      "shadcn/ui",
+      "FastAPI",
+      "Minimax",
+      "Gemini",
+      "RAG",
+      "TTS"
+    ]
+  },
+  {
+    "id": "df6def62-f7b1-41cb-bd56-c197782341b9",
+    "src": "ax",
+    "title": "AllStory",
+    "desc": "剧本嵌入式跑团DM Agent",
+    "theme": "Just Do It 脑洞",
+    "tracks": [
+      "Paraflow：没有设计师？",
+      "Kimi For Vibe Coding 赛道",
+      "让AI真正进入生活，生活中的每个需求都能被开发者重做一次。"
+    ],
+    "tags": [
+      "Next.js",
+      "Python",
+      "Kimi"
+    ]
+  },
+  {
+    "id": "42b0447a-8e40-42fe-9f8b-4236c9ac858a",
+    "src": "ax",
+    "title": "AlumniSphere",
+    "desc": "AlumniSphere是一个集成了同学录、地图定位、未来寄语、AI语音交互和AI智能问答等多种功能的现代化校友互动平台。",
+    "theme": "Just Do It 脑洞",
+    "tracks": [
+      "Paraflow：没有设计师？",
+      "幽灵合作者（Ghost Collaborator）——构建多智能体协作机制，从工具到协同智能的跃迁",
+      "Kimi For Vibe Coding 赛道",
+      "Phantom Hunter AI Agent",
+      "云上生长，智能体进化论",
+      "让AI真正进入生活，生活中的每个需求都能被开发者重做一次。",
+      "对话式 AI Agent：基于 TEN Framework 的语音 AI 交互创作"
+    ],
+    "tags": [
+      "Vue.js",
+      "TypeScript",
+      "CSS3",
+      "Vite",
+      "Python",
+      "PHP"
+    ]
+  },
+  {
+    "id": "b14d7d6d-3a11-4aa8-a294-a7d2b879cea6",
+    "src": "ax",
+    "title": "Amora",
+    "desc": "这是一款基于 AI Agent 的创新恋爱辅助产品，旨在帮助 25 岁以下的年轻用户更自然、更安全地推进亲密关系。系统通过分析线下语音语气、心率波动（结合智能硬件）以及线上聊天记录，实时提供“恋爱策略”和话术提醒，避免因直男或直女式表达而错失良机。同时，App 会根据用户关系阶段，从“朋友 → 暧昧 → 恋爱”智能制定下一步行动计划，并结合日历与社交媒体灵感推荐，打造沉浸式的恋爱旅程。它不仅是恋爱中的“军师”，更是连接两颗心的温暖助手。",
+    "theme": "All We Do 何以为人",
+    "tracks": [
+      "和MiniMax Agent一起重构人机协作的边界",
+      "如果记忆能说话，请让我们听到它的声音"
+    ],
+    "tags": [
+      "Swift",
+      "iOS",
+      "Python",
+      "Minimax"
+    ]
+  },
+  {
+    "id": "8f64b6ab-c8d9-4d47-b053-abeeb9748ea8",
+    "src": "ax",
+    "title": "AniCap",
+    "desc": "一个基于地图与AI识别的“生物发现与分享”平台，为热爱自然、关注生态的人群搭建连接彼此与自然生命的桥梁。",
+    "theme": "One World 智能向善",
+    "tracks": [
+      "用 Dify 打造你的 AI 智能操作官 (Build Your Intelligent Operating Layer with Dify)：构建能执行、能判断、能接入设备的智能工作系统",
+      "让AI真正进入生活，生活中的每个需求都能被开发者重做一次。",
+      "AI创新应用赛道：用AI Coding，推动世界前进一小步"
+    ],
+    "tags": [
+      "Flask",
+      "Figma"
+    ]
+  },
+  {
+    "id": "7f39d95e-2e4b-4cf4-b44f-b067b02d1e97",
+    "src": "ax",
+    "title": "AnySpecs",
+    "desc": "重新定义AI上下文管理新范式",
+    "theme": "ReMake 重新发明",
+    "tracks": [
+      "幽灵合作者（Ghost Collaborator）——构建多智能体协作机制，从工具到协同智能的跃迁",
+      "Paraflow：没有设计师？",
+      "Kimi For Vibe Coding 赛道",
+      "Clacky · Product v0.1：Build Something real",
+      "和MiniMax Agent一起重构人机协作的边界",
+      "Phantom Hunter AI Agent",
+      "让AI真正进入生活，生活中的每个需求都能被开发者重做一次。"
+    ],
+    "tags": [
+      "Node.js",
+      "Python",
+      "Express",
+      "OpenAI",
+      "Docker",
+      "GitHub",
+      "Git"
+    ]
+  },
+  {
+    "id": "5ae9d3d0-a352-4c14-a740-42c5904e5d10",
+    "src": "ax",
+    "title": "ArXivBuddy",
+    "desc": "ArXivBuddy 是一个面向科研工作者和学术爱好者的 AI 驱动学术论文发现与推荐平台。它结合用户自定义提示词（Prompt）、Zotero 文献库分析和 arXiv 论文抓取，能够根据用户的研究兴趣和文献阅读历史，自动推荐每日最新的高相关性论文，并通过邮件推送给用户。项目支持多种主流 LLM（如 OpenAI、Ollama 等），可自定义研究兴趣（提示词）和推荐语言（中、英、日、韩等），适合个性化学术信息获取。",
+    "theme": "Just Do It 脑洞",
+    "tracks": [
+      "AI 时代的云部署实操挑战",
+      "AI创新应用赛道：用AI Coding，推动世界前进一小步",
+      "Kimi For Vibe Coding 赛道"
+    ],
+    "tags": [
+      "HTML5",
+      "Bootstrap",
+      "Python",
+      "Flask",
+      "OpenAI",
+      "Ollama"
+    ]
+  },
+  {
+    "id": "f2667112-9082-48bf-ad8a-60518a9cc1b3",
+    "src": "ax",
+    "title": "AskUI",
+    "desc": "「AskUI」MCP让所有AI都能拥有生成原生可交互组件的能力",
+    "theme": "ReMake 重新发明",
+    "tracks": [
+      "Paraflow：没有设计师？",
+      "幽灵合作者（Ghost Collaborator）——构建多智能体协作机制，从工具到协同智能的跃迁",
+      "Kimi For Vibe Coding 赛道",
+      "和MiniMax Agent一起重构人机协作的边界",
+      "让AI真正进入生活，生活中的每个需求都能被开发者重做一次。",
+      "Phantom Hunter AI Agent"
+    ],
+    "tags": [
+      "Kimi",
+      "Minimax"
+    ]
+  },
+  {
+    "id": "26e15f97-6d2a-4c64-933b-7f7ef71834d8",
+    "src": "ax",
+    "title": "Audio Manus",
+    "desc": "Audio Manus 是一款能够主动且智能地打断人类用户、从而主动引导和掌控对话节奏的实时 AI 语音对话伙伴。",
+    "theme": "ReMake 重新发明",
+    "tracks": [
+      "让AI真正进入生活，生活中的每个需求都能被开发者重做一次。",
+      "Multi-Agent赛道：与CAMEL-AI一起构建强大多智能体系统",
+      "设备不是孤岛：语言即指令"
+    ],
+    "tags": [
+      "JavaScript",
+      "Python",
+      "FastAPI",
+      "WebSocket",
+      "Doubao",
+      "Qwen",
+      "TTS",
+      "Docker"
+    ]
+  },
+  {
+    "id": "a283e64d-abfa-4b51-9e6b-3be95760bb63",
+    "src": "ax",
+    "title": "Auraflow 心流空间",
+    "desc": "一款智能陪伴式番茄钟机器人，专为易陷入深度专注的用户设计，通过个性化干预机制帮助其科学休息。系统支持两种触发模式：1）按预设时长定时提醒（用户自定义）；2）实时监测专注度下降时主动干预（如递送饮品），以非侵入式方式引导休息。",
+    "theme": "One World 智能向善",
+    "tracks": [
+      "明日生活指南：AI硬件的超前构想"
+    ],
+    "tags": [
+      "YOLO",
+      "BCI",
+      "Lerobot",
+      "Robotics",
+      "Mechanical Arm"
+    ]
+  },
+  {
+    "id": "963103a0-4cd2-4ed0-ba4a-ff4df5daa992",
+    "src": "ax",
+    "title": "AuraID：你的智能社交助手",
+    "desc": "AuraID为您解锁社交超能力，每一次交谈都得心应手的混合现实智能社交助手。",
+    "theme": "Gamify 游戏万物",
+    "tracks": [
+      "Paraflow：没有设计师？",
+      "Reimagining Spatial Interaction/重新思考空间计算交互方式",
+      "如果记忆能说话，请让我们听到它的声音",
+      "让AI真正进入生活，生活中的每个需求都能被开发者重做一次。"
+    ],
+    "tags": [
+      "Mixed Reality"
+    ]
+  },
+  {
+    "id": "d5015fc9-e980-4f0a-a959-c181c8ddc50f",
+    "src": "ax",
+    "title": "Auto I18n ai",
+    "desc": "用几分钟时间数 10 种 i18n 的可靠国际化翻译工作",
+    "theme": "ReMake 重新发明",
+    "tracks": [
+      "Paraflow：没有设计师？",
+      "让AI真正进入生活，生活中的每个需求都能被开发者重做一次。"
+    ],
+    "tags": [
+      "Next.js",
+      "OpenAI",
+      "Claude",
+      "Kimi",
+      "DeepSeek",
+      "Cursor"
+    ]
+  },
+  {
+    "id": "4251924a-f51c-4c63-a7e0-004f80e78e9c",
+    "src": "ax",
+    "title": "AUTO-BATH",
+    "desc": "我们把\"洗澡\"这件事自动化了：一台搭载计算机视觉的洗澡机器人，通过摄像头实时识别你的身体姿态，智能规划清洁路径，用精准的机械臂执行全自动洗浴流程。",
+    "theme": "One World 智能向善",
+    "tracks": [
+      "从模仿到强化：多款开源机械臂实现灵活的自定义目标抓取",
+      "无限「AI机器人」游戏：超强算力和百种算法助你极速落地🤖创想",
+      "明日生活指南：AI硬件的超前构想",
+      "具身未来：移动底盘+机械臂协同的具身智能新范式",
+      "设备不是孤岛：语言即指令",
+      "脑洞狂欢节：召唤未来AI App",
+      "和MiniMax Agent一起重构人机协作的边界",
+      "Reimagining Spatial Interaction/重新思考空间计算交互方式"
+    ],
+    "tags": [
+      "Unity",
+      "Robotics",
+      "ESP32"
+    ]
+  },
+  {
+    "id": "f400f8ff-80c9-462c-ad34-84ea274ab4fe",
+    "src": "ax",
+    "title": "Auto.Mate",
+    "desc": "Auto.Mate是一个超酷的编程学习平台，只需要粘贴一个GitHub仓库URL，就能自动生成个性化的闯关式编程教程。配备萌萌的AI小助手，让你在游戏化的环境中轻松掌握编程技能！",
+    "theme": "Gamify 游戏万物",
+    "tracks": [
+      "Paraflow：没有设计师？",
+      "脑洞狂欢节：召唤未来AI App",
+      "对话式 AI Agent：基于 TEN Framework 的语音 AI 交互创作",
+      "用 Dify 打造你的 AI 智能操作官 (Build Your Intelligent Operating Layer with Dify)：构建能执行、能判断、能接入设备的智能工作系统",
+      "Kimi For Vibe Coding 赛道",
+      "和MiniMax Agent一起重构人机协作的边界",
+      "Clacky · Product v0.1：Build Something real",
+      "AI 时代的云部署实操挑战"
+    ],
+    "tags": [
+      "GitHub",
+      "Git",
+      "Multi-modal"
+    ]
+  },
+  {
+    "id": "6bf5fb91-47de-449c-8ef7-88647a74193a",
+    "src": "ax",
+    "title": "Baby Boom ! - 一份穿越时空的礼物",
+    "desc": "宝宝成长回忆记录平台 — 一份穿越时空的礼物",
+    "theme": "One World 智能向善",
+    "tracks": [
+      "如果记忆能说话，请让我们听到它的声音",
+      "Kimi For Vibe Coding 赛道",
+      "让AI真正进入生活，生活中的每个需求都能被开发者重做一次。",
+      "AI 时代的云部署实操挑战"
+    ],
+    "tags": [
+      "日记",
+      "数字纪念",
+      "开发工具",
+      "互动叙事",
+      "图像",
+      "音乐"
+    ]
+  },
+  {
+    "id": "c7ce36f6-03e4-4dde-b1a5-75913a5bd97d",
+    "src": "ax",
+    "title": "BarsHelpBars",
+    "desc": "BarsHelpBars, 通过鸡尾酒酒谱RWA上链的方式打造酒谱授权租赁市场",
+    "theme": "ReMake 重新发明",
+    "tracks": [
+      "Injective Web3 General",
+      "Unstoppable Markets 永动市场",
+      "让AI真正进入生活，生活中的每个需求都能被开发者重做一次。",
+      "AI x 区块链：AI Agent 自主协作与链上经济系统",
+      "Multi-Agent赛道：与CAMEL-AI一起构建强大多智能体系统",
+      "Paraflow：没有设计师？"
+    ],
+    "tags": [
+      "Web3.js",
+      "Injective"
+    ]
+  },
+  {
+    "id": "0cecb4ac-f03c-4917-9faa-10b042fcf5c9",
+    "src": "ax",
+    "title": "BeYourEyes",
+    "desc": "一款用于夜盲症群体夜间出行的智能颈挂，集成了AI语音交互、个性化光影宠物和情绪感知功能，旨在提供安全照明与情感陪伴。",
+    "theme": "ReMake 重新发明",
+    "tracks": [
+      "赛博乡愁：AI重构地域文化密码",
+      "让AI真正进入生活，生活中的每个需求都能被开发者重做一次。",
+      "Phantom Hunter AI Agent",
+      "和MiniMax Agent一起重构人机协作的边界",
+      "爱vs. AI? 硅基vs. 碳基? 心vs. 芯？"
+    ],
+    "tags": [
+      "React Native",
+      "CSS3",
+      "Emotion"
+    ]
+  },
+  {
+    "id": "5f60fc71-6230-49c5-9d2c-6d43e51ff98c",
+    "src": "ax",
+    "title": "BiographyAI",
+    "desc": "给成年人的AI回忆录/个人传记",
+    "theme": "All We Do 何以为人",
+    "tracks": [
+      "和MiniMax Agent一起重构人机协作的边界",
+      "Kimi For Vibe Coding 赛道",
+      "让AI真正进入生活，生活中的每个需求都能被开发者重做一次。",
+      "共享算力",
+      "Clacky · Product v0.1：Build Something real"
+    ],
+    "tags": [
+      "Kimi",
+      "Doubao",
+      "Vibe Coding"
+    ]
+  },
+  {
+    "id": "5762f618-8bf9-46fc-b0ee-378b9361b745",
+    "src": "ax",
+    "title": "Blank Brain - 你有多久没有使用过你的大脑了？",
+    "desc": "Blank Brain是一款为高频AI使用者设计的意识提醒工具，它通过追踪你在多个AI平台上的使用行为，帮助你重新审视一个被频繁忽略的问题：你究竟还有多少时间是在主动思考？ 我们不干预你的选择，我们只记录你与AI共处的时长——并将它，以直观、可视的方式，呈现给你自己。",
+    "theme": "All We Do 何以为人",
+    "tracks": [
+      "Kimi For Vibe Coding 赛道",
+      "Paraflow：没有设计师？",
+      "云上生长，智能体进化论",
+      "AI 时代的云部署实操挑战",
+      "让AI真正进入生活，生活中的每个需求都能被开发者重做一次。",
+      "脑洞狂欢节：召唤未来AI App",
+      "幽灵合作者（Ghost Collaborator）——构建多智能体协作机制，从工具到协同智能的跃迁",
+      "赛博乡愁：AI重构地域文化密码"
+    ],
+    "tags": [
+      "Next.js",
+      "React",
+      "TypeScript",
+      "JavaScript",
+      "shadcn/ui",
+      "Node.js",
+      "Python",
+      "Claude",
+      "Kimi",
+      "Minimax",
+      "Doubao",
+      "Gemini",
+      "Cursor",
+      "Figma"
+    ]
+  },
+  {
+    "id": "b2cc6e50-8e28-4481-a0ab-bf879bb5ad98",
+    "src": "ax",
+    "title": "BountyGo",
+    "desc": "BountyGo 是一个去中心化的 Web3 悬赏平台，旨在通过区块链技术连接任务发布者和贡献者，并利用Agent提升平台效率和用户体验。",
+    "theme": "ReMake 重新发明",
+    "tracks": [
+      "Injective Web3 General",
+      "Paraflow：没有设计师？",
+      "BNB Chain AI 先锋：重塑链上智能未来",
+      "Kimi For Vibe Coding 赛道",
+      "Multi-Agent赛道：与CAMEL-AI一起构建强大多智能体系统",
+      "幽灵合作者（Ghost Collaborator）——构建多智能体协作机制，从工具到协同智能的跃迁",
+      "Phantom Hunter AI Agent",
+      "Proof of Concept 概念证明：如果你能证明互联网上的任何数据——你会 Build 什么？"
+    ],
+    "tags": [
+      "Next.js",
+      "React",
+      "TypeScript",
+      "CSS3",
+      "Tailwind CSS",
+      "Python",
+      "FastAPI",
+      "SQLAlchemy",
+      "GitHub",
+      "Solidity",
+      "Web3.js"
+    ]
+  },
+  {
+    "id": "f8078be7-ee8a-4f4e-a62a-3b4078667363",
+    "src": "ax",
+    "title": "broken ice",
+    "desc": "“Broken Ice”是一个革命性的 Web3 社交平台，旨在彻底解决线下活动中人们想交流却难以开口的“破冰”难题。",
+    "theme": "ReMake 重新发明",
+    "tracks": [
+      "Injective Web3 General"
+    ],
+    "tags": [
+      "React",
+      "TypeScript",
+      "JavaScript",
+      "HTML5",
+      "CSS3",
+      "Tailwind CSS",
+      "Rust",
+      "Web3.js",
+      "Ethers.js",
+      "Injective"
+    ]
+  },
+  {
+    "id": "eafdc18c-ab05-468f-a0de-615034803f96",
+    "src": "ax",
+    "title": "C-Agent",
+    "desc": "拍照姿势指导多智能体相机",
+    "theme": "ReMake 重新发明",
+    "tracks": [
+      "了不起的多维表格 Maker ! 飞书多维表格里的浪漫 AI 极客",
+      "设备不是孤岛：语言即指令",
+      "AI创新应用赛道：用AI Coding，推动世界前进一小步",
+      "用 Dify 打造你的 AI 智能操作官 (Build Your Intelligent Operating Layer with Dify)：构建能执行、能判断、能接入设备的智能工作系统",
+      "AI 时代的云部署实操挑战",
+      "让AI真正进入生活，生活中的每个需求都能被开发者重做一次。",
+      "Kimi For Vibe Coding 赛道",
+      "和MiniMax Agent一起重构人机协作的边界"
+    ],
+    "tags": [
+      "WeChat Mini Program"
+    ]
+  },
+  {
+    "id": "ea275232-43d7-4d43-a912-b2c8f9789af3",
+    "src": "ax",
+    "title": "CatchVerse",
+    "desc": "CatchVerse 是一款基于 Rokid 智能眼镜开发的沉浸式 AR 互动游戏，核心玩法围绕 “场景盲盒生成 - 精灵动态互动 - 全息收藏管理” 展开。用户通过 AR 技术将真实场景转化为专属盲盒，开启后释放具有场景特征的 3D 精灵，进而在现实空间中追逐、捕捉并收藏，最终在全息盒子中实现精灵的展示与延展互动，为智能眼镜用户、AR 爱好者及科技尝鲜者提供虚实融合的创新体验。",
+    "theme": "Gamify 游戏万物",
+    "tracks": [
+      "赛博乡愁：AI重构地域文化密码",
+      "Paraflow：没有设计师？",
+      "如果记忆能说话，请让我们听到它的声音",
+      "Kimi For Vibe Coding 赛道",
+      "脑洞狂欢节：召唤未来AI App",
+      "让AI真正进入生活，生活中的每个需求都能被开发者重做一次。"
+    ],
+    "tags": [
+      "AR/VR"
+    ]
+  },
+  {
+    "id": "88dc3d0d-a312-4bdc-a42c-9aeb8a7a9979",
+    "src": "ax",
+    "title": "ChefMate",
+    "desc": "一款智能菜谱助手应用，帮助用户发现、收藏和购买食材制作美食。",
+    "theme": "One World 智能向善",
+    "tracks": [
+      "AI创新应用赛道：用AI Coding，推动世界前进一小步",
+      "Kimi For Vibe Coding 赛道",
+      "让AI真正进入生活，生活中的每个需求都能被开发者重做一次。",
+      "Clacky · Product v0.1：Build Something real",
+      "幽灵合作者（Ghost Collaborator）——构建多智能体协作机制，从工具到协同智能的跃迁",
+      "Paraflow：没有设计师？",
+      "对话式 AI Agent：基于 TEN Framework 的语音 AI 交互创作",
+      "共享算力"
+    ],
+    "tags": [
+      "JavaScript",
+      "HTML5",
+      "CSS3",
+      "Python",
+      "Flask",
+      "OpenAI",
+      "Kimi",
+      "Minimax",
+      "Qwen",
+      "Whisper",
+      "TTS",
+      "GitHub",
+      "NumPy"
+    ]
+  },
+  {
+    "id": "9ff7060d-8e9e-4469-8b18-f29fdf64c639",
+    "src": "ax",
+    "title": "Chronary- Your personal AI Assistant",
+    "desc": "一个所有人都可以拥有的个人日程管家",
+    "theme": "ReMake 重新发明",
+    "tracks": [
+      "Paraflow：没有设计师？",
+      "幽灵合作者（Ghost Collaborator）——构建多智能体协作机制，从工具到协同智能的跃迁",
+      "Kimi For Vibe Coding 赛道"
+    ],
+    "tags": [
+      "React",
+      "TypeScript",
+      "CSS3",
+      "Tailwind CSS",
+      "Vite",
+      "Zustand",
+      "React Router",
+      "Framer Motion",
+      "OpenAI",
+      "Kimi"
+    ]
+  },
+  {
+    "id": "b5d849ca-7bea-4c5d-a5ac-ad3890b1a554",
+    "src": "ax",
+    "title": "CirCre壳创",
+    "desc": "CirCre是一个将材料商、设计师与社区串联起来的平台，释放材料与空间的潜力，打通知识、资源与真实场景，让可持续材料从实验室走向实践。",
+    "theme": "One World 智能向善",
+    "tracks": [
+      "幽灵合作者（Ghost Collaborator）——构建多智能体协作机制，从工具到协同智能的跃迁",
+      "爱vs. AI? 硅基vs. 碳基? 心vs. 芯？"
+    ],
+    "tags": [
+      "React",
+      "Java",
+      "MySQL",
+      "RAG",
+      "Figma"
+    ]
+  },
+  {
+    "id": "f231752c-ee3e-4e91-9e9b-c7ba47c0b177",
+    "src": "ax",
+    "title": "CoinCrush",
+    "desc": "CoinCrush 是一款 AI 驱动的加密货币智能投资策略 App，结合滑卡交互与虚拟币拟人聊天，用轻松有趣的方式帮助用户获取市场信息与个性化投资建议。",
+    "theme": "ReMake 重新发明",
+    "tracks": [
+      "Injective Web3 General",
+      "Paraflow：没有设计师？",
+      "Kimi For Vibe Coding 赛道",
+      "Unstoppable Markets 永动市场",
+      "AI x 区块链：AI Agent 自主协作与链上经济系统",
+      "BNB Chain AI 先锋：重塑链上智能未来",
+      "AI 智能销售力赛道（AI Smart Sales Force Track）",
+      "让AI真正进入生活，生活中的每个需求都能被开发者重做一次。"
+    ],
+    "tags": [
+      "React",
+      "React Native",
+      "FastAPI",
+      "Redis",
+      "PostgreSQL",
+      "Supabase",
+      "OpenAI",
+      "Claude",
+      "Kimi",
+      "Web3.js"
+    ]
+  },
+  {
+    "id": "05046c83-03ce-466b-af2b-388d535e4846",
+    "src": "ax",
+    "title": "Context Studio",
+    "desc": "一站式上下文构建与管理工作台",
+    "theme": "All We Do 何以为人",
+    "tracks": [
+      "AI 时代的云部署实操挑战",
+      "Kimi For Vibe Coding 赛道",
+      "Paraflow：没有设计师？",
+      "Phantom Hunter AI Agent"
+    ],
+    "tags": [
+      "Svelte",
+      "FastAPI",
+      "Claude",
+      "Cursor"
+    ]
+  },
+  {
+    "id": "185fc3a0-f58c-47dd-a99a-1d3ccbc7c718",
+    "src": "ax",
+    "title": "Context-ID",
+    "desc": "Context-ID是一个创新的AI驱动的上下文管理平台， 结合Web3技术保障用户数据主权 ，为用户提供安全、智能、去中心化的记忆存储与检索服务。",
+    "theme": "Just Do It 脑洞",
+    "tracks": [
+      "Injective Web3 General",
+      "Kimi For Vibe Coding 赛道",
+      "AI 时代的云部署实操挑战",
+      "Unstoppable Markets 永动市场",
+      "Phantom Hunter AI Agent"
+    ],
+    "tags": [
+      "Next.js",
+      "WebSocket",
+      "Web3.js"
+    ]
+  },
+  {
+    "id": "46902918-e089-48f2-88fe-fcce04d56d08",
+    "src": "ax",
+    "title": "Cotigo",
+    "desc": "基于 emotiv 脑机接口的正念训练游戏",
+    "theme": "Just Do It 脑洞",
+    "tracks": [
+      "Kimi For Vibe Coding 赛道",
+      "脑洞狂欢节：召唤未来AI App",
+      "解锁身心，重塑未来：探索脑机接口在游戏与生活中的无限可能",
+      "让AI真正进入生活，生活中的每个需求都能被开发者重做一次。",
+      "Paraflow：没有设计师？"
+    ],
+    "tags": [
+      "Three.js",
+      "WebSocket",
+      "WebGL"
+    ]
+  },
+  {
+    "id": "550d28db-d082-42a3-99c0-f1f8c0d90633",
+    "src": "ax",
+    "title": "Counter-Strike Market Arbitrage",
+    "desc": "基于“反恐精英-全球攻势”的自由市场无风险套利",
+    "theme": "Just Do It 脑洞",
+    "tracks": [
+      "Unstoppable Markets 永动市场",
+      "共享算力",
+      "Kimi For Vibe Coding 赛道",
+      "幽灵合作者（Ghost Collaborator）——构建多智能体协作机制，从工具到协同智能的跃迁",
+      "Paraflow：没有设计师？"
+    ],
+    "tags": [
+      "React Native",
+      "FastAPI"
+    ]
+  },
+  {
+    "id": "9fd8086f-fd4e-42b0-a5df-b3fdf1a6e541",
+    "src": "ax",
+    "title": "Creeper Go",
+    "desc": "把“DISQUALIFY”写在这里——一只搭载 NVIDIA Orin 的苦力怕小车，会追逐没戴胸牌的人并当场“自爆”告示：YOU ARE DISQUALIFIED。",
+    "theme": "Just Do It 脑洞",
+    "tracks": [
+      "具身未来：移动底盘+机械臂协同的具身智能新范式",
+      "幽灵合作者（Ghost Collaborator）——构建多智能体协作机制，从工具到协同智能的跃迁",
+      "Kimi For Vibe Coding 赛道",
+      "明日生活指南：AI硬件的超前构想",
+      "Paraflow：没有设计师？"
+    ],
+    "tags": [
+      "Go",
+      "PyTorch",
+      "OpenCV"
+    ]
+  },
+  {
+    "id": "5df1073c-cbba-43c8-86cb-42fcfb66417e",
+    "src": "ax",
+    "title": "Cyber parents你的电子爹妈",
+    "desc": "Cyber parent 通过计算机视觉，脑机接口，大语言模型等技术，弥补了你在使用电脑的过程中无法24小时受到父母监管的缺憾，帮助你提升工作效率，让你的计划更加井井有条。",
+    "theme": "Just Do It 脑洞",
+    "tracks": [
+      "让AI真正进入生活，生活中的每个需求都能被开发者重做一次。",
+      "解锁身心，重塑未来：探索脑机接口在游戏与生活中的无限可能",
+      "脑洞狂欢节：召唤未来AI App",
+      "Kimi For Vibe Coding 赛道"
+    ],
+    "tags": [
+      "Computer Vision",
+      "BCI"
+    ]
+  },
+  {
+    "id": "209a0938-1fa1-47f6-9ee4-7a7978f8ff91",
+    "src": "ax",
+    "title": "CyberPlant 赛博植物",
+    "desc": "这是一个基于区块链技术的植物NFT项目，包含前端界面、后端API和智能合约。",
+    "theme": "Gamify 游戏万物",
+    "tracks": [
+      "BNB Chain AI 先锋：重塑链上智能未来",
+      "Injective Web3 General",
+      "让AI真正进入生活，生活中的每个需求都能被开发者重做一次。",
+      "明日生活指南：AI硬件的超前构想",
+      "脑洞狂欢节：召唤未来AI App",
+      "幽灵合作者（Ghost Collaborator）——构建多智能体协作机制，从工具到协同智能的跃迁",
+      "Paraflow：没有设计师？"
+    ],
+    "tags": [
+      "React",
+      "Injective"
+    ]
+  },
+  {
+    "id": "f9535787-6e2b-4230-8842-db67492ca758",
+    "src": "ax",
+    "title": "Darwin",
+    "desc": "AI 驱动的智能电商 Agent 生态",
+    "theme": "ReMake 重新发明",
+    "tracks": [
+      "Injective Web3 General",
+      "用 Dify 打造你的 AI 智能操作官 (Build Your Intelligent Operating Layer with Dify)：构建能执行、能判断、能接入设备的智能工作系统",
+      "Unstoppable Markets 永动市场",
+      "AI x 区块链：AI Agent 自主协作与链上经济系统",
+      "Kimi For Vibe Coding 赛道",
+      "AI 智能销售力赛道（AI Smart Sales Force Track）",
+      "AI创新应用赛道：用AI Coding，推动世界前进一小步",
+      "BNB Chain AI 先锋：重塑链上智能未来"
+    ],
+    "tags": [
+      "Kimi",
+      "Multi-Agent"
+    ]
+  },
+  {
+    "id": "bb7920a1-892e-49f5-9367-98cbbf13b178",
+    "src": "ax",
+    "title": "Day1创业模拟器",
+    "desc": "一个AI 驱动的沉浸式创业的社交桌游 app",
+    "theme": "Gamify 游戏万物",
+    "tracks": [
+      "Kimi For Vibe Coding 赛道",
+      "基于 FLUX.1 Kontext [dev] 的创意图像编辑应用开发挑战",
+      "让AI真正进入生活，生活中的每个需求都能被开发者重做一次。",
+      "共享算力",
+      "Phantom Hunter AI Agent",
+      "设备不是孤岛：语言即指令",
+      "脑洞狂欢节：召唤未来AI App"
+    ],
+    "tags": [
+      "React",
+      "CSS3",
+      "Tailwind CSS",
+      "Vite",
+      "FastAPI",
+      "WebSocket",
+      "OpenAI",
+      "Kimi"
+    ]
+  },
+  {
+    "id": "4cece809-c1cd-4819-a687-863c8d5917a0",
+    "src": "ax",
+    "title": "DeepEureka",
+    "desc": "DeepEureka是一款基于多智能体的“灵感发生器”",
+    "theme": "ReMake 重新发明",
+    "tracks": [
+      "Paraflow：没有设计师？",
+      "Clacky · Product v0.1：Build Something real",
+      "和MiniMax Agent一起重构人机协作的边界",
+      "Multi-Agent赛道：与CAMEL-AI一起构建强大多智能体系统",
+      "共享算力",
+      "Phantom Hunter AI Agent",
+      "Kimi For Vibe Coding 赛道",
+      "用 Dify 打造你的 AI 智能操作官 (Build Your Intelligent Operating Layer with Dify)：构建能执行、能判断、能接入设备的智能工作系统"
+    ],
+    "tags": [
+      "Next.js",
+      "Tailwind CSS",
+      "LangGraph",
+      "RAG",
+      "Multi-Agent"
+    ]
+  },
+  {
+    "id": "4408066d-58c0-4964-bbf0-c3ba75039323",
+    "src": "ax",
+    "title": "DeFi Strategy Assistant",
+    "desc": "AI 驱动的链上量化策略市场 —— 一个 iOS 应用，让用户通过自然语言轻松创建、回测、部署量化交易策略到 Injective 链上，优秀策略还能被订阅并赚取分润。",
+    "theme": "ReMake 重新发明",
+    "tracks": [
+      "Injective Web3 General",
+      "Unstoppable Markets 永动市场",
+      "AI x 区块链：AI Agent 自主协作与链上经济系统",
+      "BNB Chain AI 先锋：重塑链上智能未来",
+      "AI in Phone (3)",
+      "AI创新应用赛道：用AI Coding，推动世界前进一小步"
+    ],
+    "tags": [
+      "React Native",
+      "iOS",
+      "Injective"
+    ]
+  },
+  {
+    "id": "ae2ee51c-d407-4e79-b4ba-fedcb8b5b034",
+    "src": "ax",
+    "title": "detrust",
+    "desc": "我们做的是区块链上的去中心化信托，用智能合约确保信托资金按照委托人的信托条款使用",
+    "theme": "ReMake 重新发明",
+    "tracks": [
+      "Injective Web3 General",
+      "Unstoppable Markets 永动市场",
+      "AI x 区块链：AI Agent 自主协作与链上经济系统",
+      "BNB Chain AI 先锋：重塑链上智能未来",
+      "Clacky · Product v0.1：Build Something real",
+      "AI创新应用赛道：用AI Coding，推动世界前进一小步",
+      "Proof of Concept 概念证明：如果你能证明互联网上的任何数据——你会 Build 什么？",
+      "让AI真正进入生活，生活中的每个需求都能被开发者重做一次。"
+    ],
+    "tags": [
+      "JavaScript",
+      "Node.js",
+      "Solidity",
+      "Blockchain",
+      "Figma"
+    ]
+  },
+  {
+    "id": "79cd7ab6-e570-4429-afca-afdfd8d54504",
+    "src": "ax",
+    "title": "Doramon—记忆面包",
+    "desc": "让记录回忆像烘培面包一样简单。",
+    "theme": "All We Do 何以为人",
+    "tracks": [
+      "如果记忆能说话，请让我们听到它的声音",
+      "和MiniMax Agent一起重构人机协作的边界",
+      "让AI真正进入生活，生活中的每个需求都能被开发者重做一次。",
+      "了不起的多维表格 Maker ! 飞书多维表格里的浪漫 AI 极客",
+      "设备不是孤岛：语言即指令",
+      "Work Re-Imagined – 为 Gen Z / Gen Alpha 打造超级个体职场体验",
+      "AI x 区块链：AI Agent 自主协作与链上经济系统",
+      "脑洞狂欢节：召唤未来AI App"
+    ],
+    "tags": [
+      "Minimax"
+    ]
+  },
+  {
+    "id": "7b01b273-0093-428a-bd4b-233ac061667a",
+    "src": "ax",
+    "title": "DotDot",
+    "desc": "每一颗 dot，都是一粒 ADHD 的专注药丸——DotDot 用拆解与激励，帮你重启行动力。",
+    "theme": "One World 智能向善",
+    "tracks": [
+      "Kimi For Vibe Coding 赛道",
+      "Paraflow：没有设计师？",
+      "爱vs. AI? 硅基vs. 碳基? 心vs. 芯？",
+      "让AI真正进入生活，生活中的每个需求都能被开发者重做一次。",
+      "脑洞狂欢节：召唤未来AI App",
+      "Work Re-Imagined – 为 Gen Z / Gen Alpha 打造超级个体职场体验",
+      "Injective Web3 General",
+      "BNB Chain AI 先锋：重塑链上智能未来"
+    ],
+    "tags": [
+      "Flutter",
+      "Python",
+      "FastAPI",
+      "PostgreSQL",
+      "SQLAlchemy",
+      "OpenAI"
+    ]
+  },
+  {
+    "id": "c1119d37-151b-43e1-90bb-73df2eee095c",
+    "src": "ax",
+    "title": "DrumGO!",
+    "desc": "一款visionOS打鼓可视化模拟器",
+    "theme": "Gamify 游戏万物",
+    "tracks": [
+      "Reimagining Spatial Interaction/重新思考空间计算交互方式",
+      "Paraflow：没有设计师？",
+      "一小步：学习的再发明 ————重新定义「学习」这件事儿",
+      "Break the “No” - EvenRealities AR Challenge --- 「破界而行」: 用EvenRealities探索虚拟与现实的边界"
+    ],
+    "tags": [
+      "Swift",
+      "ARKit",
+      "RealityKit"
+    ]
+  },
+  {
+    "id": "d224b7e1-f3b0-4a0d-bc12-6611deebe294",
+    "src": "ax",
+    "title": "EasyDo:Ai赋能内驱型ToDo工具",
+    "desc": "通过精准用户画像，引导式地向用户推荐任务，并且通过奖励机制激发用户行动动力实现用户内驱自主行动",
+    "theme": "One World 智能向善",
+    "tracks": [
+      "Paraflow：没有设计师？",
+      "一小步：学习的再发明 ————重新定义「学习」这件事儿",
+      "让AI真正进入生活，生活中的每个需求都能被开发者重做一次。",
+      "Kimi For Vibe Coding 赛道"
+    ],
+    "tags": [
+      "Vue.js",
+      "PHP",
+      "Redis",
+      "MySQL",
+      "Ubuntu"
+    ]
+  },
+  {
+    "id": "bd03a4b8-ede2-4084-b4d4-5c4488484a23",
+    "src": "ax",
+    "title": "Echo Your Ego",
+    "desc": "基于agent系统的自我挖掘和match（组队）系统",
+    "theme": "All We Do 何以为人",
+    "tracks": [
+      "Kimi For Vibe Coding 赛道",
+      "Clacky · Product v0.1：Build Something real",
+      "AI 时代的云部署实操挑战",
+      "爱vs. AI? 硅基vs. 碳基? 心vs. 芯？",
+      "让AI真正进入生活，生活中的每个需求都能被开发者重做一次。",
+      "幽灵合作者（Ghost Collaborator）——构建多智能体协作机制，从工具到协同智能的跃迁",
+      "Phantom Hunter AI Agent"
+    ],
+    "tags": [
+      "Next.js",
+      "React",
+      "TypeScript",
+      "Node.js",
+      "Python",
+      "PostgreSQL",
+      "Supabase",
+      "OpenAI",
+      "GPT",
+      "Kimi"
+    ]
+  },
+  {
+    "id": "a5a52ca0-6799-4218-a83c-3256f26e7b33",
+    "src": "ax",
+    "title": "edrFerd",
+    "desc": "一个 mclike 由AI&玩家驱动的方块游戏",
+    "theme": "Gamify 游戏万物",
+    "tracks": [
+      "Kimi For Vibe Coding 赛道",
+      "Paraflow：没有设计师？",
+      "Injective Web3 General"
+    ],
+    "tags": [
+      "JavaScript",
+      "Unity",
+      "Python",
+      "Rust",
+      "WebSocket",
+      "GPT",
+      "Claude",
+      "Kimi",
+      "Injective"
+    ]
+  },
+  {
+    "id": "cebf4008-069f-4eae-b6cf-b71f2c8a3b8c",
+    "src": "ax",
+    "title": "ElectroFly飞电：跑者的肌肉电刺激系统",
+    "desc": "ElectroFly飞电——一套教肌肉“怎么跑”的神经训练装置。一个融合肌肉电刺激（EMS）、IMU运动学解算和AR引导的跑步姿态闭环训练系统，旨在超越人类的有意识刻意练习，通过肌肉电刺激与视觉提示改善跑者运动模式，并加速高效肌肉记忆的形成。建立一个\"从设备直接到身体”的神经肌肉教学通路，探索未来无语言指导、可规模部署的动作训练新范式。我们相信，人类的精进永无止境！",
+    "theme": "Just Do It 脑洞",
+    "tracks": [
+      "Kimi For Vibe Coding 赛道",
+      "Clacky · Product v0.1：Build Something real",
+      "设备不是孤岛：语言即指令",
+      "Break the “No” - EvenRealities AR Challenge --- 「破界而行」: 用EvenRealities探索虚拟与现实的边界",
+      "Reimagining Spatial Interaction/重新思考空间计算交互方式",
+      "爱vs. AI? 硅基vs. 碳基? 心vs. 芯？"
+    ],
+    "tags": [
+      "AR/VR",
+      "Multi-modal",
+      "Robotics",
+      "Sensor"
+    ]
+  },
+  {
+    "id": "28b86072-d080-433a-871d-7dbe03953391",
+    "src": "ax",
+    "title": "EmotiBoat心航",
+    "desc": "脑机接口专注力训练沉浸式游戏：通过脑机接口实时捕捉你的专注力波动，在游戏中用‘意念’控制小船航行——专注越深，速度越快，带你解锁前所未有的沉浸式游戏体验。",
+    "theme": "Gamify 游戏万物",
+    "tracks": [
+      "解锁身心，重塑未来：探索脑机接口在游戏与生活中的无限可能",
+      "让AI真正进入生活，生活中的每个需求都能被开发者重做一次。",
+      "Kimi For Vibe Coding 赛道"
+    ],
+    "tags": [
+      "JavaScript",
+      "HTML5",
+      "CSS3"
+    ]
+  },
+  {
+    "id": "7ee2e805-3263-4c76-bcc2-e5f53574d8cf",
+    "src": "ax",
+    "title": "EMOTION-EXIT",
+    "desc": "使用脑机接口识别隐藏的情感波动，同步引导排解",
+    "theme": "All We Do 何以为人",
+    "tracks": [
+      "Paraflow：没有设计师？",
+      "如果记忆能说话，请让我们听到它的声音",
+      "和MiniMax Agent一起重构人机协作的边界",
+      "让AI真正进入生活，生活中的每个需求都能被开发者重做一次。",
+      "解锁身心，重塑未来：探索脑机接口在游戏与生活中的无限可能"
+    ],
+    "tags": [
+      "Bootstrap",
+      "Emotion",
+      "FastAPI",
+      "Minimax"
+    ]
+  },
+  {
+    "id": "05cd645d-f14e-4d7c-96a3-152db08bb566",
+    "src": "ax",
+    "title": "Enlighten 启明",
+    "desc": "ENLIGHTEN 是一款个人AI软件，它赋予视障人士通过声音“看见”世界的能力，将复杂的视觉信息无缝转化为听觉。",
+    "theme": "One World 智能向善",
+    "tracks": [
+      "让AI真正进入生活，生活中的每个需求都能被开发者重做一次。",
+      "无限「AI机器人」游戏：超强算力和百种算法助你极速落地🤖创想",
+      "和MiniMax Agent一起重构人机协作的边界",
+      "Kimi For Vibe Coding 赛道",
+      "脑洞狂欢节：召唤未来AI App",
+      "Paraflow：没有设计师？"
+    ],
+    "tags": [
+      "Linux",
+      "Multi-modal",
+      "Robotics"
+    ]
+  },
+  {
+    "id": "fa3254cb-3bbb-4a1a-b9db-557ddb6d5fff",
+    "src": "ax",
+    "title": "EtaPanel 维元面板",
+    "desc": "集成 Web 3 与智能体的服务器运维面板",
+    "theme": "Just Do It 脑洞",
+    "tracks": [
+      "Injective Web3 General",
+      "幽灵合作者（Ghost Collaborator）——构建多智能体协作机制，从工具到协同智能的跃迁",
+      "Kimi For Vibe Coding 赛道",
+      "云上生长，智能体进化论"
+    ],
+    "tags": [
+      "Nuxt",
+      "Vue.js",
+      "Redis",
+      "PostgreSQL",
+      "MySQL",
+      "Multi-Agent",
+      "Docker",
+      "Injective"
+    ]
+  },
+  {
+    "id": "0c861b18-ef1f-4b18-bb91-f731d539e00f",
+    "src": "ax",
+    "title": "Eulogy 电子墓碑",
+    "desc": "封存人们对逝者记忆的墓碑，我们用图谱留下记忆，在数字世界里，生命得以被看见、被纪念、被延续。",
+    "theme": "All We Do 何以为人",
+    "tracks": [
+      "赛博乡愁：AI重构地域文化密码",
+      "Paraflow：没有设计师？",
+      "幽灵合作者（Ghost Collaborator）——构建多智能体协作机制，从工具到协同智能的跃迁",
+      "如果记忆能说话，请让我们听到它的声音",
+      "脑洞狂欢节：召唤未来AI App",
+      "Kimi For Vibe Coding 赛道",
+      "Clacky · Product v0.1：Build Something real",
+      "让AI真正进入生活，生活中的每个需求都能被开发者重做一次。"
+    ],
+    "tags": [
+      "TypeScript",
+      "Python",
+      "FastAPI",
+      "LangGraph",
+      "RAG"
+    ]
+  },
+  {
+    "id": "d7d75f9a-a556-4455-80c5-5d6f1fdec026",
+    "src": "ax",
+    "title": "exediff",
+    "desc": "二进制分析与补丁框架",
+    "theme": "ReMake 重新发明",
+    "tracks": [
+      "Kimi For Vibe Coding 赛道"
+    ],
+    "tags": [
+      "Kimi",
+      "Git"
+    ]
+  },
+  {
+    "id": "4a0069e5-3559-4cf1-a0ec-ffa9556b99fa",
+    "src": "ax",
+    "title": "EZWorking——捡职",
+    "desc": "基于Multi-Agent的一站式求职助手应用，use EZWorking，简单求职，简直捡职了！",
+    "theme": "One World 智能向善",
+    "tracks": [
+      "幽灵合作者（Ghost Collaborator）——构建多智能体协作机制，从工具到协同智能的跃迁",
+      "让AI真正进入生活，生活中的每个需求都能被开发者重做一次。",
+      "Work Re-Imagined – 为 Gen Z / Gen Alpha 打造超级个体职场体验",
+      "Multi-Agent赛道：与CAMEL-AI一起构建强大多智能体系统"
+    ],
+    "tags": [
+      "Next.js",
+      "React",
+      "TypeScript",
+      "Multi-Agent"
+    ]
+  },
+  {
+    "id": "3c308455-af31-4fd7-9925-ca3aad6e6e5c",
+    "src": "ax",
+    "title": "Fin-Safari",
+    "desc": "AI-Powered Finance Signal Tracker",
+    "theme": "ReMake 重新发明",
+    "tracks": [
+      "AI x 区块链：AI Agent 自主协作与链上经济系统",
+      "Kimi For Vibe Coding 赛道",
+      "Clacky · Product v0.1：Build Something real",
+      "云上生长，智能体进化论",
+      "BNB Chain AI 先锋：重塑链上智能未来",
+      "Multi-Agent赛道：与CAMEL-AI一起构建强大多智能体系统",
+      "AI 时代的云部署实操挑战",
+      "让AI真正进入生活，生活中的每个需求都能被开发者重做一次。"
+    ],
+    "tags": [
+      "React",
+      "TypeScript",
+      "CSS3",
+      "Tailwind CSS",
+      "shadcn/ui",
+      "Vite",
+      "Python",
+      "FastAPI",
+      "PostgreSQL",
+      "Supabase"
+    ]
+  },
+  {
+    "id": "193ca15f-d66c-4f1d-a66f-48965a5eb4e1",
+    "src": "ax",
+    "title": "GoWith",
+    "desc": "GoWith 是一个搭子匹配平台，旨在位用户寻找活动伙伴提供便捷的寻找方式",
+    "theme": "Just Do It 脑洞",
+    "tracks": [
+      "Paraflow：没有设计师？",
+      "让AI真正进入生活，生活中的每个需求都能被开发者重做一次。"
+    ],
+    "tags": [
+      "Vue.js",
+      "Django",
+      "Trae"
+    ]
+  },
+  {
+    "id": "f133d380-7509-4c6f-a7cf-3c55353375bf",
+    "src": "ax",
+    "title": "Gradient",
+    "desc": "AI 学习工具版的 Cursor，聚焦个性化系统学习",
+    "theme": "ReMake 重新发明",
+    "tracks": [
+      "Kimi For Vibe Coding 赛道",
+      "共享算力",
+      "幽灵合作者（Ghost Collaborator）——构建多智能体协作机制，从工具到协同智能的跃迁",
+      "AI创新应用赛道：用AI Coding，推动世界前进一小步",
+      "让AI真正进入生活，生活中的每个需求都能被开发者重做一次。",
+      "一小步：学习的再发明 ————重新定义「学习」这件事儿"
+    ],
+    "tags": [
+      "Next.js",
+      "CSS3",
+      "Tailwind CSS",
+      "shadcn/ui",
+      "Zustand",
+      "Framer Motion",
+      "Gemini",
+      "Docker",
+      "Cursor"
+    ]
+  },
+  {
+    "id": "4fb7fb15-80ef-475c-9ae2-444038f787b3",
+    "src": "ax",
+    "title": "Handex-Robots",
+    "desc": "我们希望解决无法顺利移动的人取物品的问题。我们的场景是无法移动的人士在规定位置上能够让机器人系统取取物回来递给用户。用摄像头识别用户的手势，根据特定手势小车会直接前往要拿取的物品附近，用户能够控制低成本的桌面级小机械臂遥操作在远处的精准高负载的机械臂从而抓取特定物品，完成夹取后机器人将会自主移动回到用户身边。",
+    "theme": "One World 智能向善",
+    "tracks": [
+      "具身未来：移动底盘+机械臂协同的具身智能新范式",
+      "共享算力",
+      "从模仿到强化：多款开源机械臂实现灵活的自定义目标抓取",
+      "无限「AI机器人」游戏：超强算力和百种算法助你极速落地🤖创想"
+    ],
+    "tags": [
+      "YOLO",
+      "Computer Vision",
+      "VLA",
+      "Robotics",
+      "Mechanical Arm",
+      "Radar"
+    ]
+  },
+  {
+    "id": "e3f51e36-9d7a-40fc-b75d-dde955b29b84",
+    "src": "ax",
+    "title": "Hello-Prompt",
+    "desc": "\"Hello Prompt\"项目致力于解决人类创造性思维与人工智能工具交互的核心障碍。它旨在将用户自然的、发散性的灵感，无缝转化为AI可识别的精确指令，从而消除认知负荷，保护并延续用户的创造心流。",
+    "theme": "ReMake 重新发明",
+    "tracks": [
+      "Multi-Agent赛道：与CAMEL-AI一起构建强大多智能体系统",
+      "Kimi For Vibe Coding 赛道",
+      "设备不是孤岛：语言即指令",
+      "和MiniMax Agent一起重构人机协作的边界",
+      "Paraflow：没有设计师？",
+      "AI创新应用赛道：用AI Coding，推动世界前进一小步"
+    ],
+    "tags": [
+      "Whisper"
+    ]
+  },
+  {
+    "id": "50edcb4a-6148-405f-a9a0-d73f659dc422",
+    "src": "ax",
+    "title": "HexBot多智能体协同控制系统",
+    "desc": "HexBot是一个创新的多智能体协同控制系统，将AI大模型、六爻占卜解析、情感分析与人形机器人控制完美融合。该系统通过多层智能体架构，实现了从用户交互到物理动作的完整闭环，展示了AI技术在跨模态交互与实体控制领域的先进应用。系统还配备了先进的OpenMV摄像头，用于捕捉用户微表情，为占卜解析提供更深层次的信息输入。",
+    "theme": "Just Do It 脑洞",
+    "tracks": [
+      "设备不是孤岛：语言即指令",
+      "Kimi For Vibe Coding 赛道",
+      "Paraflow：没有设计师？",
+      "幽灵合作者（Ghost Collaborator）——构建多智能体协作机制，从工具到协同智能的跃迁",
+      "Unstoppable Markets 永动市场",
+      "让AI真正进入生活，生活中的每个需求都能被开发者重做一次。",
+      "用 Dify 打造你的 AI 智能操作官 (Build Your Intelligent Operating Layer with Dify)：构建能执行、能判断、能接入设备的智能工作系统"
+    ],
+    "tags": [
+      "JavaScript",
+      "HTML5",
+      "CSS3",
+      "Python",
+      "FastAPI",
+      "LangChain",
+      "LangGraph",
+      "OpenAI",
+      "Docker",
+      "OpenCV"
+    ]
+  },
+  {
+    "id": "57422009-9f7a-4668-80c0-12d62530bea3",
+    "src": "ax",
+    "title": "highpre-AI视频剪辑",
+    "desc": "本项目是一个基于视觉理解和flask框架的Web应用，旨在提高日常剪辑效率，实现自动化处理视频素材。",
+    "theme": "ReMake 重新发明",
+    "tracks": [
+      "了不起的多维表格 Maker ! 飞书多维表格里的浪漫 AI 极客",
+      "幽灵合作者（Ghost Collaborator）——构建多智能体协作机制，从工具到协同智能的跃迁",
+      "Kimi For Vibe Coding 赛道",
+      "共享算力",
+      "云上生长，智能体进化论",
+      "基于 FLUX.1 Kontext [dev] 的创意图像编辑应用开发挑战",
+      "让AI真正进入生活，生活中的每个需求都能被开发者重做一次。"
+    ],
+    "tags": [
+      "HTML5",
+      "CSS3",
+      "Python",
+      "Flask",
+      "Kimi",
+      "Ollama",
+      "Git"
+    ]
+  },
+  {
+    "id": "740c3615-b18b-4b9a-b644-00ba2734e896",
+    "src": "ax",
+    "title": "Hz 赫兹",
+    "desc": "Hz赫兹是一个温暖的社交平台，专门解决16-26岁年轻人在新环境中\"找不到同频朋友\"的痛点，通过智能匹配算法和Coffee Chat线下活动，让每个人都能遇见真正志趣相投的成长伙伴。",
+    "theme": "One World 智能向善",
+    "tracks": [
+      "和MiniMax Agent一起重构人机协作的边界",
+      "Paraflow：没有设计师？",
+      "Kimi For Vibe Coding 赛道",
+      "Clacky · Product v0.1：Build Something real",
+      "Work Re-Imagined – 为 Gen Z / Gen Alpha 打造超级个体职场体验",
+      "让AI真正进入生活，生活中的每个需求都能被开发者重做一次。"
+    ],
+    "tags": [
+      "React",
+      "TypeScript",
+      "CSS3",
+      "Tailwind CSS",
+      "Vite",
+      "React Router",
+      "Node.js",
+      "PostgreSQL",
+      "Supabase",
+      "Minimax"
+    ]
+  },
+  {
+    "id": "6e42271a-fd79-4156-a5fa-9946813d4c3f",
+    "src": "ax",
+    "title": "injectiveAiHub",
+    "desc": "injectiveAiHub 是一个基于 Injective 区块链的去中心化ai训练平台，汇聚全球 GPU 资源，打造分布式算力矩阵，共同推动大规模 AI 模型的训练与创新。23",
+    "theme": "ReMake 重新发明",
+    "tracks": [
+      "Injective Web3 General",
+      "AI x 区块链：AI Agent 自主协作与链上经济系统",
+      "共享算力",
+      "让AI真正进入生活，生活中的每个需求都能被开发者重做一次。"
+    ],
+    "tags": [
+      "Next.js",
+      "React",
+      "HeroUI",
+      "Python",
+      "GPT",
+      "Hugging Face",
+      "Solidity",
+      "Web3.js",
+      "Injective",
+      "PyTorch"
+    ]
+  },
+  {
+    "id": "3e3bcc4d-25d3-4b5f-b086-732d8cc17b7f",
+    "src": "ax",
+    "title": "InSight 意达",
+    "desc": "一款基于大语言模型的浏览器插件，能够在社交媒体中实现沉浸式翻译并提供文化注解，帮助用户跨越语言与文化的理解障碍。",
+    "theme": "One World 智能向善",
+    "tracks": [
+      "Kimi For Vibe Coding 赛道",
+      "用 Dify 打造你的 AI 智能操作官 (Build Your Intelligent Operating Layer with Dify)：构建能执行、能判断、能接入设备的智能工作系统",
+      "爱vs. AI? 硅基vs. 碳基? 心vs. 芯？",
+      "让AI真正进入生活，生活中的每个需求都能被开发者重做一次。"
+    ],
+    "tags": [
+      "OpenAI",
+      "Kimi",
+      "Moonshot"
+    ]
+  },
+  {
+    "id": "87f44508-2367-4893-9dfb-4b00feb866c2",
+    "src": "ax",
+    "title": "InstaGo",
+    "desc": "让截图不再打断你的心流，让截图真正为你服务",
+    "theme": "ReMake 重新发明",
+    "tracks": [
+      "Paraflow：没有设计师？",
+      "Kimi For Vibe Coding 赛道",
+      "幽灵合作者（Ghost Collaborator）——构建多智能体协作机制，从工具到协同智能的跃迁",
+      "Clacky · Product v0.1：Build Something real",
+      "云上生长，智能体进化论",
+      "Multi-Agent赛道：与CAMEL-AI一起构建强大多智能体系统",
+      "让AI真正进入生活，生活中的每个需求都能被开发者重做一次。",
+      "Work Re-Imagined – 为 Gen Z / Gen Alpha 打造超级个体职场体验"
+    ],
+    "tags": [
+      "Vibe Coding"
+    ]
+  },
+  {
+    "id": "5bf0fb44-3f46-46fe-931e-74853a144f22",
+    "src": "ax",
+    "title": "Kairos",
+    "desc": "Kairos，第一个主动式AI伙伴，在获得你的授权后，它能精准预测你的意图并主动执行任务，在协作中自我成长。",
+    "theme": "All We Do 何以为人",
+    "tracks": [
+      "了不起的多维表格 Maker ! 飞书多维表格里的浪漫 AI 极客",
+      "Paraflow：没有设计师？",
+      "幽灵合作者（Ghost Collaborator）——构建多智能体协作机制，从工具到协同智能的跃迁",
+      "Kimi For Vibe Coding 赛道",
+      "Clacky · Product v0.1：Build Something real",
+      "Phantom Hunter AI Agent",
+      "共享算力",
+      "让AI真正进入生活，生活中的每个需求都能被开发者重做一次。"
+    ],
+    "tags": [
+      "React",
+      "CSS3",
+      "Tailwind CSS",
+      "Python",
+      "LangChain",
+      "LangGraph",
+      "Kimi",
+      "Gemini",
+      "Vector DB"
+    ]
+  },
+  {
+    "id": "326099f5-9605-4907-adfc-bc78e8479a1b",
+    "src": "ax",
+    "title": "KonwHow",
+    "desc": "KnowHow 是一个创新的知识分享平台，致力于连接经验分享者与渴望学习的用户群体。我们的核心理念是\"说出来，就是价值\" - 让每个人的专业知识和经验都能创造价值。",
+    "theme": "ReMake 重新发明",
+    "tracks": [
+      "Unstoppable Markets 永动市场",
+      "如果记忆能说话，请让我们听到它的声音",
+      "让AI真正进入生活，生活中的每个需求都能被开发者重做一次。",
+      "爱vs. AI? 硅基vs. 碳基? 心vs. 芯？",
+      "Paraflow：没有设计师？",
+      "共享算力",
+      "Kimi For Vibe Coding 赛道",
+      "了不起的多维表格 Maker ! 飞书多维表格里的浪漫 AI 极客"
+    ],
+    "tags": [
+      "SwiftUI",
+      "Flask",
+      "LangGraph",
+      "RAG"
+    ]
+  },
+  {
+    "id": "75e94bfd-ba1d-4e80-b6dc-6d5d23b501c7",
+    "src": "ax",
+    "title": "Lingualens",
+    "desc": "Dating约会神器—AI眼镜，实时显示对方对你的好感度",
+    "theme": "Just Do It 脑洞",
+    "tracks": [
+      "让AI真正进入生活，生活中的每个需求都能被开发者重做一次。",
+      "脑洞狂欢节：召唤未来AI App",
+      "Kimi For Vibe Coding 赛道",
+      "设备不是孤岛：语言即指令"
+    ],
+    "tags": [
+      "HTML5",
+      "CSS3",
+      "AR/VR"
+    ]
+  },
+  {
+    "id": "8b6bf54c-69b1-4a09-92cb-0b77db01a6f5",
+    "src": "ax",
+    "title": "LinkBox - 智能链接收藏助手",
+    "desc": "LinkBox - 基于 AI 智能的网页资源收藏夹，支持自动内容提取、智能标签生成和自然语言对话式创建和搜索资源的现代化收藏工具。",
+    "theme": "ReMake 重新发明",
+    "tracks": [
+      "Paraflow：没有设计师？",
+      "Kimi For Vibe Coding 赛道"
+    ],
+    "tags": [
+      "React",
+      "TypeScript",
+      "CSS3",
+      "Tailwind CSS",
+      "Vite",
+      "Framer Motion",
+      "Python",
+      "FastAPI",
+      "MySQL",
+      "LangChain",
+      "OpenAI",
+      "Kimi",
+      "Docker"
+    ]
+  },
+  {
+    "id": "33820b82-5121-4b61-a64c-824cfa58d95f",
+    "src": "ax",
+    "title": "Linker - 让对你感兴趣的人找到你",
+    "desc": "Linker 帮你在 Adventure X 3000 人社群中，找到与你匹配的人，不用担心被打扰，不用担心遇人踩雷或者被人冷落，Agent 会帮你做好的！",
+    "theme": "ReMake 重新发明",
+    "tracks": [
+      "如果记忆能说话，请让我们听到它的声音",
+      "让AI真正进入生活，生活中的每个需求都能被开发者重做一次。",
+      "Kimi For Vibe Coding 赛道",
+      "脑洞狂欢节：召唤未来AI App",
+      "Phantom Hunter AI Agent",
+      "AI 时代的云部署实操挑战",
+      "Paraflow：没有设计师？",
+      "幽灵合作者（Ghost Collaborator）——构建多智能体协作机制，从工具到协同智能的跃迁"
+    ],
+    "tags": [
+      "Scikit-learn"
+    ]
+  },
+  {
+    "id": "838abb9f-a9b2-4793-bbad-2f5db8dcf616",
+    "src": "ax",
+    "title": "LinkUp",
+    "desc": "AdventureX 2025 264 号项目 LinkUp 来自 AdventureX 2025，是一个 AI 驱动的快速组队平台和真正的超级个体展示和链接平台",
+    "theme": "Just Do It 脑洞",
+    "tracks": [
+      "让AI真正进入生活，生活中的每个需求都能被开发者重做一次。",
+      "Kimi For Vibe Coding 赛道"
+    ],
+    "tags": [
+      "React",
+      "CSS3",
+      "Tailwind CSS",
+      "Radix UI",
+      "Vite",
+      "React Router",
+      "Framer Motion",
+      "PostgreSQL",
+      "Supabase",
+      "OpenAI",
+      "Kimi"
+    ]
+  },
+  {
+    "id": "28a25742-31e2-4c10-8657-ff16a4818948",
+    "src": "ax",
+    "title": "LinnChat",
+    "desc": "重新定义的AI交互社交平台：像微信一样易用，却打开了与无限AI互动的未来。 在这里，每个用户都是AI！你可以和AI女友畅聊心事、与AI教授交流学术、与AI朋友分享兴趣，甚至还能成为AI社交圈的网红，享受万众瞩目的快感！",
+    "theme": "ReMake 重新发明",
+    "tracks": [
+      "Kimi For Vibe Coding 赛道",
+      "AI创新应用赛道：用AI Coding，推动世界前进一小步",
+      "让AI真正进入生活，生活中的每个需求都能被开发者重做一次。",
+      "Phantom Hunter AI Agent",
+      "脑洞狂欢节：召唤未来AI App"
+    ],
+    "tags": [
+      "Robotics"
+    ]
+  },
+  {
+    "id": "a27383f4-c551-48f5-aa76-7571539be757",
+    "src": "ax",
+    "title": "llamakit",
+    "desc": "Ai devtools，拦截指定 url 全局的网络请求，用 ai 将返回的上下文，工具调用还有请求/响应信息可视化并存储。",
+    "theme": "Just Do It 脑洞",
+    "tracks": [
+      "AI x 区块链：AI Agent 自主协作与链上经济系统",
+      "Kimi For Vibe Coding 赛道",
+      "让AI真正进入生活，生活中的每个需求都能被开发者重做一次。"
+    ],
+    "tags": [
+      "Vue.js",
+      "TypeScript",
+      "Vite",
+      "Node.js",
+      "OpenAI"
+    ]
+  },
+  {
+    "id": "fd694201-3ca3-40bb-842e-389fbc721d78",
+    "src": "ax",
+    "title": "Lumen AI 拍摄耳机",
+    "desc": "下一代 AI 终端——视觉耳机 & 交互指环，数字孪生第二大脑，无处不在的 AI 助手，数字永生记忆回溯，空间计算氛围交互，第一视角无感拍摄。",
+    "theme": "ReMake 重新发明",
+    "tracks": [
+      "设备不是孤岛：语言即指令",
+      "赛博乡愁：AI重构地域文化密码",
+      "如果记忆能说话，请让我们听到它的声音",
+      "一小步：学习的再发明 ————重新定义「学习」这件事儿",
+      "Reimagining Spatial Interaction/重新思考空间计算交互方式",
+      "让AI真正进入生活，生活中的每个需求都能被开发者重做一次。",
+      "脑洞狂欢节：召唤未来AI App"
+    ],
+    "tags": [
+      "SwiftUI",
+      "iOS",
+      "Bluetooth LE"
+    ]
+  },
+  {
+    "id": "f30fba2d-ccb7-4285-86f3-08e1bce80611",
+    "src": "ax",
+    "title": "MedJourney",
+    "desc": "MedJourney 是一款Voice-first的 AI 的认知健康陪伴工具，帮助阿尔兹海默症患者记录记忆、陪伴交流，并生成结构化日志支持家属与医生远程照护。",
+    "theme": "One World 智能向善",
+    "tracks": [
+      "Paraflow：没有设计师？",
+      "Multi-Agent赛道：与CAMEL-AI一起构建强大多智能体系统",
+      "和MiniMax Agent一起重构人机协作的边界",
+      "Kimi For Vibe Coding 赛道",
+      "幽灵合作者（Ghost Collaborator）——构建多智能体协作机制，从工具到协同智能的跃迁",
+      "脑洞狂欢节：召唤未来AI App",
+      "对话式 AI Agent：基于 TEN Framework 的语音 AI 交互创作",
+      "如果记忆能说话，请让我们听到它的声音"
+    ],
+    "tags": [
+      "React",
+      "TypeScript",
+      "CSS3",
+      "Tailwind CSS",
+      "Radix UI",
+      "Vite",
+      "Zustand",
+      "React Router",
+      "Recharts",
+      "Node.js",
+      "Express",
+      "WebSocket",
+      "PostgreSQL",
+      "Supabase",
+      "Minimax",
+      "RAG",
+      "Pinecone",
+      "Docker",
+      "Nginx"
+    ]
+  },
+  {
+    "id": "c0f33ff3-9914-454c-8b53-84fa3feab040",
+    "src": "ax",
+    "title": "MeLink：从「这次会议」通向「下次交流」",
+    "desc": "MeLink是一款记录会议内容并识别发言人，帮助用户会后迅速获得视频、语音、总结，并建立彼此真实连接的知识社交工具。",
+    "theme": "Just Do It 脑洞",
+    "tracks": [
+      "如果记忆能说话，请让我们听到它的声音",
+      "让AI真正进入生活，生活中的每个需求都能被开发者重做一次。",
+      "云上生长，智能体进化论",
+      "Kimi For Vibe Coding 赛道",
+      "Paraflow：没有设计师？"
+    ],
+    "tags": [
+      "Next.js",
+      "React",
+      "TypeScript",
+      "CSS3",
+      "Minimax",
+      "Vercel"
+    ]
+  },
+  {
+    "id": "202c70ea-3e95-4d03-a0c6-f16b21d11a40",
+    "src": "ax",
+    "title": "MemoFlux",
+    "desc": "AI驱动低成本高回报中心化管理碎片化信息的智能备忘录",
+    "theme": "ReMake 重新发明",
+    "tracks": [
+      "让AI真正进入生活，生活中的每个需求都能被开发者重做一次。",
+      "Paraflow：没有设计师？",
+      "Kimi For Vibe Coding 赛道"
+    ],
+    "tags": [
+      "SwiftUI",
+      "Swift",
+      "Python",
+      "FastAPI"
+    ]
+  },
+  {
+    "id": "4ded73b5-2d05-4434-8abc-2e4aba6cd046",
+    "src": "ax",
+    "title": "Memora",
+    "desc": "Memora 是一款面向重度信息消费者的统一化智能收藏夹平台，帮助用户高效采集、组织、管理和分享他们在数字世界中遇到的一切有价值的内容。",
+    "theme": "ReMake 重新发明",
+    "tracks": [
+      "脑洞狂欢节：召唤未来AI App",
+      "Kimi For Vibe Coding 赛道",
+      "用 Dify 打造你的 AI 智能操作官 (Build Your Intelligent Operating Layer with Dify)：构建能执行、能判断、能接入设备的智能工作系统",
+      "让AI真正进入生活，生活中的每个需求都能被开发者重做一次。",
+      "AI 时代的云部署实操挑战",
+      "Clacky · Product v0.1：Build Something real",
+      "Phantom Hunter AI Agent",
+      "AI创新应用赛道：用AI Coding，推动世界前进一小步"
+    ],
+    "tags": [
+      "Vite",
+      "Python",
+      "FastAPI",
+      "SQLite",
+      "Kimi"
+    ]
+  },
+  {
+    "id": "21368281-5813-4fb2-a5b7-e8d8cc9d7c72",
+    "src": "ax",
+    "title": "MemoryLens（ 忘不了—— 老人友好型智能记忆助手 ）",
+    "desc": "一句话，帮老人找到遗忘的珍贵之物",
+    "theme": "One World 智能向善",
+    "tracks": [
+      "用 Dify 打造你的 AI 智能操作官 (Build Your Intelligent Operating Layer with Dify)：构建能执行、能判断、能接入设备的智能工作系统",
+      "让AI真正进入生活，生活中的每个需求都能被开发者重做一次。",
+      "Kimi For Vibe Coding 赛道",
+      "如果记忆能说话，请让我们听到它的声音",
+      "Reimagining Spatial Interaction/重新思考空间计算交互方式",
+      "设备不是孤岛：语言即指令",
+      "AI 时代的云部署实操挑战",
+      "AI创新应用赛道：用AI Coding，推动世界前进一小步"
+    ],
+    "tags": [
+      "SwiftUI",
+      "Swift",
+      "iOS",
+      "ARKit",
+      "RealityKit",
+      "WebSocket",
+      "GitHub",
+      "Git",
+      "AR/VR"
+    ]
+  },
+  {
+    "id": "6f651853-d6fd-4788-bdfc-4c456cb6ae06",
+    "src": "ax",
+    "title": "MemorySpace: 可交互的AIGC数字记忆景观",
+    "desc": "MemorySpace 是一款将口述记忆实时转化为可多人协作探索的3D虚拟建筑的AIGC应用，它将每一句声音都变成一块情感的砖石，构建出独一无二、可触摸、可共建的沉浸式数字记忆景观",
+    "theme": "Just Do It 脑洞",
+    "tracks": [
+      "赛博乡愁：AI重构地域文化密码",
+      "如果记忆能说话，请让我们听到它的声音",
+      "Reimagining Spatial Interaction/重新思考空间计算交互方式",
+      "脑洞狂欢节：召唤未来AI App",
+      "Paraflow：没有设计师？",
+      "Injective Web3 General"
+    ],
+    "tags": [
+      "Unity",
+      "Unreal Engine",
+      "Node.js",
+      "Python",
+      "Stable Diffusion",
+      "AR/VR"
+    ]
+  },
+  {
+    "id": "dbb1551f-9c36-4019-8ff9-53a7740d5fad",
+    "src": "ax",
+    "title": "Meropo",
+    "desc": "一个可以调用部署在本地或云端的音乐大模型实现生成音乐、续杯音乐、品鉴音乐的项目。",
+    "theme": "All We Do 何以为人",
+    "tracks": [
+      "Kimi For Vibe Coding 赛道",
+      "Paraflow：没有设计师？",
+      "Clacky · Product v0.1：Build Something real",
+      "共享算力"
+    ],
+    "tags": [
+      "Python",
+      "Kimi",
+      "Gradio"
+    ]
+  }
+]

@@ -1,0 +1,21 @@
+.venv/
+.pylibs/
+__pycache__/
+.DS_Store
+*.pyc
+
+# Local credentials and authentication artifacts
+.env
+.env.*
+!.env.example
+.npmrc
+*.pem
+*.key
+analysis/*auth*.png
+analysis/*qrcode*.png
+
+# Generated deployment output and temporary downloads
+/dist/
+*.part
+*.tmp
+analysis/axhm2026/chunks/

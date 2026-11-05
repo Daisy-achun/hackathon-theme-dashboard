@@ -1,0 +1,36 @@
+{
+  "source": "https://gallery.adventure-x.cn/projects",
+  "raw_count": 354,
+  "included_count": 244,
+  "event_filter": "eventSlug == advx-2026 OR advx-2026 in submissionEventSlugs",
+  "raw_event_counts": {
+    "advx-2026": 244,
+    "edge-future-2026": 21,
+    "geekathon-s2": 15,
+    "clawhunt-shanghai": 74
+  },
+  "excluded_count": 110,
+  "topic_counts": {
+    "消费与生活服务": 41,
+    "心理健康与情绪陪伴": 32,
+    "游戏与互动叙事": 27,
+    "科研与效率工具": 37,
+    "校园学习与教务": 14,
+    "内容创作与视频": 21,
+    "社交与连接": 21,
+    "无障碍 / 助老 / 公益": 10,
+    "健康 / 运动 / 医疗": 17,
+    "环保与可持续": 1,
+    "文化 / 非遗 / 城市": 8,
+    "就业与职业": 5,
+    "安全与反诈": 6,
+    "宠物与动物": 3,
+    "农业与产业": 1
+  },
+  "confidence_counts": {
+    "high": 178,
+    "mid": 60,
+    "low": 6
+  },
+  "label_basis": "Existing six content-based primary-topic batches; whitespace normalized to topics.json"
+}

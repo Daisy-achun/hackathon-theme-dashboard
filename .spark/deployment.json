@@ -1,0 +1,12 @@
+{
+  "app_id": "app_17hetdjhb3t",
+  "app_type": "html",
+  "publish_path": "dist/miaoda",
+  "url": "https://bytedance.feishuapp.com/app/app_17hetdjhb3t",
+  "editor_url": "https://miaoda.feishu.cn/app/app_17hetdjhb3t",
+  "access_scope": "Tenant",
+  "require_login": true,
+  "verified_on": "2026-11-05",
+  "verification": "Self-contained HTML republished successfully. Local browser confirms 1530 records and share/count toggle without script, stylesheet or JSON requests. Access API confirms Tenant and require_login. Authenticated online UI remains unverified.",
+  "build_command": "python3 scripts/build_miaoda.py"
+}

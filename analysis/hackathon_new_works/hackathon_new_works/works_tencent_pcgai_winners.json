@@ -1,0 +1,114 @@
+{
+  "source": "https://join.qq.com/pcgai/results",
+  "note": "公开页仅最终获奖名单，非全量参赛作品；无独立作品详情页/封面；docs.qq 赛题包需登录",
+  "projects": [
+    {
+      "name": "Q留意：留意新鲜，更留意你",
+      "author": "徐筱",
+      "award": "冠军",
+      "prize": 100000,
+      "topic": "赛题③",
+      "url": "https://join.qq.com/pcgai/results",
+      "source": "腾讯PCG校园AI产品创意大赛"
+    },
+    {
+      "name": "QQ数字分身秀 ——从虚拟形象到AI社交引擎的全面进化",
+      "author": "王诗溢",
+      "award": "亚军",
+      "prize": 60000,
+      "topic": "开放",
+      "url": "https://join.qq.com/pcgai/results",
+      "source": "腾讯PCG校园AI产品创意大赛"
+    },
+    {
+      "name": "荒岛求生 ——3D沉浸式实时语音交互视频",
+      "author": "李欣荣",
+      "award": "季军",
+      "prize": 30000,
+      "topic": "赛题①",
+      "url": "https://join.qq.com/pcgai/results",
+      "source": "腾讯PCG校园AI产品创意大赛"
+    },
+    {
+      "name": "音素回响 ——大学生期末高分利器",
+      "author": "葛天恺",
+      "award": "优秀奖",
+      "prize": 5000,
+      "topic": "",
+      "url": "https://join.qq.com/pcgai/results",
+      "source": "腾讯PCG校园AI产品创意大赛"
+    },
+    {
+      "name": "影游共生 —— 腾讯视频 AI 互动广告引擎",
+      "author": "李易诺",
+      "award": "优秀奖",
+      "prize": 5000,
+      "topic": "赛题②",
+      "url": "https://join.qq.com/pcgai/results",
+      "source": "腾讯PCG校园AI产品创意大赛"
+    },
+    {
+      "name": "Watcher守望者 ——随身 AI 视觉代理",
+      "author": "熊洋",
+      "award": "优秀奖",
+      "prize": 5000,
+      "topic": "",
+      "url": "https://join.qq.com/pcgai/results",
+      "source": "腾讯PCG校园AI产品创意大赛"
+    },
+    {
+      "name": "入境INSCENE ——专属番外生成器",
+      "author": "徐怡彤",
+      "award": "优秀奖",
+      "prize": 5000,
+      "topic": "赛题①",
+      "url": "https://join.qq.com/pcgai/results",
+      "source": "腾讯PCG校园AI产品创意大赛"
+    },
+    {
+      "name": "Koc_copilot ——面向普通koc的AI账号成长顾问系统",
+      "author": "查恒懿",
+      "award": "优秀奖",
+      "prize": 5000,
+      "topic": "赛题⑤",
+      "url": "https://join.qq.com/pcgai/results",
+      "source": "腾讯PCG校园AI产品创意大赛"
+    },
+    {
+      "name": "AdBlend ——基于多模态感知的零打断原生广告引擎",
+      "author": "林佳乐",
+      "award": "优秀奖",
+      "prize": 5000,
+      "topic": "赛题②",
+      "url": "https://join.qq.com/pcgai/results",
+      "source": "腾讯PCG校园AI产品创意大赛"
+    },
+    {
+      "name": "嘴替 ——斗图数字人分身",
+      "author": "邢晓婷",
+      "award": "优秀奖",
+      "prize": 5000,
+      "topic": "赛题④",
+      "url": "https://join.qq.com/pcgai/results",
+      "source": "腾讯PCG校园AI产品创意大赛"
+    },
+    {
+      "name": "光合日历 ——AI人生协同系统",
+      "author": "王诗然",
+      "award": "优秀奖",
+      "prize": 5000,
+      "topic": "",
+      "url": "https://join.qq.com/pcgai/results",
+      "source": "腾讯PCG校园AI产品创意大赛"
+    },
+    {
+      "name": "“Q小搭” ——生活在QQ群里的专属“好搭子”",
+      "author": "邹佳怡",
+      "award": "优秀奖",
+      "prize": 5000,
+      "topic": "",
+      "url": "https://join.qq.com/pcgai/results",
+      "source": "腾讯PCG校园AI产品创意大赛"
+    }
+  ]
+}

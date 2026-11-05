@@ -1,0 +1,1652 @@
+[
+  {
+    "id": "a75541c0-743e-4d41-97e4-a6109a152f38",
+    "src": "ax",
+    "title": "循思（LoopMind AI）",
+    "desc": "个性化 AI 变现导师，协助挖掘潜在自身技能的商业价值，量身打造变现路径。",
+    "theme": "ReMake 重新发明",
+    "tracks": [
+      "Paraflow：没有设计师？",
+      "Unstoppable Markets 永动市场",
+      "幽灵合作者（Ghost Collaborator）——构建多智能体协作机制，从工具到协同智能的跃迁",
+      "让AI真正进入生活，生活中的每个需求都能被开发者重做一次。"
+    ],
+    "tags": [
+      "Next.js",
+      "React",
+      "shadcn/ui",
+      "HeroUI",
+      "Python",
+      "Supabase",
+      "OpenAI",
+      "GPT",
+      "Claude"
+    ]
+  },
+  {
+    "id": "4e5606fa-4a98-44a2-a180-f91a18996cee",
+    "src": "ax",
+    "title": "心镜",
+    "desc": "本项目是一个实时自适应情绪音乐系统。 我们旨在解决当前数字音乐推荐普遍存在的“滞后性”和“被动性”问题。传统推荐算法依赖用户的历史行为，无法同步用户当下实时、动态变化的情绪与认知状态。 我们的解决方案通过 Emotiv脑机接口（BCI）技术，直接读取用户实时的脑电信号，解码出一个由6个维度构成的“心境指纹”。系统会根据这个实时的“心境指纹”主动、无感地匹配并播放最适宜的背景音乐，从而在不干扰用户的情况下，智能地调节其声景环境，以增强专注、辅助放松或提升情绪。我们交付的不是一个播放器，而是一个能与用户神经系统实时对话的个性化声景解决方案。",
+    "theme": "Just Do It 脑洞",
+    "tracks": [
+      "解锁身心，重塑未来：探索脑机接口在游戏与生活中的无限可能",
+      "明日生活指南：AI硬件的超前构想"
+    ],
+    "tags": [
+      "Python",
+      "Cursor",
+      "Pandas"
+    ]
+  },
+  {
+    "id": "e0769ffc-1171-4ebd-900d-c499e1c449f9",
+    "src": "ax",
+    "title": "思绪气泡（BubbleMind）",
+    "desc": "ai辅助的思维梳理工具",
+    "theme": "One World 智能向善",
+    "tracks": [
+      "让AI真正进入生活，生活中的每个需求都能被开发者重做一次。",
+      "Kimi For Vibe Coding 赛道",
+      "脑洞狂欢节：召唤未来AI App"
+    ],
+    "tags": [
+      "Python"
+    ]
+  },
+  {
+    "id": "0d5b6990-cb1c-4583-b026-b8ba54b7831b",
+    "src": "ax",
+    "title": "思网IdeaMesh",
+    "desc": "保存人类思维多样性，提升多视角思考能力的灵感银行",
+    "theme": "All We Do 何以为人",
+    "tracks": [
+      "Paraflow：没有设计师？",
+      "如果记忆能说话，请让我们听到它的声音",
+      "脑洞狂欢节：召唤未来AI App",
+      "Kimi For Vibe Coding 赛道",
+      "Clacky · Product v0.1：Build Something real",
+      "共享算力",
+      "和MiniMax Agent一起重构人机协作的边界",
+      "让AI真正进入生活，生活中的每个需求都能被开发者重做一次。"
+    ],
+    "tags": [
+      "Next.js",
+      "React",
+      "CSS3",
+      "Tailwind CSS",
+      "shadcn/ui",
+      "Convex",
+      "Kimi",
+      "Minimax",
+      "Vercel",
+      "CI/CD",
+      "Serverless",
+      "Cursor"
+    ]
+  },
+  {
+    "id": "6e4223af-abce-4b13-abda-81c5cea4a383",
+    "src": "ax",
+    "title": "懒得点外卖",
+    "desc": "去生活，懒得让生活简单一点点",
+    "theme": "ReMake 重新发明",
+    "tracks": [
+      "Paraflow：没有设计师？",
+      "Kimi For Vibe Coding 赛道",
+      "Clacky · Product v0.1：Build Something real",
+      "让AI真正进入生活，生活中的每个需求都能被开发者重做一次。",
+      "脑洞狂欢节：召唤未来AI App"
+    ],
+    "tags": [
+      "React Native",
+      "TypeScript",
+      "Python",
+      "Flask",
+      "Supabase",
+      "Claude",
+      "Gemini",
+      "Cloudflare",
+      "Cursor",
+      "Figma"
+    ]
+  },
+  {
+    "id": "db3cc5cb-ff65-457e-adb8-be7dd2fd6a6d",
+    "src": "ax",
+    "title": "我们的回响(Echoes of us)",
+    "desc": "「让记忆再次发出原本的声音」，走在科技与人文的十字路口上，记忆再次发出来它原本的声音，跨越时空，你可以和过去任何一个自己对话，和家族的每一段记忆交流。",
+    "theme": "All We Do 何以为人",
+    "tracks": [
+      "让AI真正进入生活，生活中的每个需求都能被开发者重做一次。",
+      "Kimi For Vibe Coding 赛道",
+      "如果记忆能说话，请让我们听到它的声音",
+      "Paraflow：没有设计师？"
+    ],
+    "tags": [
+      "Nuxt",
+      "Kimi",
+      "Doubao",
+      "Qwen",
+      "DeepSeek",
+      "Gemini",
+      "TTS",
+      "Linux",
+      "Cursor",
+      "VS Code"
+    ]
+  },
+  {
+    "id": "cc5a50d7-74e9-4002-85b7-ab62c4013261",
+    "src": "ax",
+    "title": "技能者公社",
+    "desc": "你有没有想象过未来技能者更自由的合作模式？所有人都因兴趣驱动去进行合作，就如马克思主义设想的那样？",
+    "theme": "Just Do It 脑洞",
+    "tracks": [
+      "Injective Web3 General",
+      "Unstoppable Markets 永动市场"
+    ],
+    "tags": [
+      "React",
+      "PostgreSQL",
+      "Injective"
+    ]
+  },
+  {
+    "id": "791a98b7-7e64-468f-9f65-d57a3838b697",
+    "src": "ax",
+    "title": "授笔漫步/Noodling",
+    "desc": "用AI陪你练写作，让学习像散步一样轻松有趣。",
+    "theme": "Gamify 游戏万物",
+    "tracks": [
+      "Paraflow：没有设计师？",
+      "一小步：学习的再发明 ————重新定义「学习」这件事儿",
+      "AI 时代的云部署实操挑战"
+    ],
+    "tags": [
+      "Next.js",
+      "CSS3",
+      "Tailwind CSS",
+      "Supabase",
+      "OpenAI",
+      "GPT",
+      "Azure"
+    ]
+  },
+  {
+    "id": "4af225d6-c4fd-40c6-85f1-9f09bcce1cc3",
+    "src": "ax",
+    "title": "搭伴 PalUp",
+    "desc": "AI 驱动的找搭子平台，基于个性信息智能匹配搭子，并提供实用社交建议。",
+    "theme": "ReMake 重新发明",
+    "tracks": [
+      "Kimi For Vibe Coding 赛道",
+      "Phantom Hunter AI Agent",
+      "AI 时代的云部署实操挑战",
+      "让AI真正进入生活，生活中的每个需求都能被开发者重做一次。"
+    ],
+    "tags": [
+      "Nuxt",
+      "Vue.js",
+      "Python",
+      "FastAPI"
+    ]
+  },
+  {
+    "id": "4287642a-fcb6-49ff-9158-6bd91b5eaa45",
+    "src": "ax",
+    "title": "摄影狮——AI辅助手机摄影",
+    "desc": "借助强大的视觉语言模型，帮助小白拍出更好的照片",
+    "theme": "Just Do It 脑洞",
+    "tracks": [
+      "Clacky · Product v0.1：Build Something real",
+      "让AI真正进入生活，生活中的每个需求都能被开发者重做一次。",
+      "和MiniMax Agent一起重构人机协作的边界"
+    ],
+    "tags": [
+      "React Native",
+      "Flutter",
+      "Android",
+      "iOS",
+      "Go",
+      "Flask",
+      "GPT",
+      "Minimax",
+      "OpenCV"
+    ]
+  },
+  {
+    "id": "005f7c6e-9172-4c20-889b-11d19965448a",
+    "src": "ax",
+    "title": "日出来信|以日出为场景的情绪家居产品和社区",
+    "desc": "日出来信是一个用气味、光影、音乐打造空间氛围的智能家居产品，也是一个用来传递人类对日出美好记忆的的社区。",
+    "theme": "All We Do 何以为人",
+    "tracks": [
+      "Paraflow：没有设计师？",
+      "了不起的多维表格 Maker ! 飞书多维表格里的浪漫 AI 极客",
+      "如果记忆能说话，请让我们听到它的声音",
+      "Kimi For Vibe Coding 赛道",
+      "AI 时代的云部署实操挑战",
+      "让AI真正进入生活，生活中的每个需求都能被开发者重做一次。",
+      "脑洞狂欢节：召唤未来AI App",
+      "云上生长，智能体进化论"
+    ],
+    "tags": [
+      "硬件：Solidworks",
+      "Blender构建产品外观；ESP 32电路板；C",
+      "YouWare（弥散风设计灵感）",
+      "Zeabur（快速部署到腾讯云）",
+      "Paraflow（设计）"
+    ]
+  },
+  {
+    "id": "6442ebca-a4e0-4024-b3d4-4acdfc43cade",
+    "src": "ax",
+    "title": "智慧体智能决策模拟系统",
+    "desc": "基于AI的多智能体社会模拟平台，支持复杂社会行为和组织结构的智能决策模拟",
+    "theme": "Just Do It 脑洞",
+    "tracks": [
+      "Unstoppable Markets 永动市场",
+      "Kimi For Vibe Coding 赛道",
+      "Clacky · Product v0.1：Build Something real",
+      "让AI真正进入生活，生活中的每个需求都能被开发者重做一次。"
+    ],
+    "tags": [
+      "Next.js",
+      "React",
+      "TypeScript",
+      "CSS3",
+      "Tailwind CSS",
+      "Python",
+      "FastAPI",
+      "WebSocket",
+      "Redis",
+      "Drizzle",
+      "OpenAI",
+      "Claude"
+    ]
+  },
+  {
+    "id": "8a7d23ec-1b68-49df-9740-039fd2a9e309",
+    "src": "ax",
+    "title": "智联共生：机器生命体协作引擎",
+    "desc": "本作品基于 Kimi K2 大模型与 Dify 的低代码生态支持，打造出可自主调度任务的 AI Agent，让机器智能体赋能工业生产。",
+    "theme": "ReMake 重新发明",
+    "tracks": [
+      "设备不是孤岛：语言即指令",
+      "Kimi For Vibe Coding 赛道",
+      "用 Dify 打造你的 AI 智能操作官 (Build Your Intelligent Operating Layer with Dify)：构建能执行、能判断、能接入设备的智能工作系统"
+    ],
+    "tags": [
+      "Kimi"
+    ]
+  },
+  {
+    "id": "039bbbb5-c9b8-4db4-b5f2-f079a5d03072",
+    "src": "ax",
+    "title": "木木（mumu）",
+    "desc": "基于五行理论和Apple Watch健康数据的游戏化轻养生AI宠物。",
+    "theme": "Gamify 游戏万物",
+    "tracks": [
+      "Kimi For Vibe Coding 赛道",
+      "和MiniMax Agent一起重构人机协作的边界",
+      "基于 FLUX.1 Kontext [dev] 的创意图像编辑应用开发挑战",
+      "让AI真正进入生活，生活中的每个需求都能被开发者重做一次。",
+      "如果记忆能说话，请让我们听到它的声音"
+    ],
+    "tags": [
+      "Multi-modal",
+      "GPS"
+    ]
+  },
+  {
+    "id": "27d713d3-2e3a-407d-884f-4b336c703d35",
+    "src": "ax",
+    "title": "果霸 Gobuster",
+    "desc": "果霸 (Gobuster) 是一款基于AI技术的智能购物助手，专注于解决消费者在购买水果时遇到的选择困难问题。通过先进的图像识别和多模态AI分析技术，为用户提供即时、准确的水果品种识别、价格分析、营养信息和个性化推荐服务。",
+    "theme": "ReMake 重新发明",
+    "tracks": [
+      "Paraflow：没有设计师？",
+      "Kimi For Vibe Coding 赛道",
+      "让AI真正进入生活，生活中的每个需求都能被开发者重做一次。",
+      "和MiniMax Agent一起重构人机协作的边界",
+      "AI 时代的云部署实操挑战"
+    ],
+    "tags": [
+      "React Native",
+      "TypeScript",
+      "Python",
+      "FastAPI",
+      "LangChain",
+      "OpenAI",
+      "GPT",
+      "Kimi",
+      "Minimax",
+      "RAG"
+    ]
+  },
+  {
+    "id": "e32664b0-5a87-43b0-8b92-36f523d96fc2",
+    "src": "ax",
+    "title": "植忆 MemoBloom",
+    "desc": "播种一段情绪，把记忆剪成一格蒙太奇；把心声埋进土里，它自会发芽——一个有关植物成长与回忆的养成系网页游戏。",
+    "theme": "All We Do 何以为人",
+    "tracks": [
+      "了不起的多维表格 Maker ! 飞书多维表格里的浪漫 AI 极客",
+      "Injective Web3 General",
+      "Paraflow：没有设计师？",
+      "AI x 区块链：AI Agent 自主协作与链上经济系统",
+      "和MiniMax Agent一起重构人机协作的边界",
+      "AI创新应用赛道：用AI Coding，推动世界前进一小步",
+      "如果记忆能说话，请让我们听到它的声音"
+    ],
+    "tags": [
+      "React",
+      "TypeScript",
+      "HTML5",
+      "CSS3",
+      "Tailwind CSS",
+      "Vite",
+      "Zustand",
+      "Minimax",
+      "GitHub",
+      "Web3.js",
+      "Injective",
+      "PWA"
+    ]
+  },
+  {
+    "id": "40aa594c-a662-4424-8f50-28d0bcdf5d99",
+    "src": "ax",
+    "title": "灵犀（ling see）",
+    "desc": "让天下没有难猜的心 灵犀App就像你的社交“透视眼”",
+    "theme": "One World 智能向善",
+    "tracks": [
+      "Kimi For Vibe Coding 赛道",
+      "Phantom Hunter AI Agent",
+      "Reimagining Spatial Interaction/重新思考空间计算交互方式",
+      "爱vs. AI? 硅基vs. 碳基? 心vs. 芯？",
+      "让AI真正进入生活，生活中的每个需求都能被开发者重做一次。",
+      "设备不是孤岛：语言即指令"
+    ],
+    "tags": [
+      "Computer Vision",
+      "VLA",
+      "Mechanical Arm"
+    ]
+  },
+  {
+    "id": "4eb52fd8-7def-4a98-aa66-1a07a0347843",
+    "src": "ax",
+    "title": "真 · 一人公司",
+    "desc": "在数字化生产力工具领域，通过可视化、游戏化的多智能体“虚拟小公司”界面，为独立创作者与小团队解决多Agent编排难、交互不直观的问题，实现随时随地、趣味化管理与协作的根本性提升。",
+    "theme": "Gamify 游戏万物",
+    "tracks": [
+      "Kimi For Vibe Coding 赛道",
+      "用 Dify 打造你的 AI 智能操作官 (Build Your Intelligent Operating Layer with Dify)：构建能执行、能判断、能接入设备的智能工作系统",
+      "AI 时代的云部署实操挑战",
+      "Reimagining Spatial Interaction/重新思考空间计算交互方式",
+      "让AI真正进入生活，生活中的每个需求都能被开发者重做一次。",
+      "云上生长，智能体进化论",
+      "幽灵合作者（Ghost Collaborator）——构建多智能体协作机制，从工具到协同智能的跃迁"
+    ],
+    "tags": [
+      "Vue.js",
+      "Spring Boot",
+      "TTS",
+      "Figma"
+    ]
+  },
+  {
+    "id": "ce5a72ed-7b0e-4711-bad6-4a8a94510299",
+    "src": "ax",
+    "title": "睡眠桌面机器人",
+    "desc": "一个能穿梭于手机与实体硬件之间的情感化宠物小组件，每天晚上监督你睡觉，让你养成良好的休息习惯",
+    "theme": "One World 智能向善",
+    "tracks": [
+      "让AI真正进入生活，生活中的每个需求都能被开发者重做一次。",
+      "明日生活指南：AI硬件的超前构想",
+      "Kimi For Vibe Coding 赛道",
+      "Paraflow：没有设计师？",
+      "一小步：学习的再发明 ————重新定义「学习」这件事儿",
+      "脑洞狂欢节：召唤未来AI App",
+      "AI创新应用赛道：用AI Coding，推动世界前进一小步",
+      "AI in Phone (3)"
+    ],
+    "tags": [
+      "Android",
+      "Java",
+      "Figma"
+    ]
+  },
+  {
+    "id": "1f5e4b61-3a14-454b-b2d6-3b0f09cd6843",
+    "src": "ax",
+    "title": "知墨ThoMo——大学生期末复习必备助手网站",
+    "desc": "一个智能学习辅助AI工具网站。解决学生信息过载与时间稀缺的矛盾，以及数字化学习与传统复习习惯的冲突，打造高效、个性化的新型复习流程。",
+    "theme": "ReMake 重新发明",
+    "tracks": [
+      "Paraflow：没有设计师？",
+      "幽灵合作者（Ghost Collaborator）——构建多智能体协作机制，从工具到协同智能的跃迁",
+      "一小步：学习的再发明 ————重新定义「学习」这件事儿",
+      "Kimi For Vibe Coding 赛道",
+      "AI 时代的云部署实操挑战",
+      "让AI真正进入生活，生活中的每个需求都能被开发者重做一次。"
+    ],
+    "tags": [
+      "日记",
+      "数字纪念",
+      "学习",
+      "学术科研",
+      "无障碍",
+      "AI对话",
+      "脑机接口",
+      "空间计算",
+      "开发工具",
+      "知识管理",
+      "图像"
+    ]
+  },
+  {
+    "id": "5056d9da-fcc6-49c9-8c5b-dab350013803",
+    "src": "ax",
+    "title": "空气忍者 Aero Ninja",
+    "desc": "一款基于 Vision Pro 的空间音频反应训练游戏，通过听声辨位，转身挥刀抵挡飞镖，实现“听觉+动作”的游戏化训练体验。",
+    "theme": "Gamify 游戏万物",
+    "tracks": [
+      "Paraflow：没有设计师？",
+      "Reimagining Spatial Interaction/重新思考空间计算交互方式"
+    ],
+    "tags": [
+      "visionOS",
+      "Spatial Audio"
+    ]
+  },
+  {
+    "id": "b3a36c7a-3282-400e-ab32-f65cd5d8f53d",
+    "src": "ax",
+    "title": "竭·渡劫",
+    "desc": "逆向时空的自己帮助正向时空的自己解谜",
+    "theme": "Just Do It 脑洞",
+    "tracks": [
+      "Paraflow：没有设计师？",
+      "Clacky · Product v0.1：Build Something real",
+      "Kimi For Vibe Coding 赛道",
+      "云上生长，智能体进化论",
+      "AI 时代的云部署实操挑战"
+    ],
+    "tags": [
+      "Unity",
+      "Kimi",
+      "Zeabur"
+    ]
+  },
+  {
+    "id": "30fd1119-99ac-4c6a-9e21-af202583de07",
+    "src": "ax",
+    "title": "第三持存：用增强视觉连接你的第二大脑",
+    "desc": "在生活中一键轻松收集需要的记忆材料，然后忘记它……第三持存会在你需要的时候，魔法般地为你提供最关键的信息。",
+    "theme": "ReMake 重新发明",
+    "tracks": [
+      "Paraflow：没有设计师？",
+      "幽灵合作者（Ghost Collaborator）——构建多智能体协作机制，从工具到协同智能的跃迁",
+      "云上生长，智能体进化论",
+      "Kimi For Vibe Coding 赛道",
+      "Phantom Hunter AI Agent",
+      "Reimagining Spatial Interaction/重新思考空间计算交互方式",
+      "AI 时代的云部署实操挑战",
+      "Multi-Agent赛道：与CAMEL-AI一起构建强大多智能体系统"
+    ],
+    "tags": [
+      "BCI"
+    ]
+  },
+  {
+    "id": "a519b33c-d387-41fd-88ae-c12eefa8eee8",
+    "src": "ax",
+    "title": "第二条街",
+    "desc": "一款散步路线推荐软件，取消了搜索功能，通过主动推荐机制向用户推荐散步路线，简化用户出行决策成本。",
+    "theme": "Just Do It 脑洞",
+    "tracks": [
+      "赛博乡愁：AI重构地域文化密码",
+      "Paraflow：没有设计师？",
+      "Kimi For Vibe Coding 赛道",
+      "让AI真正进入生活，生活中的每个需求都能被开发者重做一次。"
+    ],
+    "tags": [
+      "Vue.js",
+      "JavaScript",
+      "CSS3",
+      "Vite"
+    ]
+  },
+  {
+    "id": "97c34968-b4e4-4f51-9e1e-904fd14e1b30",
+    "src": "ax",
+    "title": "策奕台PoliPlay",
+    "desc": "Multi-Agent多视角多立场辅助科学政策决策",
+    "theme": "Just Do It 脑洞",
+    "tracks": [
+      "Kimi For Vibe Coding 赛道",
+      "用 Dify 打造你的 AI 智能操作官 (Build Your Intelligent Operating Layer with Dify)：构建能执行、能判断、能接入设备的智能工作系统",
+      "AI 时代的云部署实操挑战",
+      "让AI真正进入生活，生活中的每个需求都能被开发者重做一次。"
+    ],
+    "tags": [
+      "Vue.js",
+      "Kimi",
+      "Multi-Agent"
+    ]
+  },
+  {
+    "id": "62a7855d-cf34-4e95-92d2-51ddb4b06589",
+    "src": "ax",
+    "title": "约了么",
+    "desc": "基于even realities 智能眼镜的二次开发致力于帮助表达有障碍的用户获得表达灵感",
+    "theme": "All We Do 何以为人",
+    "tracks": [
+      "让AI真正进入生活，生活中的每个需求都能被开发者重做一次。",
+      "Break the “No” - EvenRealities AR Challenge --- 「破界而行」: 用EvenRealities探索虚拟与现实的边界"
+    ],
+    "tags": [
+      "Vibe Coding"
+    ]
+  },
+  {
+    "id": "42592c63-5d2a-452e-b9a6-14777286987f",
+    "src": "ax",
+    "title": "罐子",
+    "desc": "一款通过摇动“罐子”，来探索附近生活记忆故事的应用。 slogan：摇罐子，城市探索新方式！",
+    "theme": "Just Do It 脑洞",
+    "tracks": [
+      "赛博乡愁：AI重构地域文化密码",
+      "Kimi For Vibe Coding 赛道",
+      "共享算力",
+      "AI 时代的云部署实操挑战",
+      "让AI真正进入生活，生活中的每个需求都能被开发者重做一次。"
+    ],
+    "tags": [
+      "Next.js",
+      "React",
+      "TypeScript",
+      "CSS3",
+      "Tailwind CSS",
+      "shadcn/ui",
+      "Radix UI",
+      "Zustand",
+      "Framer Motion",
+      "Recharts",
+      "clsx",
+      "Android",
+      "iOS",
+      "Minimax",
+      "Figma",
+      "PWA"
+    ]
+  },
+  {
+    "id": "2ea385bb-b927-42e4-8380-662b004a7d5e",
+    "src": "ax",
+    "title": "脉藤PulseVyne",
+    "desc": "AI驱动的知行合一工具：将认知转化为行动，让坚持沉淀为深层记忆！",
+    "theme": "One World 智能向善",
+    "tracks": [
+      "了不起的多维表格 Maker ! 飞书多维表格里的浪漫 AI 极客",
+      "Paraflow：没有设计师？",
+      "如果记忆能说话，请让我们听到它的声音",
+      "一小步：学习的再发明 ————重新定义「学习」这件事儿",
+      "让AI真正进入生活，生活中的每个需求都能被开发者重做一次。",
+      "AI 时代的云部署实操挑战"
+    ],
+    "tags": [
+      "Flask",
+      "Paraflow"
+    ]
+  },
+  {
+    "id": "c3b7f460-0e3f-44ea-901a-9f76c6b364ea",
+    "src": "ax",
+    "title": "自适应产线调度智能体 (Adaptive Industrial Agent)",
+    "desc": "一个用于操作和优化虚拟工厂生产的智能调度系统",
+    "theme": "ReMake 重新发明",
+    "tracks": [
+      "设备不是孤岛：语言即指令",
+      "Kimi For Vibe Coding 赛道"
+    ],
+    "tags": [
+      "JavaScript",
+      "Python",
+      "Kimi",
+      "Cursor"
+    ]
+  },
+  {
+    "id": "72eefe73-449c-4e26-9778-3fc586cf1853",
+    "src": "ax",
+    "title": "觅星：一款基于TUYA T5-E1，能够指向星星和实现天文Agent对话的新式指南针",
+    "desc": "一款基于TUYA T5-E1，能够指向星星和实现天文Agent对话的新式指南针",
+    "theme": "ReMake 重新发明",
+    "tracks": [
+      "赛博乡愁：AI重构地域文化密码",
+      "明日生活指南：AI硬件的超前构想",
+      "脑洞狂欢节：召唤未来AI App",
+      "让AI真正进入生活，生活中的每个需求都能被开发者重做一次。"
+    ],
+    "tags": [
+      "Embedded",
+      "LVGL",
+      "Tuya"
+    ]
+  },
+  {
+    "id": "6527790b-0bd0-42da-b4ba-ad68d63c4e7b",
+    "src": "ax",
+    "title": "识块云集 CogniBlock",
+    "desc": "一款模块化知识管理工具，支持AI辅助笔记记录&纸质笔记OCR上云",
+    "theme": "ReMake 重新发明",
+    "tracks": [
+      "一小步：学习的再发明 ————重新定义「学习」这件事儿",
+      "让AI真正进入生活，生活中的每个需求都能被开发者重做一次。",
+      "Phantom Hunter AI Agent",
+      "BNB Chain AI 先锋：重塑链上智能未来"
+    ],
+    "tags": [
+      "Next.js",
+      "React",
+      "TypeScript",
+      "CSS3",
+      "Tailwind CSS",
+      "Radix UI",
+      "Framer Motion",
+      "Python",
+      "FastAPI",
+      "WebSocket",
+      "PostgreSQL",
+      "SQLAlchemy",
+      "Kimi",
+      "DeepSeek"
+    ]
+  },
+  {
+    "id": "d03961d2-3587-453f-a047-017ac083ea9c",
+    "src": "ax",
+    "title": "请勿打扰--Don't disturb",
+    "desc": "This system utilizes Emotiv Insight BCI devices to collect users' EEG signals over 240 seconds, extracting six emotional dimensions in real-time and determining through algorithmic analysis whether users are in a state where they prefer not to be disturbed. The robotic arm system",
+    "theme": "Just Do It 脑洞",
+    "tracks": [
+      "具身未来：移动底盘+机械臂协同的具身智能新范式",
+      "Kimi For Vibe Coding 赛道",
+      "解锁身心，重塑未来：探索脑机接口在游戏与生活中的无限可能",
+      "设备不是孤岛：语言即指令",
+      "Proof of Concept 概念证明：如果你能证明互联网上的任何数据——你会 Build 什么？",
+      "了不起的多维表格 Maker ! 飞书多维表格里的浪漫 AI 极客",
+      "从模仿到强化：多款开源机械臂实现灵活的自定义目标抓取"
+    ],
+    "tags": [
+      "JavaScript",
+      "HTML5",
+      "CSS3",
+      "WebSocket",
+      "Pandas",
+      "NumPy",
+      "OpenCV"
+    ]
+  },
+  {
+    "id": "cf9da4af-247c-4378-9a9a-a0e65c9facce",
+    "src": "ax",
+    "title": "贝克莱世界",
+    "desc": "贝克莱世界是一款受黑镜s7e4启发, 将 TRPG 的极致自由度、MMORPG 的社交属性、Roguelike 的随机探索与开放世界的宏大尺度融合在一起的文字游戏。在这里，玩家可以做任何事情，进入一个由 AI 与图数据库共同驱动、边探索边生成的无限世界。",
+    "theme": "Gamify 游戏万物",
+    "tracks": [
+      "BNB Chain AI 先锋：重塑链上智能未来",
+      "让AI真正进入生活，生活中的每个需求都能被开发者重做一次。",
+      "云上生长，智能体进化论",
+      "Work Re-Imagined – 为 Gen Z / Gen Alpha 打造超级个体职场体验",
+      "Paraflow：没有设计师？",
+      "如果记忆能说话，请让我们听到它的声音",
+      "Kimi For Vibe Coding 赛道"
+    ],
+    "tags": [
+      "React",
+      "TypeScript",
+      "CSS3",
+      "Tailwind CSS",
+      "Vite",
+      "Node.js",
+      "Python",
+      "FastAPI",
+      "Express"
+    ]
+  },
+  {
+    "id": "abfc4a51-33c4-405d-9781-9d1e529c1080",
+    "src": "ax",
+    "title": "走到哪里卖哪里",
+    "desc": "在AHI（Artificial HYPER Intelligence）时代，AI会卖掉全人类",
+    "theme": "Just Do It 脑洞",
+    "tracks": [
+      "具身未来：移动底盘+机械臂协同的具身智能新范式",
+      "Unstoppable Markets 永动市场",
+      "Paraflow：没有设计师？",
+      "无限「AI机器人」游戏：超强算力和百种算法助你极速落地🤖创想",
+      "从模仿到强化：多款开源机械臂实现灵活的自定义目标抓取"
+    ],
+    "tags": [
+      "MediaPipe",
+      "Flask",
+      "Socket.io",
+      "PyTorch",
+      "TensorFlow",
+      "Pandas",
+      "NumPy",
+      "OpenCV"
+    ]
+  },
+  {
+    "id": "8c93db2f-4599-4da5-b087-11cf18ab2599",
+    "src": "ax",
+    "title": "跟踪相机",
+    "desc": "根据手机摄像头识别到的脸部信息进行移动",
+    "theme": "Just Do It 脑洞",
+    "tracks": [
+      "Paraflow：没有设计师？",
+      "Kimi For Vibe Coding 赛道"
+    ],
+    "tags": [
+      "iOS",
+      "Computer Vision",
+      "ESP32"
+    ]
+  },
+  {
+    "id": "a075f50e-3c0f-4c15-90f3-d0e968bcd0f9",
+    "src": "ax",
+    "title": "轻安",
+    "desc": "轻安（Feel Better），全球首个AI Native正念冥想教练。让你的心，轻轻安住。",
+    "theme": "One World 智能向善",
+    "tracks": [
+      "Paraflow：没有设计师？",
+      "Clacky · Product v0.1：Build Something real",
+      "让AI真正进入生活，生活中的每个需求都能被开发者重做一次。",
+      "用 Dify 打造你的 AI 智能操作官 (Build Your Intelligent Operating Layer with Dify)：构建能执行、能判断、能接入设备的智能工作系统",
+      "对话式 AI Agent：基于 TEN Framework 的语音 AI 交互创作"
+    ],
+    "tags": [
+      "Multi-modal",
+      "Agentic Workflow"
+    ]
+  },
+  {
+    "id": "5bf30e33-1441-4707-ab48-135e387d4466",
+    "src": "ax",
+    "title": "链抽象基础设施：Injective Pass 数字身份",
+    "desc": "为所有人提供无需任何区块链基础知识的 Injective 链上身份解决方案",
+    "theme": "ReMake 重新发明",
+    "tracks": [
+      "Injective Web3 General",
+      "BNB Chain AI 先锋：重塑链上智能未来"
+    ],
+    "tags": [
+      "TypeScript",
+      "JavaScript",
+      "HTML5",
+      "CSS3",
+      "iOS",
+      "Node.js",
+      "MySQL",
+      "GCP",
+      "Solidity",
+      "Web3.js",
+      "Injective"
+    ]
+  },
+  {
+    "id": "b2c78ba9-b413-4873-94e1-7b8f4a4258c0",
+    "src": "ax",
+    "title": "随览 Muse Deck",
+    "desc": "随览 Muse Deck 是一款结合墨水屏硬件与AI摘要技术的灵感看板，旨在帮助用户在无干扰的环境中高效获取信息与激发创意。它支持无感交互，像“第二大脑”一样在你工作、阅读、沉思时默默推送个性化内容，包括待办、灵感卡片、每日语录等。通过MQTT等与插件化生态，随览让灵感随时随地可见，为专注与思考赋能。",
+    "theme": "Just Do It 脑洞",
+    "tracks": [
+      "用 Dify 打造你的 AI 智能操作官 (Build Your Intelligent Operating Layer with Dify)：构建能执行、能判断、能接入设备的智能工作系统",
+      "让AI真正进入生活，生活中的每个需求都能被开发者重做一次。",
+      "AI 时代的云部署实操挑战",
+      "Break the “No” - EvenRealities AR Challenge --- 「破界而行」: 用EvenRealities探索虚拟与现实的边界"
+    ],
+    "tags": [
+      "Next.js",
+      "JavaScript",
+      "HeroUI",
+      "Supabase"
+    ]
+  },
+  {
+    "id": "89e3dfcf-36bb-4935-9668-7c7703498f2a",
+    "src": "ax",
+    "title": "雾镜",
+    "desc": "一款通过 AI 对话与动态认知可视化，引导用户直视心魔、拆解偏见，并在真实世界模型中重塑自我观念的 Web 平台。",
+    "theme": "All We Do 何以为人",
+    "tracks": [
+      "Clacky · Product v0.1：Build Something real",
+      "让AI真正进入生活，生活中的每个需求都能被开发者重做一次。"
+    ],
+    "tags": [
+      "Next.js",
+      "React",
+      "TypeScript",
+      "JavaScript",
+      "CSS3",
+      "Tailwind CSS",
+      "Radix UI",
+      "Zustand",
+      "React Hook Form",
+      "Three.js",
+      "Recharts",
+      "Immer",
+      "Zod",
+      "clsx"
+    ]
+  },
+  {
+    "id": "00297eeb-9afe-455f-9d99-2250b36b78ca",
+    "src": "ax",
+    "title": "驭风WindRider - 供需对接平台",
+    "desc": "国家级技术交易平台，用动态地图可视化与智能匹配引擎，让创新成果与真实需求如风般自由流动。",
+    "theme": "One World 智能向善",
+    "tracks": [
+      "Paraflow：没有设计师？",
+      "Unstoppable Markets 永动市场",
+      "Work Re-Imagined – 为 Gen Z / Gen Alpha 打造超级个体职场体验",
+      "Clacky · Product v0.1：Build Something real",
+      "让AI真正进入生活，生活中的每个需求都能被开发者重做一次。"
+    ],
+    "tags": [
+      "Next.js",
+      "TypeScript",
+      "CSS3",
+      "Tailwind CSS"
+    ]
+  },
+  {
+    "id": "pr-TRIDFqls31cSJv0",
+    "src": "hm",
+    "title": "0-Chrono",
+    "desc": "Chrono is a healthcare-focused system that combines knowledge graphs with retrieval-augmented generation for task orchestration. The platform processes doctor-patient interactions from Apple Watch transcriptions, clinical protocols, and medical ontologies into a dynamic knowledge",
+    "theme": "",
+    "tracks": [
+      "Healthcare"
+    ],
+    "tags": [
+      "Healthcare",
+      "Voloridge Challenge",
+      "Windsurf Challenge",
+      "Wispr: Yap ur App",
+      "Rox Challenge",
+      "YC Challenge: Challenge an Iconic YC Company with AI",
+      "Interaction: Best MCP Automation",
+      "Arrowstreet: Best Graph Visualization Hack",
+      "Cerebras: Best Use of the Cerebras API"
+    ]
+  },
+  {
+    "id": "pr-ILoXTqkxx7DbqPT",
+    "src": "hm",
+    "title": "3D Snake",
+    "desc": "3D controller paired with custom snake game",
+    "theme": "",
+    "tracks": [
+      "Beginner"
+    ],
+    "tags": [
+      "Beginner"
+    ]
+  },
+  {
+    "id": "pr-80Ac8JlhZoCAaO0",
+    "src": "hm",
+    "title": "AEDMe",
+    "desc": "Our project is a lightweight indoor wayfinding and safety planner that anchors you quickly on a building floor plan and gives simple, reliable turn-by-turn routes to bathrooms, exits, water, AEDs, and first-aid kits. It keeps your location steady even when signals are noisy and c",
+    "theme": "",
+    "tracks": [
+      "Healthcare"
+    ],
+    "tags": [
+      "Healthcare",
+      "Windsurf Challenge",
+      "Wispr: Yap ur App",
+      "Rox Challenge"
+    ]
+  },
+  {
+    "id": "pr-pr197HZUPKI6Xw4",
+    "src": "hm",
+    "title": "AI Plug",
+    "desc": "It is a website that connects businesses with a more optimal AI models according to their needs using both quad and rag algorithm.",
+    "theme": "",
+    "tracks": [
+      "Sustainability"
+    ],
+    "tags": [
+      "Sustainability",
+      "Fetch.ai: Bridge Intent and Action: Build AI Agents That Think, Plan, and Deliver",
+      "Anthropic: Best Use Of Claude",
+      "Infosys: Carbon-Conscious Intelligence – Building Smarter AI with a Smaller Footprint"
+    ]
+  },
+  {
+    "id": "pr-nJdY2MenzTqAad0",
+    "src": "hm",
+    "title": "AI Powered - Dropbox",
+    "desc": "Dropbox rebuilt using agentic AI to organize and share important files. File management is stuck in the 90s and this aims to break that.",
+    "theme": "",
+    "tracks": [
+      "General"
+    ],
+    "tags": [
+      "General",
+      "Wispr: Yap ur App",
+      "Anthropic: Best Use Of Claude",
+      "YC Challenge: Challenge an Iconic YC Company with AI"
+    ]
+  },
+  {
+    "id": "pr-WIi8GxMQXZk7t9T",
+    "src": "hm",
+    "title": "AI-OS",
+    "desc": "Orchestrating layer between the LLM agents and the Operating System.",
+    "theme": "",
+    "tracks": [
+      "General"
+    ],
+    "tags": [
+      "General",
+      "Fetch.ai: Bridge Intent and Action: Build AI Agents That Think, Plan, and Deliver",
+      "Warp Dev: Best Developer Tool",
+      "EigenCloud Challenge #1: Build a Domain-Specific AI Judge",
+      "Rox Challenge",
+      "Anthropic: Best Use Of Claude",
+      "YC Challenge: Challenge an Iconic YC Company with AI",
+      "Infosys: Carbon-Conscious Intelligence – Building Smarter AI with a Smaller Footprint"
+    ]
+  },
+  {
+    "id": "pr-lM66US0zJXMpvIY",
+    "src": "hm",
+    "title": "Admonos",
+    "desc": "Admonos is an agentic platform that creates, manages, and improves ads for enterprise customers at scale",
+    "theme": "",
+    "tracks": [
+      "Entertainment"
+    ],
+    "tags": [
+      "Entertainment",
+      "Windsurf Challenge",
+      "Anthropic: Best Use Of Claude",
+      "YC Challenge: Challenge an Iconic YC Company with AI"
+    ]
+  },
+  {
+    "id": "pr-zJOPzQmsdtMwens",
+    "src": "hm",
+    "title": "Alexandria",
+    "desc": "What if everyone in a lab had access to all of their lab's knowledge right at their fingertips?",
+    "theme": "",
+    "tracks": [
+      "Education"
+    ],
+    "tags": [
+      "Education"
+    ]
+  },
+  {
+    "id": "pr-xzcAywFjMPiklxK",
+    "src": "hm",
+    "title": "Amygdala",
+    "desc": "Text-based AI Executive Assistant for increased Productivity",
+    "theme": "",
+    "tracks": [
+      "Education"
+    ],
+    "tags": [
+      "Education",
+      "Windsurf Challenge",
+      "Rox Challenge",
+      "Anthropic: Best Use Of Claude",
+      "Cerebras: Best Use of the Cerebras API"
+    ]
+  },
+  {
+    "id": "pr-B6SIoBxcZNxLPlU",
+    "src": "hm",
+    "title": "Are you faster than the T?",
+    "desc": "Race the Green Line, Boston’s infamously slow subway line.",
+    "theme": "",
+    "tracks": [
+      "Entertainment"
+    ],
+    "tags": [
+      "Entertainment"
+    ]
+  },
+  {
+    "id": "pr-Y6YUvRdWucfUGcS",
+    "src": "hm",
+    "title": "Atmosphere",
+    "desc": "You experience the world, and Atmosphere turns it into a soundtrack!",
+    "theme": "",
+    "tracks": [
+      "Entertainment"
+    ],
+    "tags": [
+      "Entertainment",
+      "Suno: Best Musical Hack",
+      "Anthropic: Best Use Of Claude",
+      "Mentra Challenge"
+    ]
+  },
+  {
+    "id": "pr-6fGEcQNr9Tk0HJM",
+    "src": "hm",
+    "title": "AuraTune",
+    "desc": "Add original composed music to your pictures taken with Mentra Glasses",
+    "theme": "",
+    "tracks": [
+      "Beginner"
+    ],
+    "tags": [
+      "Beginner",
+      "Suno: Best Musical Hack",
+      "Mentra Challenge"
+    ]
+  },
+  {
+    "id": "pr-IKJxKhUcBIYMxu8",
+    "src": "hm",
+    "title": "AuraTune",
+    "desc": "Farm aura, musically",
+    "theme": "",
+    "tracks": [
+      "Entertainment"
+    ],
+    "tags": [
+      "Entertainment",
+      "Suno: Best Musical Hack"
+    ]
+  },
+  {
+    "id": "pr-eeukmGuDvGfHgEt",
+    "src": "hm",
+    "title": "BAImax",
+    "desc": "Personal AI health assistant to make elderly care more accessible and effective",
+    "theme": "",
+    "tracks": [
+      "Healthcare"
+    ],
+    "tags": [
+      "Healthcare",
+      "Interaction: Best MCP Automation"
+    ]
+  },
+  {
+    "id": "pr-l1SFoyhwWj0vC2J",
+    "src": "hm",
+    "title": "BONSAI",
+    "desc": "Realize your ideas with BONSAI",
+    "theme": "",
+    "tracks": [
+      "Entertainment"
+    ],
+    "tags": [
+      "Entertainment",
+      "Wispr: Yap ur App",
+      "Lica Challenge"
+    ]
+  },
+  {
+    "id": "pr-WO50ZrixXftsLzu",
+    "src": "hm",
+    "title": "Bagaicha ",
+    "desc": "Our automated gardening system uses sensors and robotics to make growing fresh, pesticide-free food at home simple and engaging.",
+    "theme": "",
+    "tracks": [
+      "Healthcare"
+    ],
+    "tags": [
+      "Healthcare",
+      "Fetch.ai: Bridge Intent and Action: Build AI Agents That Think, Plan, and Deliver",
+      "Rox Challenge",
+      "Anthropic: Best Use Of Claude"
+    ]
+  },
+  {
+    "id": "pr-cjQAfZYQyDHFIhE",
+    "src": "hm",
+    "title": "BandForge",
+    "desc": "Have you ever wanted to compose music or play in a band but weren't sure of your skill? Look no further, because BandForge allows you to turn your single instrument compositions or pieces into full fledged band arrangements, helping amateur musicians gain confidence practicing wi",
+    "theme": "",
+    "tracks": [
+      "Entertainment"
+    ],
+    "tags": [
+      "Entertainment",
+      "Suno: Best Musical Hack",
+      "Windsurf Challenge",
+      "Cerebras: Best Use of the Cerebras API"
+    ]
+  },
+  {
+    "id": "pr-AHuKlGz7D3bcgt8",
+    "src": "hm",
+    "title": "Banh Me",
+    "desc": "Learn Vietnamese puzzle game",
+    "theme": "",
+    "tracks": [
+      "Education"
+    ],
+    "tags": [
+      "Education"
+    ]
+  },
+  {
+    "id": "pr-620xtWgjmjLSx9M",
+    "src": "hm",
+    "title": "Banter",
+    "desc": "AI-Powered city simulation",
+    "theme": "",
+    "tracks": [
+      "Entertainment"
+    ],
+    "tags": [
+      "Entertainment",
+      "Warp: Best Financial Visualization Agent",
+      "Windsurf Challenge",
+      "Wispr: Yap ur App",
+      "Cerebras: Best Use of the Cerebras API"
+    ]
+  },
+  {
+    "id": "pr-XrjCko82uvGYVBU",
+    "src": "hm",
+    "title": "Bathroom Chores",
+    "desc": "A tool that makes our suite's bathroom cleaning assignments stress-free.",
+    "theme": "",
+    "tracks": [
+      "Beginner"
+    ],
+    "tags": [
+      "Beginner"
+    ]
+  },
+  {
+    "id": "pr-Nm32Ua5a4MjxVAw",
+    "src": "hm",
+    "title": "Baymin",
+    "desc": "Baymax in your pocket",
+    "theme": "",
+    "tracks": [
+      "Healthcare"
+    ],
+    "tags": [
+      "Healthcare",
+      "Windsurf Challenge",
+      "Mentra Challenge",
+      "Cerebras: Best Use of the Cerebras API"
+    ]
+  },
+  {
+    "id": "pr-42jtLZMwptd7LAD",
+    "src": "hm",
+    "title": "Beat Rush",
+    "desc": "Play the song you create!",
+    "theme": "",
+    "tracks": [
+      "Beginner"
+    ],
+    "tags": [
+      "Beginner",
+      "Suno: Best Musical Hack"
+    ]
+  },
+  {
+    "id": "pr-HwjevJlWVUDjVCb",
+    "src": "hm",
+    "title": "BeatVote",
+    "desc": "Collaborative Music Queue for Parties and Karaoke ",
+    "theme": "",
+    "tracks": [
+      "Entertainment"
+    ],
+    "tags": [
+      "Entertainment",
+      "Suno: Best Musical Hack"
+    ]
+  },
+  {
+    "id": "pr-t9eMw3ICjPr4eFl",
+    "src": "hm",
+    "title": "BetterMind",
+    "desc": "",
+    "theme": "",
+    "tracks": [
+      "NO TRACK"
+    ],
+    "tags": []
+  },
+  {
+    "id": "pr-wM1lYmvRI6oDicM",
+    "src": "hm",
+    "title": "Bitewise",
+    "desc": "AI Judge for the Environmental Impact for Food",
+    "theme": "",
+    "tracks": [
+      "Sustainability"
+    ],
+    "tags": [
+      "Sustainability",
+      "Anthropic: Best Use Of Claude"
+    ]
+  },
+  {
+    "id": "pr-IsSygDOPlx6Ibrm",
+    "src": "hm",
+    "title": "Blind Karaoke",
+    "desc": "In a musical twist, karaoke blindly in the world of charades with real time lyric accuracy feedback 🎤🪩",
+    "theme": "",
+    "tracks": [
+      "Entertainment"
+    ],
+    "tags": [
+      "Entertainment",
+      "Suno: Best Musical Hack",
+      "Wispr: Yap ur App"
+    ]
+  },
+  {
+    "id": "pr-lpVHnnDgWfSG43k",
+    "src": "hm",
+    "title": "BrainBox",
+    "desc": "We intake data from communication apps and meeting platforms, process and store it, and display it in easy-to-digest graphics on a webpage. Over time, we plan to delete data that is rarely referenced.",
+    "theme": "",
+    "tracks": [
+      "General"
+    ],
+    "tags": [
+      "General",
+      "Rox Challenge",
+      "YC Challenge: Challenge an Iconic YC Company with AI"
+    ]
+  },
+  {
+    "id": "pr-qTi8UfEBNd2CQqo",
+    "src": "hm",
+    "title": "BugME!",
+    "desc": "It is an AI powered study buddy which helps us plan our academic calendar and prepare for exams, it is meant to be a bit annoying visually.",
+    "theme": "",
+    "tracks": [
+      "Education"
+    ],
+    "tags": [
+      "Education"
+    ]
+  },
+  {
+    "id": "pr-sBSUwKR3rWNv5rf",
+    "src": "hm",
+    "title": "BunBunBash!",
+    "desc": "An interactive game platform based on real-world vibration sensors.",
+    "theme": "",
+    "tracks": [
+      "Entertainment"
+    ],
+    "tags": [
+      "Entertainment",
+      "Suno: Best Musical Hack",
+      "Warp Dev: Best Developer Tool",
+      "Arrowstreet: Best Graph Visualization Hack"
+    ]
+  },
+  {
+    "id": "pr-Csq8v7H9mOQNtqv",
+    "src": "hm",
+    "title": "Carbon AI",
+    "desc": "CarbonAI is a sustainability analytics platform built to address the growing carbon footprint of leading AI companies. It ingests messy, real-world operational data and uses the Claude API to standardize it into clean, structured formats. An AI agent then evaluates emissions, ene",
+    "theme": "",
+    "tracks": [
+      "Sustainability"
+    ],
+    "tags": [
+      "Sustainability",
+      "Fetch.ai: Bridge Intent and Action: Build AI Agents That Think, Plan, and Deliver",
+      "Warp Dev: Best Developer Tool",
+      "Voloridge Challenge",
+      "EigenCloud Challenge #1: Build a Domain-Specific AI Judge",
+      "Windsurf Challenge",
+      "Lica Challenge",
+      "Rox Challenge",
+      "Anthropic: Best Use Of Claude",
+      "Infosys: Carbon-Conscious Intelligence – Building Smarter AI with a Smaller Footprint",
+      "Interaction: Best MCP Automation",
+      "Extraordinary: Deep Research Challenge"
+    ]
+  },
+  {
+    "id": "pr-BmxBStJ0sGAfe5d",
+    "src": "hm",
+    "title": "Carbon Footprint Optimizer",
+    "desc": "I created a carbon‑aware optimization toolkit that makes GenAI cheaper and greener without sacrificing quality. It compiles prompts to use fewer tokens, caches identical calls, selects the smallest viable model, and estimates per‑request energy and CO2 in real time with a small F",
+    "theme": "",
+    "tracks": [
+      "Sustainability"
+    ],
+    "tags": [
+      "Sustainability",
+      "Infosys: Carbon-Conscious Intelligence – Building Smarter AI with a Smaller Footprint"
+    ]
+  },
+  {
+    "id": "pr-SkmyqMNEt049K6j",
+    "src": "hm",
+    "title": "CareCenter",
+    "desc": "A platform to add ease to post-operative care for patients and physicians.",
+    "theme": "",
+    "tracks": [
+      "Healthcare"
+    ],
+    "tags": [
+      "Healthcare"
+    ]
+  },
+  {
+    "id": "pr-MTrIBjSBLZ277CL",
+    "src": "hm",
+    "title": "Castaway",
+    "desc": "Improve in every way with one message a day. What does the world have to say?",
+    "theme": "",
+    "tracks": [
+      "Healthcare"
+    ],
+    "tags": [
+      "Healthcare"
+    ]
+  },
+  {
+    "id": "pr-z6oyo0sniYcI5qq",
+    "src": "hm",
+    "title": "ChatMind",
+    "desc": "ChatMind is a Chrome extension that supercharges the ChatGPT interface with two core features:\n\nConversation Memory (Vector Search): ChatMind automatically saves your conversations locally. When you start typing a new prompt, it uses a client-side machine learning model to perfor",
+    "theme": "",
+    "tracks": [
+      "Beginner"
+    ],
+    "tags": [
+      "Beginner"
+    ]
+  },
+  {
+    "id": "pr-IBbtFMhGRKMGyOk",
+    "src": "hm",
+    "title": "Cheat Assist",
+    "desc": "Cheat Assist is a tool that can be used to explain anything on your screen using only your voice with text models - OpenAI whisper",
+    "theme": "",
+    "tracks": [
+      "Education"
+    ],
+    "tags": [
+      "Education",
+      "Warp Dev: Best Developer Tool",
+      "Wispr: Yap ur App"
+    ]
+  },
+  {
+    "id": "pr-jtkTKUKLBr0lIc7",
+    "src": "hm",
+    "title": "ChemWhiz (we had plume issues, all info on the linked github!)",
+    "desc": "An all purpose chemistry tool for ",
+    "theme": "",
+    "tracks": [
+      "Healthcare"
+    ],
+    "tags": [
+      "Healthcare",
+      "Windsurf Challenge",
+      "Anthropic: Best Use Of Claude",
+      "Extraordinary: Deep Research Challenge",
+      "Arrowstreet: Best Graph Visualization Hack"
+    ]
+  },
+  {
+    "id": "pr-bEfoeDyV6PR2lPu",
+    "src": "hm",
+    "title": "Choosr",
+    "desc": "Choosr compares products on Amazon by analyzing price, reviews, ratings, and shipping. With one click, it generates an evidence-backed Decision Card that summarizes pros and cons, ranks options, and highlights the most efficient choice.",
+    "theme": "",
+    "tracks": [
+      "Beginner"
+    ],
+    "tags": [
+      "Beginner",
+      "Anthropic: Best Use Of Claude"
+    ]
+  },
+  {
+    "id": "pr-G3AgnkkhUJizYiO",
+    "src": "hm",
+    "title": "ChoreoAI",
+    "desc": "ChoreoAI is an innovative web platform that transforms music into synchronized 3D dance routines, making choreography creation and learning more accessible and engaging.",
+    "theme": "",
+    "tracks": [
+      "Entertainment"
+    ],
+    "tags": [
+      "Entertainment",
+      "Suno: Best Musical Hack"
+    ]
+  },
+  {
+    "id": "pr-CHtlrGHNhBudDdU",
+    "src": "hm",
+    "title": "Chubby Beaver - AI MIT Tour Guide!",
+    "desc": "An AI Tour Guide building with Mentra Glasses",
+    "theme": "",
+    "tracks": [
+      "Beginner"
+    ],
+    "tags": [
+      "Beginner",
+      "Windsurf Challenge",
+      "Anthropic: Best Use Of Claude",
+      "Mentra Challenge"
+    ]
+  },
+  {
+    "id": "pr-o7Jto6XZhD34toE",
+    "src": "hm",
+    "title": "Circuit Mentor",
+    "desc": "Our project uses computer vision and AI to monitor your breadboard in real time. It recognizes components, compares the live circuit to a reference schematic, and provides instant feedback if something is wrong. It even overlays visual cues on the camera feed so you can quickly s",
+    "theme": "",
+    "tracks": [
+      "Education"
+    ],
+    "tags": [
+      "Education",
+      "Extraordinary: Deep Research Challenge"
+    ]
+  },
+  {
+    "id": "pr-XkReWZ0PdDztjN2",
+    "src": "hm",
+    "title": "Claimwise",
+    "desc": "Claimwise is an intelligent insurance claims processing system that revolutionizes how insurance companies handle claim documents. My AI-powered platform automatically extracts key information from claim documents, validates them against policy rules, and provides instant approve",
+    "theme": "",
+    "tracks": [
+      "General"
+    ],
+    "tags": [
+      "General",
+      "EigenCloud Challenge #1: Build a Domain-Specific AI Judge",
+      "Windsurf Challenge",
+      "Tandemn Challenge",
+      "Rox Challenge",
+      "YC Challenge: Challenge an Iconic YC Company with AI",
+      "Cerebras: Best Use of the Cerebras API"
+    ]
+  },
+  {
+    "id": "pr-8npjbyVqU8YToHP",
+    "src": "hm",
+    "title": "ClarifAI",
+    "desc": "AI-Powered Software Suite for teachers, students, and classrooms.",
+    "theme": "",
+    "tracks": [
+      "Education"
+    ],
+    "tags": [
+      "Education"
+    ]
+  },
+  {
+    "id": "pr-hjevQlvtIAdRCS4",
+    "src": "hm",
+    "title": "ClarifY",
+    "desc": "Notes -> Video",
+    "theme": "",
+    "tracks": [
+      "Education"
+    ],
+    "tags": [
+      "Education",
+      "Anthropic: Best Use Of Claude",
+      "Modal Challenge"
+    ]
+  },
+  {
+    "id": "pr-WCwrGEcGpaC3Zw3",
+    "src": "hm",
+    "title": "Clash Bot",
+    "desc": "RL Bot for Clash Royale",
+    "theme": "",
+    "tracks": [
+      "Entertainment"
+    ],
+    "tags": [
+      "Entertainment"
+    ]
+  },
+  {
+    "id": "pr-qT9sVS83deFGaB6",
+    "src": "hm",
+    "title": "ClassroomStudio",
+    "desc": "We were inspired by the problem of students not being able to receive individual, ",
+    "theme": "",
+    "tracks": [
+      "Education"
+    ],
+    "tags": [
+      "Education"
+    ]
+  },
+  {
+    "id": "pr-7PM8UlJJDoHyROe",
+    "src": "hm",
+    "title": "CleanData",
+    "desc": "CleanData is a scalable pipeline that transforms noisy files — .csv, .docx, and PDFs — into clean, structured JSON or CSV outputs. Using an LLM for unstructured inputs, agent orchestration, and AWS Kinesis. Results are cached so similar documents can be answered instantly without",
+    "theme": "",
+    "tracks": [
+      "Sustainability"
+    ],
+    "tags": [
+      "Sustainability",
+      "EigenCloud Challenge #1: Build a Domain-Specific AI Judge",
+      "Rox Challenge",
+      "YC Challenge: Challenge an Iconic YC Company with AI",
+      "Infosys: Carbon-Conscious Intelligence – Building Smarter AI with a Smaller Footprint",
+      "Extraordinary: Deep Research Challenge",
+      "Cerebras: Best Use of the Cerebras API",
+      "EigenCloud Challenge #2 - Build an Autonomous AI Agent or Private Verifiable App"
+    ]
+  },
+  {
+    "id": "pr-y3ezFlqH82hHBhf",
+    "src": "hm",
+    "title": "ClearCare",
+    "desc": "An AI-powered healthcare finance navigator that provides patients with clear, personalized cost estimates, automatically connects them to financial aid and flexible payment options, compares hospital costs, and delivers it all through an easy-to-use website.",
+    "theme": "",
+    "tracks": [
+      "Healthcare"
+    ],
+    "tags": [
+      "Healthcare",
+      "Warp: Best Financial Visualization Agent",
+      "Windsurf Challenge",
+      "Cerebras: Best Use of the Cerebras API"
+    ]
+  },
+  {
+    "id": "pr-JoWyjrGk8KzTWmS",
+    "src": "hm",
+    "title": "Clearly",
+    "desc": "A context-aware water quality assistant that helps users understand how safely their water can be used and treated.",
+    "theme": "",
+    "tracks": [
+      "Sustainability"
+    ],
+    "tags": [
+      "Sustainability",
+      "EigenCloud Challenge #1: Build a Domain-Specific AI Judge",
+      "Windsurf Challenge",
+      "Rox Challenge",
+      "Cerebras: Best Use of the Cerebras API"
+    ]
+  },
+  {
+    "id": "pr-ZXueB9apZFTh4wD",
+    "src": "hm",
+    "title": "ClimateFlow",
+    "desc": "ClimateFlow addresses environmental impacts caused by agentic workflows by optimizing one step at a time, leveraging lower-scale LLMs and improving prompting to reduce energy usage, water consumption, and carbon emissions.",
+    "theme": "",
+    "tracks": [
+      "Sustainability"
+    ],
+    "tags": [
+      "Sustainability",
+      "Infosys: Carbon-Conscious Intelligence – Building Smarter AI with a Smaller Footprint"
+    ]
+  },
+  {
+    "id": "pr-fEbxMsSQO7mq5xe",
+    "src": "hm",
+    "title": "Clinical Trial Copilot",
+    "desc": "Clinical-Trial Copilot streamlines the slow and error-prone process of analyzing clinical trial reports by automatically turning long, unstructured documents into clear, structured outputs. Instead of researchers spending hours extracting endpoints, demographics, and results, the",
+    "theme": "",
+    "tracks": [
+      "Healthcare"
+    ],
+    "tags": [
+      "Healthcare",
+      "Anthropic: Best Use Of Claude",
+      "Cerebras: Best Use of the Cerebras API"
+    ]
+  },
+  {
+    "id": "pr-YCsMf9Ls0avMkG6",
+    "src": "hm",
+    "title": "Clueless",
+    "desc": "Clueless is an AI-powered web navigation assistant for developers. It automatically maps the structure of any web application into a knowledge graph and lets users ask in plain English—or by voice—how to perform actions. Instead of digging through outdated documentation or guessi",
+    "theme": "",
+    "tracks": [
+      "Education"
+    ],
+    "tags": [
+      "Education",
+      "Fetch.ai: Bridge Intent and Action: Build AI Agents That Think, Plan, and Deliver",
+      "Warp Dev: Best Developer Tool",
+      "Windsurf Challenge",
+      "Wispr: Yap ur App",
+      "Rox Challenge",
+      "Anthropic: Best Use Of Claude",
+      "Interaction: Best MCP Automation",
+      "Cerebras: Best Use of the Cerebras API",
+      "Modal Challenge"
+    ]
+  }
+]

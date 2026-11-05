@@ -1,0 +1,816 @@
+[
+  {
+    "id": "cms00bhfu000l02kympkmmwa0",
+    "src": "ax26",
+    "title": "FinSight",
+    "desc": "See Beyond Your Wealth.",
+    "event_theme": "PAWN 弈棋",
+    "tracks": [
+      "度小满 ｜ Money Whisperer：你的第一个AI native理财产品",
+      "superun.ai ｜ 不比代码，比谁离问题最近",
+      "智能少年 ｜ 不做第一，做唯一：做一个只有你能做出来的东西（Be the Only One: Build What Only You Can Build）",
+      "Qoder ｜ Qoder 小团队高效开发赛道"
+    ]
+  },
+  {
+    "id": "cmrzqlpe7000902jimqlknsel",
+    "src": "ax26",
+    "title": "Financial-GodFather",
+    "desc": "不懂金融，也能聪明投资",
+    "event_theme": "PAWN 弈棋",
+    "tracks": [
+      "度小满 ｜ Money Whisperer：你的第一个AI native理财产品",
+      "PandaAI ｜ 交易未来",
+      "Qoder ｜ Qoder 小团队高效开发赛道",
+      "智能少年 ｜ 不做第一，做唯一：做一个只有你能做出来的东西（Be the Only One: Build What Only You Can Build）",
+      "superun.ai ｜ 不比代码，比谁离问题最近",
+      "百度秒哒 ｜ 秒哒·应用美学赛道",
+      "小红书-科技 ｜ 小红书 · Build in Public 赛道"
+    ]
+  },
+  {
+    "id": "cmrz6mwmj000b02k2ssivhfqd",
+    "src": "ax26",
+    "title": "Fingertip 指间工具箱",
+    "desc": "一款有超多超酷功能的指间工具箱",
+    "event_theme": ".xyz 未知域",
+    "tracks": [
+      "Qoder ｜ Qoder 小团队高效开发赛道",
+      "弦指科技 ｜ 从指尖出发，探索伴身智能的未来边界",
+      "智能少年 ｜ 不做第一，做唯一：做一个只有你能做出来的东西（Be the Only One: Build What Only You Can Build）",
+      "小红书-科技 ｜ 小红书 · Build in Public 赛道"
+    ]
+  },
+  {
+    "id": "cmrzzlykp000702litvnt1fji",
+    "src": "ax26",
+    "title": "Fiona",
+    "desc": "一个完全通过大模型自主驱动的、有灵魂的人头机器人。",
+    "event_theme": "Reverse 反转",
+    "tracks": [
+      "Qoder ｜ Qoder 小团队高效开发赛道",
+      "小红书-科技 ｜ 小红书 · Build in Public 赛道",
+      "Dimensional ｜ Agents 不应该只存在屏幕里，让它们触碰真实世界吧！",
+      "涂鸦智能 ｜ 破界者：用AI重写生活脚本",
+      "松灵机器人 ｜ 教会机器人新技能，让它成为 我/TA 的真实世界伙伴",
+      "bilibili（哔哩哔哩） ｜ 干杯！创造属于你的B站新纪元",
+      "地瓜机器人 ｜ Give AI a Body ：Build the next generation of Embodied AI with D-Robotics",
+      "亚马逊云科技 ｜ 快快快 Quick Quick Amazon Quick",
+      "Injective ｜ Injective Blockchain x AI 创新赛道"
+    ]
+  },
+  {
+    "id": "pdv8jvv9oe684vl3nvt95o3p",
+    "src": "ax26",
+    "title": "First Step",
+    "desc": "让未知少一点，让准备多一点。",
+    "event_theme": "科技向善",
+    "tracks": [
+      "Edge Future 2026 作品展示"
+    ]
+  },
+  {
+    "id": "cmrzbhyq1000302lds2fugnbr",
+    "src": "ax26",
+    "title": "Floating.AI",
+    "desc": "Floating.AI 是一款能主动理解屏幕内容、发现潜在需求，并在合适时机提供提醒与协助的桌面智能助手。",
+    "event_theme": "Reverse 反转",
+    "tracks": [
+      "小红书-科技 ｜ 小红书 · Build in Public 赛道",
+      "度小满 ｜ Money Whisperer：你的第一个AI native理财产品",
+      "Qoder ｜ Qoder 小团队高效开发赛道",
+      "superun.ai ｜ 不比代码，比谁离问题最近",
+      "亚马逊云科技 ｜ 快快快 Quick Quick Amazon Quick"
+    ]
+  },
+  {
+    "id": "31f8c618-d235-4886-bf08-60f5e1540081",
+    "src": "ax26",
+    "title": "FlowBack",
+    "desc": "聊天结束的地方，工作开始",
+    "event_theme": "商业化产品",
+    "tracks": []
+  },
+  {
+    "id": "cmrxj7o61000002l7mhfrdgqa",
+    "src": "ax26",
+    "title": "FlowER",
+    "desc": "Flower Embodied Robitics: 为植物创造一副能够表达自我的身体。",
+    "event_theme": "Kaleidoscope 万花筒",
+    "tracks": [
+      "Dimensional ｜ Agents 不应该只存在屏幕里，让它们触碰真实世界吧！",
+      "清闲智能 ｜ Desktop Daemon ｜ 陪你一起创造的桌面常驻精灵",
+      "Qoder ｜ Qoder 小团队高效开发赛道",
+      "小红书-科技 ｜ 小红书 · Build in Public 赛道",
+      "bilibili（哔哩哔哩） ｜ 干杯！创造属于你的B站新纪元",
+      "智能少年 ｜ 不做第一，做唯一：做一个只有你能做出来的东西（Be the Only One: Build What Only You Can Build）",
+      "度小满 ｜ Money Whisperer：你的第一个AI native理财产品",
+      "地瓜机器人 ｜ Give AI a Body ：Build the next generation of Embodied AI with D-Robotics"
+    ]
+  },
+  {
+    "id": "f730046a-9424-414d-a535-34eb2b36121f",
+    "src": "ax26",
+    "title": "FocusOS｜心流电池",
+    "desc": "克服拖延症，行动闭环，让心流时刻满电。",
+    "event_theme": "模型训练",
+    "tracks": []
+  },
+  {
+    "id": "cms0drmdi000002jrklbi93ez",
+    "src": "ax26",
+    "title": "ForgeProof 验真进化场",
+    "desc": "ForgeProof 是面向青少年 AI Builder 的无人值守前端交付系统：用户只提交一张不超过 100 字的需求卡和一句风格描述，系统自动写、画、验、修，并把每轮代码、素材、截图、缺陷、修复、回归和长跑日志编译成与版本绑定、可追溯、可复验的同一份交付。",
+    "event_theme": "8bit 元境",
+    "tracks": [
+      "阶跃星辰 ｜ 它写、它画、它验：无人值守的前端自进化工厂",
+      "智能少年 ｜ 不做第一，做唯一：做一个只有你能做出来的东西（Be the Only One: Build What Only You Can Build）"
+    ]
+  },
+  {
+    "id": "9eb47155-4098-4681-92b2-4e8e28f79eba",
+    "src": "ax26",
+    "title": "FormEcho｜AI 辅助实体创作系统",
+    "desc": "让模具跟着想法变，为手工创作者和定制工作室连接 AI 设计与亲手制作。",
+    "event_theme": "商业化产品",
+    "tracks": []
+  },
+  {
+    "id": "cmrz5msgp000802jr5y2iym6x",
+    "src": "ax26",
+    "title": "FrameFactory",
+    "desc": "FrameFactory 是一台短视频万花筒,也是内容生产的中央厨房:写作公式是菜谱,素材库是备好的料,一条命令出餐——同一批料每转一圈出一支不重样的片,单条成本极低，;新开一个账号只需加一份菜谱、一个料仓,后厨一行不改。",
+    "event_theme": "Kaleidoscope 万花筒",
+    "tracks": [
+      "超级合子（WOPC世界OPC生态联盟） ｜ 【新国货出海】AI重新表达中国文化，让传统产品走向世界 —— WOPC",
+      "地瓜机器人 ｜ Give AI a Body ：Build the next generation of Embodied AI with D-Robotics",
+      "米哈游 ｜ 发行二周目——带着 AI，重打一遍米哈游游戏的全球发行",
+      "bilibili（哔哩哔哩） ｜ 干杯！创造属于你的B站新纪元",
+      "小红书-科技 ｜ 小红书 · Build in Public 赛道",
+      "智能少年 ｜ 不做第一，做唯一：做一个只有你能做出来的东西（Be the Only One: Build What Only You Can Build）",
+      "Qoder ｜ Qoder 小团队高效开发赛道",
+      "蚂蚁集团灵光 ｜ 「见自己」—— 先为自己 Vibe"
+    ]
+  },
+  {
+    "id": "cmrz2jm3y000302l86zt07y8n",
+    "src": "ax26",
+    "title": "GAMEX",
+    "desc": "GameX 是一座可以被进入的数字世界：玩家穿越像素化的童年，在卡匣、游戏与虚拟宠物之间重新唤醒一段陪伴，并将它保存为可以继续抵达的记忆。",
+    "event_theme": "8bit 元境",
+    "tracks": [
+      "PICO ｜ Escape the Rectangle：PICO OS 6 升维行动",
+      "阶跃星辰 ｜ 它写、它画、它验：无人值守的前端自进化工厂",
+      "亚马逊云科技 ｜ 快快快 Quick Quick Amazon Quick",
+      "蚂蚁集团灵光 ｜ 「见自己」—— 先为自己 Vibe",
+      "智能少年 ｜ 不做第一，做唯一：做一个只有你能做出来的东西（Be the Only One: Build What Only You Can Build）",
+      "百度秒哒 ｜ 秒哒·应用美学赛道"
+    ]
+  },
+  {
+    "id": "0701c3f2-51f3-4844-97dd-1604c5a08de9",
+    "src": "ax26",
+    "title": "GOS（Get Organied System）",
+    "desc": "AI自主开发工作流",
+    "event_theme": "Agent 赛道",
+    "tracks": []
+  },
+  {
+    "id": "cmrz42bzj000302l1jh6gafrh",
+    "src": "ax26",
+    "title": "Gavity",
+    "desc": "一个基于罗伯特议事规则的会议协作系统",
+    "event_theme": "PAWN 弈棋",
+    "tracks": [
+      "superun.ai ｜ 不比代码，比谁离问题最近",
+      "度小满 ｜ Money Whisperer：你的第一个AI native理财产品",
+      "智能少年 ｜ 不做第一，做唯一：做一个只有你能做出来的东西（Be the Only One: Build What Only You Can Build）",
+      "Qoder ｜ Qoder 小团队高效开发赛道",
+      "蓝盒子 ｜ Hack the Rest 重新创造休息",
+      "米哈游 ｜ 发行二周目——带着 AI，重打一遍米哈游游戏的全球发行"
+    ]
+  },
+  {
+    "id": "cmrzrzo7c000e02l5pqh5g6yq",
+    "src": "ax26",
+    "title": "Gesellschaft",
+    "desc": "Gesellschaft 是一个可验证的合成社会实验与游戏发行决策系统，让发行策略先在 AI Agent 社会中发生，再将有限预算投入更值得真人验证的方向。",
+    "event_theme": "PAWN 弈棋",
+    "tracks": [
+      "Injective ｜ Injective Blockchain x AI 创新赛道",
+      "米哈游 ｜ 发行二周目——带着 AI，重打一遍米哈游游戏的全球发行",
+      "智能少年 ｜ 不做第一，做唯一：做一个只有你能做出来的东西（Be the Only One: Build What Only You Can Build）",
+      "亚马逊云科技 ｜ 快快快 Quick Quick Amazon Quick",
+      "Qoder ｜ Qoder 小团队高效开发赛道",
+      "小红书-科技 ｜ 小红书 · Build in Public 赛道",
+      "度小满 ｜ Money Whisperer：你的第一个AI native理财产品"
+    ]
+  },
+  {
+    "id": "cms0egpgc000802kymgt5emdd",
+    "src": "ax26",
+    "title": "Hacksome",
+    "desc": "黑客松Agent参赛选手",
+    "event_theme": "Kaleidoscope 万花筒",
+    "tracks": [
+      "Qoder ｜ Qoder 小团队高效开发赛道",
+      "蓝盒子 ｜ Hack the Rest 重新创造休息",
+      "superun.ai ｜ 不比代码，比谁离问题最近",
+      "智能少年 ｜ 不做第一，做唯一：做一个只有你能做出来的东西（Be the Only One: Build What Only You Can Build）"
+    ]
+  },
+  {
+    "id": "cmtz5lfs6002z01nmbf58kkew",
+    "src": "ax26",
+    "title": "HappyPets｜不需要聊天框的 AI 宠物回应系统",
+    "desc": "让人与 AI 宠物的交互，从“告诉它”变成“让它感受到”。",
+    "event_theme": "General",
+    "tracks": [
+      "主题赛道：没有对话框的产品",
+      "企业赛道：AIPing-真实 AI 原生应用",
+      "特别赛道：在坐标之外，遇见人文"
+    ]
+  },
+  {
+    "id": "aewujmarjkaztxdzokrjh2l1",
+    "src": "ax26",
+    "title": "Hello World",
+    "desc": "方向不是等来的，是试出来的。",
+    "event_theme": "科技向善",
+    "tracks": [
+      "Edge Future 2026 作品展示"
+    ]
+  },
+  {
+    "id": "fa60066f-5c63-4b94-968c-f4feb0ec3345",
+    "src": "ax26",
+    "title": "Horrified",
+    "desc": "它是一个恐怖游戏",
+    "event_theme": "游戏赛道",
+    "tracks": []
+  },
+  {
+    "id": "cmrzr2lgi000a02l7cm5hwveq",
+    "src": "ax26",
+    "title": "Hush",
+    "desc": "认真歇一会儿。剩下的，交给 Hush",
+    "event_theme": "PAWN 弈棋",
+    "tracks": [
+      "蓝盒子 ｜ Hack the Rest 重新创造休息",
+      "百度秒哒 ｜ 秒哒·应用美学赛道",
+      "小红书-科技 ｜ 小红书 · Build in Public 赛道"
+    ]
+  },
+  {
+    "id": "cmryvp8cz000602l2upraujqb",
+    "src": "ax26",
+    "title": "IDECHO——让静态散落的知识重新流动成长",
+    "desc": "Idecho 是一个个人知识回响平台，它将散落在不同时间与空间内的个人知识重新解析组织，围绕新的任务聚焦重构，让过去的积累持续回应未来的创造和挑战。",
+    "event_theme": "PAWN 弈棋",
+    "tracks": [
+      "清闲智能 ｜ Desktop Daemon ｜ 陪你一起创造的桌面常驻精灵",
+      "百度秒哒 ｜ 秒哒·应用美学赛道",
+      "涂鸦智能 ｜ 破界者：用AI重写生活脚本",
+      "superun.ai ｜ 不比代码，比谁离问题最近",
+      "智能少年 ｜ 不做第一，做唯一：做一个只有你能做出来的东西（Be the Only One: Build What Only You Can Build）",
+      "蚂蚁集团灵光 ｜ 「见自己」—— 先为自己 Vibe",
+      "Qoder ｜ Qoder 小团队高效开发赛道",
+      "亚马逊云科技 ｜ 快快快 Quick Quick Amazon Quick",
+      "度小满 ｜ Money Whisperer：你的第一个AI native理财产品"
+    ]
+  },
+  {
+    "id": "cms06pa1z000s02jqhlx4t6u5",
+    "src": "ax26",
+    "title": "Immerse Home",
+    "desc": "一个基于Pico OS 6 的沉浸式自定义家装设计空间",
+    "event_theme": ".xyz 未知域",
+    "tracks": [
+      "PICO ｜ Escape the Rectangle：PICO OS 6 升维行动",
+      "superun.ai ｜ 不比代码，比谁离问题最近",
+      "Qoder ｜ Qoder 小团队高效开发赛道",
+      "亚马逊云科技 ｜ 快快快 Quick Quick Amazon Quick"
+    ]
+  },
+  {
+    "id": "cmrzwjxa3000j02jpv7d2vxio",
+    "src": "ax26",
+    "title": "Injective Trade Town",
+    "desc": "创建分身进入ai金融小镇，可视化你在市场情绪影响下的投资决策风险，以及什么样的策略能阻止你在情绪最强烈时犯错",
+    "event_theme": "8bit 元境",
+    "tracks": [
+      "Injective ｜ Injective Blockchain x AI 创新赛道",
+      "度小满 ｜ Money Whisperer：你的第一个AI native理财产品",
+      "PandaAI ｜ 交易未来",
+      "bilibili（哔哩哔哩） ｜ 干杯！创造属于你的B站新纪元",
+      "Qoder ｜ Qoder 小团队高效开发赛道",
+      "亚马逊云科技 ｜ 快快快 Quick Quick Amazon Quick",
+      "小红书-科技 ｜ 小红书 · Build in Public 赛道",
+      "superun.ai ｜ 不比代码，比谁离问题最近",
+      "智能少年 ｜ 不做第一，做唯一：做一个只有你能做出来的东西（Be the Only One: Build What Only You Can Build）",
+      "米哈游 ｜ 发行二周目——带着 AI，重打一遍米哈游游戏的全球发行",
+      "百度秒哒 ｜ 秒哒·应用美学赛道",
+      "蚂蚁集团灵光 ｜ 「见自己」—— 先为自己 Vibe"
+    ]
+  },
+  {
+    "id": "cmrzr5zfn000f02l951k0xdqz",
+    "src": "ax26",
+    "title": "Injenium灵枢",
+    "desc": "一链万象：技能为光，具身为镜。机器狗、机械臂到智能家居，把学会的本领上链、自由交易。",
+    "event_theme": "Kaleidoscope 万花筒",
+    "tracks": [
+      "Injective ｜ Injective Blockchain x AI 创新赛道",
+      "superun.ai ｜ 不比代码，比谁离问题最近",
+      "Qoder ｜ Qoder 小团队高效开发赛道",
+      "松灵机器人 ｜ 教会机器人新技能，让它成为 我/TA 的真实世界伙伴",
+      "智能少年 ｜ 不做第一，做唯一：做一个只有你能做出来的东西（Be the Only One: Build What Only You Can Build）",
+      "Dimensional ｜ Agents 不应该只存在屏幕里，让它们触碰真实世界吧！"
+    ]
+  },
+  {
+    "id": "cmrypyu5e000002i9ojv43inb",
+    "src": "ax26",
+    "title": "InspireFlow",
+    "desc": "InspireFlow（升变）是专为全品类创作者打造的「灵感全生命周期AI协作平台」，以可穿戴硬件+本地隐私AI+社区公开共创为核心模式，贯穿选题捕捉、文案生成、脚本落地、商单履约全链路，让每一位普通创作者都能靠AI放大创作产能，在Build in Public的双向互动中，与社区共同生长。",
+    "event_theme": "PAWN 弈棋",
+    "tracks": [
+      "Injective ｜ Injective Blockchain x AI 创新赛道",
+      "Qoder ｜ Qoder 小团队高效开发赛道",
+      "bilibili（哔哩哔哩） ｜ 干杯！创造属于你的B站新纪元",
+      "小红书-科技 ｜ 小红书 · Build in Public 赛道",
+      "智能少年 ｜ 不做第一，做唯一：做一个只有你能做出来的东西（Be the Only One: Build What Only You Can Build）",
+      "弦指科技 ｜ 从指尖出发，探索伴身智能的未来边界",
+      "清闲智能 ｜ Desktop Daemon ｜ 陪你一起创造的桌面常驻精灵",
+      "亚马逊云科技 ｜ 快快快 Quick Quick Amazon Quick",
+      "蓝盒子 ｜ Hack the Rest 重新创造休息",
+      "度小满 ｜ Money Whisperer：你的第一个AI native理财产品",
+      "涂鸦智能 ｜ 破界者：用AI重写生活脚本",
+      "viaim ｜ 耳边的好AI：AI Agent耳机 Skill 创新挑战赛"
+    ]
+  },
+  {
+    "id": "cmrz1arx9000002l4ah286wz7",
+    "src": "ax26",
+    "title": "InteractiMuse-智触博物",
+    "desc": "一个基于具身学习理念设计的线上虚拟博物馆，专为儿童打造，通过沉浸式互动体验融合虚拟展览与动手实践，促进知识探索与深度理解。",
+    "event_theme": "Kaleidoscope 万花筒",
+    "tracks": [
+      "蚂蚁集团灵光 ｜ 「见自己」—— 先为自己 Vibe",
+      "智能少年 ｜ 不做第一，做唯一：做一个只有你能做出来的东西（Be the Only One: Build What Only You Can Build）",
+      "超级合子（WOPC世界OPC生态联盟） ｜ 【新国货出海】AI重新表达中国文化，让传统产品走向世界 —— WOPC",
+      "superun.ai ｜ 不比代码，比谁离问题最近",
+      "Qoder ｜ Qoder 小团队高效开发赛道",
+      "弦指科技 ｜ 从指尖出发，探索伴身智能的未来边界",
+      "小红书-科技 ｜ 小红书 · Build in Public 赛道",
+      "bilibili（哔哩哔哩） ｜ 干杯！创造属于你的B站新纪元",
+      "PICO ｜ Escape the Rectangle：PICO OS 6 升维行动",
+      "亚马逊云科技 ｜ 快快快 Quick Quick Amazon Quick"
+    ]
+  },
+  {
+    "id": "cmryv1idm000002l2haws9pf2",
+    "src": "ax26",
+    "title": "KEAL：投个明白 × 招个明白｜AI双向求职招聘助手",
+    "desc": "KEAL：投个明白 × 招个明白，是一款连接求职者与企业的AI双向招聘助手，帮助学生写出更匹配岗位的真实简历，也帮助企业更清晰地定义岗位需求、找到合适人才",
+    "event_theme": "Reverse 反转",
+    "tracks": [
+      "小红书-科技 ｜ 小红书 · Build in Public 赛道",
+      "智能少年 ｜ 不做第一，做唯一：做一个只有你能做出来的东西（Be the Only One: Build What Only You Can Build）",
+      "度小满 ｜ Money Whisperer：你的第一个AI native理财产品"
+    ]
+  },
+  {
+    "id": "0a0e5585-a5c8-4442-bb0e-4dd3ea0e16f6",
+    "src": "ax26",
+    "title": "KIlL AI",
+    "desc": "无所不能的AI已经取代了人类的工作，现在用和ai对话寻找ai逻辑漏洞的方式让其崩溃",
+    "event_theme": "游戏赛道",
+    "tracks": []
+  },
+  {
+    "id": "cmrytyjei000a02l13ah4u55p",
+    "src": "ax26",
+    "title": "KaleidoDanmu",
+    "desc": "Re-blossom the Next Two Decades of Danmu ～ 重塑弹幕的下一个二十年",
+    "event_theme": "Kaleidoscope 万花筒",
+    "tracks": [
+      "bilibili（哔哩哔哩） ｜ 干杯！创造属于你的B站新纪元",
+      "Qoder ｜ Qoder 小团队高效开发赛道",
+      "清闲智能 ｜ Desktop Daemon ｜ 陪你一起创造的桌面常驻精灵",
+      "亚马逊云科技 ｜ 快快快 Quick Quick Amazon Quick",
+      "度小满 ｜ Money Whisperer：你的第一个AI native理财产品"
+    ]
+  },
+  {
+    "id": "cms0ctic2000602iht3ivrcbh",
+    "src": "ax26",
+    "title": "KaleidoSpeech",
+    "desc": "Redefining Medical Interaction",
+    "event_theme": "Kaleidoscope 万花筒",
+    "tracks": [
+      "智能少年 ｜ 不做第一，做唯一：做一个只有你能做出来的东西（Be the Only One: Build What Only You Can Build）"
+    ]
+  },
+  {
+    "id": "cmrzc8nkx000002ktw7jfhhe4",
+    "src": "ax26",
+    "title": "Kaleidomind",
+    "desc": "Kaleidomind 像一个面向 AI 时代的 Steam：用户收藏的不是游戏，而是能够对话、操作、练习和持续成长的专项学习世界。",
+    "event_theme": "Kaleidoscope 万花筒",
+    "tracks": [
+      "蚂蚁集团灵光 ｜ 「见自己」—— 先为自己 Vibe",
+      "智能少年 ｜ 不做第一，做唯一：做一个只有你能做出来的东西（Be the Only One: Build What Only You Can Build）",
+      "小红书-科技 ｜ 小红书 · Build in Public 赛道",
+      "百度秒哒 ｜ 秒哒·应用美学赛道",
+      "superun.ai ｜ 不比代码，比谁离问题最近",
+      "涂鸦智能 ｜ 破界者：用AI重写生活脚本",
+      "亚马逊云科技 ｜ 快快快 Quick Quick Amazon Quick"
+    ]
+  },
+  {
+    "id": "ea455d90-1b35-48e4-89b1-98ff48749925",
+    "src": "ax26",
+    "title": "Kaleidoscope",
+    "desc": "不必赋予一切事情答案与功用. 有些绚烂。只为此刻而存在",
+    "event_theme": "游戏赛道",
+    "tracks": []
+  },
+  {
+    "id": "cmryllkjn000002l7czmgmv4g",
+    "src": "ax26",
+    "title": "KiboTalk",
+    "desc": "你的 AI 留学语言搭子",
+    "event_theme": "PAWN 弈棋",
+    "tracks": [
+      "蚂蚁集团灵光 ｜ 「见自己」—— 先为自己 Vibe",
+      "Qoder ｜ Qoder 小团队高效开发赛道",
+      "superun.ai ｜ 不比代码，比谁离问题最近",
+      "蓝盒子 ｜ Hack the Rest 重新创造休息",
+      "智能少年 ｜ 不做第一，做唯一：做一个只有你能做出来的东西（Be the Only One: Build What Only You Can Build）",
+      "Injective ｜ Injective Blockchain x AI 创新赛道",
+      "松灵机器人 ｜ 教会机器人新技能，让它成为 我/TA 的真实世界伙伴",
+      "viaim ｜ 耳边的好AI：AI Agent耳机 Skill 创新挑战赛"
+    ]
+  },
+  {
+    "id": "cmrz6l8cb000502jp4l063fea",
+    "src": "ax26",
+    "title": "Kiwi",
+    "desc": "放松一下，马上回来",
+    "event_theme": "Reverse 反转",
+    "tracks": [
+      "智能少年 ｜ 不做第一，做唯一：做一个只有你能做出来的东西（Be the Only One: Build What Only You Can Build）",
+      "蓝盒子 ｜ Hack the Rest 重新创造休息",
+      "superun.ai ｜ 不比代码，比谁离问题最近"
+    ]
+  },
+  {
+    "id": "cmrwwb17v000002ibg645ehjy",
+    "src": "ax26",
+    "title": "Launch Pad",
+    "desc": "大型机器人比赛的维修区模块化智能终端",
+    "event_theme": "PAWN 弈棋",
+    "tracks": [
+      "智能少年 ｜ 不做第一，做唯一：做一个只有你能做出来的东西（Be the Only One: Build What Only You Can Build）",
+      "蓝盒子 ｜ Hack the Rest 重新创造休息",
+      "涂鸦智能 ｜ 破界者：用AI重写生活脚本",
+      "亚马逊云科技 ｜ 快快快 Quick Quick Amazon Quick"
+    ]
+  },
+  {
+    "id": "4a062213-57b6-4f2b-8048-33a6f7494b92",
+    "src": "ax26",
+    "title": "Lean to Cook",
+    "desc": "把菜谱变成可以逐步演练、查看推导和 Lean 验证结果的交互式做饭指南。",
+    "event_theme": "商业化产品",
+    "tracks": []
+  },
+  {
+    "id": "cmrzs82q2001202lb7psdnvdz",
+    "src": "ax26",
+    "title": "Life in Pieces",
+    "desc": "一组关于“完整记录生活”的双生产品",
+    "event_theme": "Kaleidoscope 万花筒",
+    "tracks": [
+      "百度秒哒 ｜ 秒哒·应用美学赛道",
+      "亚马逊云科技 ｜ 快快快 Quick Quick Amazon Quick",
+      "bilibili（哔哩哔哩） ｜ 干杯！创造属于你的B站新纪元",
+      "蓝盒子 ｜ Hack the Rest 重新创造休息",
+      "Qoder ｜ Qoder 小团队高效开发赛道",
+      "智能少年 ｜ 不做第一，做唯一：做一个只有你能做出来的东西（Be the Only One: Build What Only You Can Build）",
+      "蚂蚁集团灵光 ｜ 「见自己」—— 先为自己 Vibe",
+      "小红书-科技 ｜ 小红书 · Build in Public 赛道",
+      "superun.ai ｜ 不比代码，比谁离问题最近",
+      "Photon ｜ 「消息即界面:给你的 Agent 一个手机号」Message is the Interface: Give Your Agent a Phone Number"
+    ]
+  },
+  {
+    "id": "cmrzp22xu000702kybv6p3op7",
+    "src": "ax26",
+    "title": "LifeOS",
+    "desc": "保存人生，规划可能，守护主线。",
+    "event_theme": "Kaleidoscope 万花筒",
+    "tracks": [
+      "Injective ｜ Injective Blockchain x AI 创新赛道",
+      "清闲智能 ｜ Desktop Daemon ｜ 陪你一起创造的桌面常驻精灵",
+      "智能少年 ｜ 不做第一，做唯一：做一个只有你能做出来的东西（Be the Only One: Build What Only You Can Build）",
+      "小红书-科技 ｜ 小红书 · Build in Public 赛道",
+      "蓝盒子 ｜ Hack the Rest 重新创造休息",
+      "涂鸦智能 ｜ 破界者：用AI重写生活脚本",
+      "亚马逊云科技 ｜ 快快快 Quick Quick Amazon Quick",
+      "Qoder ｜ Qoder 小团队高效开发赛道",
+      "度小满 ｜ Money Whisperer：你的第一个AI native理财产品"
+    ]
+  },
+  {
+    "id": "cmrzwnc9f001602l48ljgpc2x",
+    "src": "ax26",
+    "title": "Lingot",
+    "desc": "具身智能四足机器人操作系统",
+    "event_theme": "8bit 元境",
+    "tracks": [
+      "弦指科技 ｜ 从指尖出发，探索伴身智能的未来边界",
+      "阶跃星辰 ｜ 它写、它画、它验：无人值守的前端自进化工厂",
+      "智能少年 ｜ 不做第一，做唯一：做一个只有你能做出来的东西（Be the Only One: Build What Only You Can Build）",
+      "亚马逊云科技 ｜ 快快快 Quick Quick Amazon Quick",
+      "Dimensional ｜ Agents 不应该只存在屏幕里，让它们触碰真实世界吧！",
+      "涂鸦智能 ｜ 破界者：用AI重写生活脚本"
+    ]
+  },
+  {
+    "id": "71c3ef48-5a33-4d42-be2e-0c32d839f65a",
+    "src": "ax26",
+    "title": "Linkr — 给商品做的 Tinder",
+    "desc": "AI 让内容越来越便宜，真人推荐反而越来越值钱。Linkr 是跨境商家的找博主 Agent，丢进一个商品，帮它找到最合适的海外真人博主。",
+    "event_theme": "商业化产品",
+    "tracks": []
+  },
+  {
+    "id": "cms0le99w000e02laxjoed94k",
+    "src": "ax26",
+    "title": "Linkshake",
+    "desc": "人类和智械握手共建创世纪",
+    "event_theme": ".xyz 未知域",
+    "tracks": [
+      "小红书-科技 ｜ 小红书 · Build in Public 赛道",
+      "松灵机器人 ｜ 教会机器人新技能，让它成为 我/TA 的真实世界伙伴",
+      "地瓜机器人 ｜ Give AI a Body ：Build the next generation of Embodied AI with D-Robotics",
+      "bilibili（哔哩哔哩） ｜ 干杯！创造属于你的B站新纪元"
+    ]
+  },
+  {
+    "id": "b007d11c-3f00-430a-8061-eed1b12375ed",
+    "src": "ax26",
+    "title": "Loomscript绎书",
+    "desc": "ai native线上剧本杀。",
+    "event_theme": "游戏赛道",
+    "tracks": []
+  },
+  {
+    "id": "d3180c9d-e247-4739-b7ea-2eee89fbd4a9",
+    "src": "ax26",
+    "title": "LucidMap-清醒地图",
+    "desc": "一个决策空间可视化与盲点检测 Agent，不替你做决定，只帮你用可视化地图和红黄绿灯，看清你在纠结时的认知盲点。",
+    "event_theme": "Agent 赛道",
+    "tracks": []
+  },
+  {
+    "id": "cmrylpdyy000602jumkp5d6ho",
+    "src": "ax26",
+    "title": "Ludus｜多智能体决策棋盘",
+    "desc": "让 AI 成为会调查、会质疑、会推演的棋子，而不是替人下注的执棋者——Ludus 把战略、理财与投研问题变成由人签署、可追溯、可复盘的决定。",
+    "event_theme": "PAWN 弈棋",
+    "tracks": [
+      "Qoder ｜ Qoder 小团队高效开发赛道",
+      "蚂蚁集团灵光 ｜ 「见自己」—— 先为自己 Vibe",
+      "度小满 ｜ Money Whisperer：你的第一个AI native理财产品",
+      "PandaAI ｜ 交易未来",
+      "superun.ai ｜ 不比代码，比谁离问题最近",
+      "智能少年 ｜ 不做第一，做唯一：做一个只有你能做出来的东西（Be the Only One: Build What Only You Can Build）",
+      "超级合子（WOPC世界OPC生态联盟） ｜ 【新国货出海】AI重新表达中国文化，让传统产品走向世界 —— WOPC",
+      "Injective ｜ Injective Blockchain x AI 创新赛道",
+      "米哈游 ｜ 发行二周目——带着 AI，重打一遍米哈游游戏的全球发行"
+    ]
+  },
+  {
+    "id": "cmrzsswgb000402k2bkjeo0yo",
+    "src": "ax26",
+    "title": "Luma Bar",
+    "desc": "围绕 MacBook 摄像头刘海生长的原生 macOS 灵动岛：把音乐、本地 Agent、任务提醒、系统控制与桌面宠物收进同一块缺口界面。",
+    "event_theme": "8bit 元境",
+    "tracks": [
+      "Qoder ｜ Qoder 小团队高效开发赛道",
+      "蚂蚁集团灵光 ｜ 「见自己」—— 先为自己 Vibe",
+      "智能少年 ｜ 不做第一，做唯一：做一个只有你能做出来的东西（Be the Only One: Build What Only You Can Build）",
+      "亚马逊云科技 ｜ 快快快 Quick Quick Amazon Quick",
+      "涂鸦智能 ｜ 破界者：用AI重写生活脚本",
+      "蓝盒子 ｜ Hack the Rest 重新创造休息",
+      "superun.ai ｜ 不比代码，比谁离问题最近",
+      "百度秒哒 ｜ 秒哒·应用美学赛道",
+      "Dimensional ｜ Agents 不应该只存在屏幕里，让它们触碰真实世界吧！",
+      "小红书-科技 ｜ 小红书 · Build in Public 赛道",
+      "bilibili（哔哩哔哩） ｜ 干杯！创造属于你的B站新纪元",
+      "清闲智能 ｜ Desktop Daemon ｜ 陪你一起创造的桌面常驻精灵"
+    ]
+  },
+  {
+    "id": "cmrylmh4l000002jv9ntggbie",
+    "src": "ax26",
+    "title": "Lumia",
+    "desc": "不要在我面前猝死",
+    "event_theme": "8bit 元境",
+    "tracks": [
+      "清闲智能 ｜ Desktop Daemon ｜ 陪你一起创造的桌面常驻精灵",
+      "bilibili（哔哩哔哩） ｜ 干杯！创造属于你的B站新纪元",
+      "涂鸦智能 ｜ 破界者：用AI重写生活脚本",
+      "Qoder ｜ Qoder 小团队高效开发赛道"
+    ]
+  },
+  {
+    "id": "cmryvv43d000302l5sawci4yc",
+    "src": "ax26",
+    "title": "ME.xyz",
+    "desc": "Gen Z的人生模拟器：做选择前，先认识未来的自己",
+    "event_theme": ".xyz 未知域",
+    "tracks": [
+      "蚂蚁集团灵光 ｜ 「见自己」—— 先为自己 Vibe",
+      "小红书-科技 ｜ 小红书 · Build in Public 赛道",
+      "智能少年 ｜ 不做第一，做唯一：做一个只有你能做出来的东西（Be the Only One: Build What Only You Can Build）",
+      "Qoder ｜ Qoder 小团队高效开发赛道",
+      "bilibili（哔哩哔哩） ｜ 干杯！创造属于你的B站新纪元",
+      "蓝盒子 ｜ Hack the Rest 重新创造休息",
+      "亚马逊云科技 ｜ 快快快 Quick Quick Amazon Quick",
+      "superun.ai ｜ 不比代码，比谁离问题最近"
+    ]
+  },
+  {
+    "id": "cmrzs1kwy000o02l5mkzo4y4j",
+    "src": "ax26",
+    "title": "Maestro Ring 指挥家",
+    "desc": "一款体感操控的即兴音乐创作设备，通过自然肢体动作触发音效，让任何人都能随心舞动创作音乐。",
+    "event_theme": "Kaleidoscope 万花筒",
+    "tracks": [
+      "智能少年 ｜ 不做第一，做唯一：做一个只有你能做出来的东西（Be the Only One: Build What Only You Can Build）",
+      "小红书-科技 ｜ 小红书 · Build in Public 赛道",
+      "弦指科技 ｜ 从指尖出发，探索伴身智能的未来边界",
+      "bilibili（哔哩哔哩） ｜ 干杯！创造属于你的B站新纪元",
+      "Qoder ｜ Qoder 小团队高效开发赛道"
+    ]
+  },
+  {
+    "id": "cms02yban000m02kxt6z1focu",
+    "src": "ax26",
+    "title": "MahjongX 雀魂",
+    "desc": "从识牌到出牌，让 AI 在真实牌桌上完成自主决策与机械臂执行闭环。",
+    "event_theme": "PAWN 弈棋",
+    "tracks": [
+      "智能少年 ｜ 不做第一，做唯一：做一个只有你能做出来的东西（Be the Only One: Build What Only You Can Build）",
+      "清闲智能 ｜ Desktop Daemon ｜ 陪你一起创造的桌面常驻精灵",
+      "松灵机器人 ｜ 教会机器人新技能，让它成为 我/TA 的真实世界伙伴",
+      "蓝盒子 ｜ Hack the Rest 重新创造休息",
+      "亚马逊云科技 ｜ 快快快 Quick Quick Amazon Quick",
+      "小红书-科技 ｜ 小红书 · Build in Public 赛道",
+      "bilibili（哔哩哔哩） ｜ 干杯！创造属于你的B站新纪元",
+      "Dimensional ｜ Agents 不应该只存在屏幕里，让它们触碰真实世界吧！"
+    ]
+  },
+  {
+    "id": "cmrz1zd63000002l84fphwjd3",
+    "src": "ax26",
+    "title": "Makebook",
+    "desc": "让需求先被资金证明,再决定生产 —— 基于 Injective 的实体商品预售清算平台",
+    "event_theme": "Reverse 反转",
+    "tracks": [
+      "Injective ｜ Injective Blockchain x AI 创新赛道"
+    ]
+  },
+  {
+    "id": "cmrz90l7t000702jr7in9ox8o",
+    "src": "ax26",
+    "title": "Manifold 流形",
+    "desc": "给AI的输出装上语义骨架——AI输出的第三代格式标准",
+    "event_theme": ".xyz 未知域",
+    "tracks": [
+      "Injective ｜ Injective Blockchain x AI 创新赛道",
+      "Qoder ｜ Qoder 小团队高效开发赛道",
+      "蚂蚁集团灵光 ｜ 「见自己」—— 先为自己 Vibe",
+      "智能少年 ｜ 不做第一，做唯一：做一个只有你能做出来的东西（Be the Only One: Build What Only You Can Build）",
+      "亚马逊云科技 ｜ 快快快 Quick Quick Amazon Quick",
+      "小红书-科技 ｜ 小红书 · Build in Public 赛道",
+      "bilibili（哔哩哔哩） ｜ 干杯！创造属于你的B站新纪元",
+      "蓝盒子 ｜ Hack the Rest 重新创造休息",
+      "阶跃星辰 ｜ 它写、它画、它验：无人值守的前端自进化工厂",
+      "百度秒哒 ｜ 秒哒·应用美学赛道",
+      "米哈游 ｜ 发行二周目——带着 AI，重打一遍米哈游游戏的全球发行",
+      "viaim ｜ 耳边的好AI：AI Agent耳机 Skill 创新挑战赛"
+    ]
+  },
+  {
+    "id": "cmrzw7byr000m02jgjk13vp0a",
+    "src": "ax26",
+    "title": "MeantByMe",
+    "desc": "让话说完，让我作主。用 AI 听见患者没能说清的话——声音可以模糊，表达的权利不能失声。",
+    "event_theme": "Reverse 反转",
+    "tracks": [
+      "viaim ｜ 耳边的好AI：AI Agent耳机 Skill 创新挑战赛",
+      "亚马逊云科技 ｜ 快快快 Quick Quick Amazon Quick",
+      "蚂蚁集团灵光 ｜ 「见自己」—— 先为自己 Vibe",
+      "涂鸦智能 ｜ 破界者：用AI重写生活脚本",
+      "superun.ai ｜ 不比代码，比谁离问题最近",
+      "智能少年 ｜ 不做第一，做唯一：做一个只有你能做出来的东西（Be the Only One: Build What Only You Can Build）",
+      "Qoder ｜ Qoder 小团队高效开发赛道",
+      "度小满 ｜ Money Whisperer：你的第一个AI native理财产品"
+    ]
+  },
+  {
+    "id": "cms0j4u9z000302k1fbmkcixo",
+    "src": "ax26",
+    "title": "MemteX",
+    "desc": "一个可移植、自我迭代的“赛博大脑”",
+    "event_theme": "Kaleidoscope 万花筒",
+    "tracks": [
+      "蚂蚁集团灵光 ｜ 「见自己」—— 先为自己 Vibe",
+      "viaim ｜ 耳边的好AI：AI Agent耳机 Skill 创新挑战赛",
+      "Qoder ｜ Qoder 小团队高效开发赛道",
+      "涂鸦智能 ｜ 破界者：用AI重写生活脚本",
+      "superun.ai ｜ 不比代码，比谁离问题最近",
+      "小红书-科技 ｜ 小红书 · Build in Public 赛道",
+      "智能少年 ｜ 不做第一，做唯一：做一个只有你能做出来的东西（Be the Only One: Build What Only You Can Build）"
+    ]
+  },
+  {
+    "id": "cmrzu8mmj000v02l5fwl7srqx",
+    "src": "ax26",
+    "title": "Milo 米洛",
+    "desc": "当所有 AI 都在帮你赶往下一步，Milo 陪你回到过去的某一天。",
+    "event_theme": "Reverse 反转",
+    "tracks": [
+      "蚂蚁集团灵光 ｜ 「见自己」—— 先为自己 Vibe",
+      "小红书-科技 ｜ 小红书 · Build in Public 赛道",
+      "智能少年 ｜ 不做第一，做唯一：做一个只有你能做出来的东西（Be the Only One: Build What Only You Can Build）",
+      "百度秒哒 ｜ 秒哒·应用美学赛道",
+      "Qoder ｜ Qoder 小团队高效开发赛道"
+    ]
+  },
+  {
+    "id": "cmrylp94j000302juqw59a47a",
+    "src": "ax26",
+    "title": "Money Whisperer",
+    "desc": "一款面向理财小白和普通上班族的 AI 原生理财顾问产品。",
+    "event_theme": ".xyz 未知域",
+    "tracks": [
+      "superun.ai ｜ 不比代码，比谁离问题最近",
+      "度小满 ｜ Money Whisperer：你的第一个AI native理财产品",
+      "智能少年 ｜ 不做第一，做唯一：做一个只有你能做出来的东西（Be the Only One: Build What Only You Can Build）",
+      "PandaAI ｜ 交易未来",
+      "Injective ｜ Injective Blockchain x AI 创新赛道",
+      "亚马逊云科技 ｜ 快快快 Quick Quick Amazon Quick"
+    ]
+  },
+  {
+    "id": "cmrzz76xe000302l7i2m9uebg",
+    "src": "ax26",
+    "title": "Mori——住在手腕上的共生健康伙伴",
+    "desc": "Mori 是一款联动 Apple Watch 与 iPhone 的 AI 共生健康陪伴产品。一款联动 Apple Watch 与 iPhone 的 AI 共生健康陪伴产品。",
+    "event_theme": ".xyz 未知域",
+    "tracks": [
+      "智能少年 ｜ 不做第一，做唯一：做一个只有你能做出来的东西（Be the Only One: Build What Only You Can Build）",
+      "bilibili（哔哩哔哩） ｜ 干杯！创造属于你的B站新纪元",
+      "蓝盒子 ｜ Hack the Rest 重新创造休息",
+      "小红书-科技 ｜ 小红书 · Build in Public 赛道",
+      "度小满 ｜ Money Whisperer：你的第一个AI native理财产品",
+      "Qoder ｜ Qoder 小团队高效开发赛道",
+      "viaim ｜ 耳边的好AI：AI Agent耳机 Skill 创新挑战赛",
+      "亚马逊云科技 ｜ 快快快 Quick Quick Amazon Quick"
+    ]
+  },
+  {
+    "id": "cms00kn7c000002i9m763wdkn",
+    "src": "ax26",
+    "title": "MotionGate：企业级具身智能端侧安全基础设施",
+    "desc": "MotionGate 为 AI Agent 和真实设备建立可验证的执行安全边界，让机器的每一次动作都经过授权、核验并留下证据。",
+    "event_theme": "Reverse 反转",
+    "tracks": [
+      "蚂蚁集团灵光 ｜ 「见自己」—— 先为自己 Vibe",
+      "智能少年 ｜ 不做第一，做唯一：做一个只有你能做出来的东西（Be the Only One: Build What Only You Can Build）",
+      "Dimensional ｜ Agents 不应该只存在屏幕里，让它们触碰真实世界吧！",
+      "superun.ai ｜ 不比代码，比谁离问题最近",
+      "地瓜机器人 ｜ Give AI a Body ：Build the next generation of Embodied AI with D-Robotics"
+    ]
+  },
+  {
+    "id": "cmryvrum9000602l7g4o7boke",
+    "src": "ax26",
+    "title": "Motion——多穿戴设备融合无手柄身体交互平台",
+    "desc": "基于智能戒指、AirPods 与手机 IMU，构建无需手柄的实时身体动作识别、训练反馈与体感交互平台。",
+    "event_theme": "PAWN 弈棋",
+    "tracks": [
+      "Qoder ｜ Qoder 小团队高效开发赛道",
+      "亚马逊云科技 ｜ 快快快 Quick Quick Amazon Quick",
+      "弦指科技 ｜ 从指尖出发，探索伴身智能的未来边界",
+      "智能少年 ｜ 不做第一，做唯一：做一个只有你能做出来的东西（Be the Only One: Build What Only You Can Build）",
+      "superun.ai ｜ 不比代码，比谁离问题最近"
+    ]
+  }
+]

@@ -1,0 +1,249 @@
+{
+  "checked_at": "2026-11-05T06:28:01.264052+00:00",
+  "event": "HackMIT 2026",
+  "hackathon_id": "hack-2026",
+  "coverage": "complete current public gallery API snapshot; not a claim about private, deleted, or all submitted projects",
+  "official_total": 299,
+  "raw_count": 299,
+  "unique_count": 299,
+  "cross_event_count": 0,
+  "duplicate_count": 0,
+  "page_counts": [
+    24,
+    24,
+    24,
+    24,
+    24,
+    24,
+    24,
+    24,
+    24,
+    24,
+    24,
+    24,
+    11,
+    0
+  ],
+  "pages": [
+    {
+      "page": 1,
+      "url": "https://plume.hackmit.org/api/v3/projects/gallery?hackathon_id=hack-2026&page=1",
+      "file": "hm_gallery_page_01.json",
+      "count": 24,
+      "total_projects": 299,
+      "sha256": "a625f37cfa24b4d72b1a8b96ef83fa99c1a05d5346f47eaf84069b2cb7355f54"
+    },
+    {
+      "page": 2,
+      "url": "https://plume.hackmit.org/api/v3/projects/gallery?hackathon_id=hack-2026&page=2",
+      "file": "hm_gallery_page_02.json",
+      "count": 24,
+      "total_projects": 299,
+      "sha256": "22691eb05660479ffb5bfa9c9faa62b8655df4845aa455724186abb06c4c3ce0"
+    },
+    {
+      "page": 3,
+      "url": "https://plume.hackmit.org/api/v3/projects/gallery?hackathon_id=hack-2026&page=3",
+      "file": "hm_gallery_page_03.json",
+      "count": 24,
+      "total_projects": 299,
+      "sha256": "587cf74b2c5e8b6096bdc3efb3739495330fb7eb0c1f00681493d38235e15636"
+    },
+    {
+      "page": 4,
+      "url": "https://plume.hackmit.org/api/v3/projects/gallery?hackathon_id=hack-2026&page=4",
+      "file": "hm_gallery_page_04.json",
+      "count": 24,
+      "total_projects": 299,
+      "sha256": "c388d838e8c3477da427b805dcc98c2f7d4269231be68f4df8e1cb0e346a1055"
+    },
+    {
+      "page": 5,
+      "url": "https://plume.hackmit.org/api/v3/projects/gallery?hackathon_id=hack-2026&page=5",
+      "file": "hm_gallery_page_05.json",
+      "count": 24,
+      "total_projects": 299,
+      "sha256": "36a0d5a0ddcb7f34f868aa07fb2e194768c2100ffd56ec5f56bfe630cc777886"
+    },
+    {
+      "page": 6,
+      "url": "https://plume.hackmit.org/api/v3/projects/gallery?hackathon_id=hack-2026&page=6",
+      "file": "hm_gallery_page_06.json",
+      "count": 24,
+      "total_projects": 299,
+      "sha256": "4c39f9447f6e82e7f4930f3fcc52b940628390bdc14692b8232c4cd01d5caf4a"
+    },
+    {
+      "page": 7,
+      "url": "https://plume.hackmit.org/api/v3/projects/gallery?hackathon_id=hack-2026&page=7",
+      "file": "hm_gallery_page_07.json",
+      "count": 24,
+      "total_projects": 299,
+      "sha256": "8fb271fd1c32071f9257d1dc5e95c08204514850f4aad9fcee07b31566b94b8f"
+    },
+    {
+      "page": 8,
+      "url": "https://plume.hackmit.org/api/v3/projects/gallery?hackathon_id=hack-2026&page=8",
+      "file": "hm_gallery_page_08.json",
+      "count": 24,
+      "total_projects": 299,
+      "sha256": "f1b851b56fcb505e190d82972731f047e8b15b056c2903d84e7e222827974b83"
+    },
+    {
+      "page": 9,
+      "url": "https://plume.hackmit.org/api/v3/projects/gallery?hackathon_id=hack-2026&page=9",
+      "file": "hm_gallery_page_09.json",
+      "count": 24,
+      "total_projects": 299,
+      "sha256": "e3acf17ebdffee55037cfc59e4fe72eef3c563a35655b09e67376207bfa2041b"
+    },
+    {
+      "page": 10,
+      "url": "https://plume.hackmit.org/api/v3/projects/gallery?hackathon_id=hack-2026&page=10",
+      "file": "hm_gallery_page_10.json",
+      "count": 24,
+      "total_projects": 299,
+      "sha256": "1479d3dfff1c5c888240fd917e8c51899ee2f6e1bd95f45ddaed5c0dd12a905f"
+    },
+    {
+      "page": 11,
+      "url": "https://plume.hackmit.org/api/v3/projects/gallery?hackathon_id=hack-2026&page=11",
+      "file": "hm_gallery_page_11.json",
+      "count": 24,
+      "total_projects": 299,
+      "sha256": "3c21b5b78e41ae65c9d933fec9ae574b67ac10a7dc3ad0263774f8a918da318e"
+    },
+    {
+      "page": 12,
+      "url": "https://plume.hackmit.org/api/v3/projects/gallery?hackathon_id=hack-2026&page=12",
+      "file": "hm_gallery_page_12.json",
+      "count": 24,
+      "total_projects": 299,
+      "sha256": "37f912483398e1ea162acc414728efc624c63753027793d51f0b3c7dbb9b2615"
+    },
+    {
+      "page": 13,
+      "url": "https://plume.hackmit.org/api/v3/projects/gallery?hackathon_id=hack-2026&page=13",
+      "file": "hm_gallery_page_13.json",
+      "count": 11,
+      "total_projects": 299,
+      "sha256": "7322a1c8fc6e993c58485c3962d6b1d6d1b321b89ebbd27d0cd6cb9736e9115a"
+    },
+    {
+      "page": 14,
+      "url": "https://plume.hackmit.org/api/v3/projects/gallery?hackathon_id=hack-2026&page=14",
+      "file": "hm_gallery_page_14.json",
+      "count": 0,
+      "total_projects": 299,
+      "sha256": "3998927b25a1dac323ef077ca46fc79503ec869791b4d5c061f0620f92c35836"
+    }
+  ],
+  "normalized_file": "app/data/works/hm26.json",
+  "normalized_sha256": "15fb4ecd2974c27f412d948cb3f975b7d00d00269464834f98b54574c745bc25",
+  "topic_counts": {
+    "科研与效率工具": 73,
+    "环保与可持续": 19,
+    "校园学习与教务": 45,
+    "安全与反诈": 11,
+    "无障碍 / 助老 / 公益": 37,
+    "健康 / 运动 / 医疗": 34,
+    "就业与职业": 1,
+    "游戏与互动叙事": 17,
+    "社交与连接": 17,
+    "消费与生活服务": 21,
+    "内容创作与视频": 4,
+    "农业与产业": 9,
+    "心理健康与情绪陪伴": 7,
+    "文化 / 非遗 / 城市": 4
+  },
+  "confidence_counts": {
+    "high": 199,
+    "low": 12,
+    "mid": 88
+  },
+  "empty_description_ids": [
+    "pr-Vcq7C4qGXaZOkwK",
+    "pr-Ysa66g2dly07GFy",
+    "pr-J4WzjwkizCY89Rn",
+    "pr-WAtfwh4bMTpyNgn",
+    "pr-NoYD3KGgEefwadf",
+    "pr-jlogJOQxwJ7vRFC",
+    "pr-3LaI6yoOTRfRfJI",
+    "pr-UJd50lRN6UOKHzx",
+    "pr-F4A6aOElUG8QVMi",
+    "pr-0AWRXWH4sWqjjs9",
+    "pr-avNcZejzUPVuYKY",
+    "pr-Cj39qfEyDlGF2U3"
+  ],
+  "empty_cover_count": 32,
+  "low_confidence": [
+    {
+      "id": "pr-Vcq7C4qGXaZOkwK",
+      "title": "AeroLedger",
+      "topic": "科研与效率工具"
+    },
+    {
+      "id": "pr-Ysa66g2dly07GFy",
+      "title": "Agora",
+      "topic": "科研与效率工具"
+    },
+    {
+      "id": "pr-J4WzjwkizCY89Rn",
+      "title": "counterbloat",
+      "topic": "科研与效率工具"
+    },
+    {
+      "id": "pr-WAtfwh4bMTpyNgn",
+      "title": "Greenwash Ledger",
+      "topic": "环保与可持续"
+    },
+    {
+      "id": "pr-NoYD3KGgEefwadf",
+      "title": "Laser Turret",
+      "topic": "科研与效率工具"
+    },
+    {
+      "id": "pr-jlogJOQxwJ7vRFC",
+      "title": "lyre",
+      "topic": "科研与效率工具"
+    },
+    {
+      "id": "pr-3LaI6yoOTRfRfJI",
+      "title": "MSI/MSS Classification via Digital Pathology",
+      "topic": "健康 / 运动 / 医疗"
+    },
+    {
+      "id": "pr-UJd50lRN6UOKHzx",
+      "title": "placeholder name",
+      "topic": "科研与效率工具"
+    },
+    {
+      "id": "pr-F4A6aOElUG8QVMi",
+      "title": "roll",
+      "topic": "科研与效率工具"
+    },
+    {
+      "id": "pr-0AWRXWH4sWqjjs9",
+      "title": "tripwire",
+      "topic": "科研与效率工具"
+    },
+    {
+      "id": "pr-avNcZejzUPVuYKY",
+      "title": "Unsaid",
+      "topic": "科研与效率工具"
+    },
+    {
+      "id": "pr-Cj39qfEyDlGF2U3",
+      "title": "Wordle",
+      "topic": "游戏与互动叙事"
+    }
+  ],
+  "limitations": [
+    "Cached third-party ranking site reports 301; current official gallery API returns 299. No unsupported extra records were added.",
+    "Topic labels are semantic review judgments based on description/functionality, not official labels. Cross-domain projects use mid confidence.",
+    "Empty write-ups retain low-confidence provisional taxonomy placements; exclude these labels from high-confidence topic analysis.",
+    "tracks preserves all official preferences, including judging tracks and sponsor challenges.",
+    "Cover URLs are derived from official image keys; individual image responses were not fetched.",
+    "Current public gallery completeness does not establish historical or private submission completeness."
+  ]
+}

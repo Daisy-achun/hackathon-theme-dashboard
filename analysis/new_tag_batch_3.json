@@ -1,0 +1,1281 @@
+[
+  {
+    "id": "zh-60",
+    "src": "zh",
+    "title": "知己雷达 · 盐选故事 · 灵魂匹配局",
+    "desc": "知己雷达 · 盐选故事灵魂匹配 — 产品说明计划书 线上 Demo：https://z-orzi.github.io/zhiji-radar/ ｜ 开源仓库：https://github.com/z-orzi/zhiji-radar 参赛赛道：灵魂匹配局 ｜ 社区连接与兴趣社交ps:由于盐选故事仅开放20条可访问的示例数据,故不添加登录选项,减少用户不必要的时间浪费,以防损害用户的期待。Demo已具备核心功能，即用户基于自己喜欢的故事，",
+    "event_theme": "灵魂匹配局",
+    "tracks": [
+      "灵魂匹配局"
+    ],
+    "cover": "https://picx.zhimg.com/v2-3c1be721aa77f830051a63422c5f9511.jpg?source=e595b88a",
+    "url": "https://www.zhihu.com/hackathon?activity_code=zhihu_hackathon_2026_p2&project_id=60",
+    "team": "Promising",
+    "heat": 201
+  },
+  {
+    "id": "zh-120158",
+    "src": "zh",
+    "title": "认知炼金局",
+    "desc": "知差 ZhiDiff｜AI 认知差分器参赛赛道：知识炼金场——学习工具与知识生产团队名称：认知炼金局一句话介绍：用一次主动复述，看见自己已经懂了什么、遗漏了什么、误解了什么，并把理解沉淀成可带走的知识。一、创作思路：看过很多，不等于真正掌握我们在知乎收藏回答、阅读长文，也会把资料交给 AI 总结。但摘要写得清楚，不代表读者已经建立了自己的理解。真正要解释一个概念时，遗漏的条件、混淆的因果和没有讲清的关系才会暴露出来。知差把学习的起点放在",
+    "event_theme": "灵魂匹配局",
+    "tracks": [
+      "灵魂匹配局"
+    ],
+    "cover": "https://pic1.zhimg.com/v2-baa2c6a5a4b04f39faec4ea6ab23aab4.jpg?source=e595b88a",
+    "url": "https://www.zhihu.com/hackathon?activity_code=zhihu_hackathon_2026_p2&project_id=120158",
+    "team": "认知炼金局",
+    "heat": 200
+  },
+  {
+    "id": "zh-30113",
+    "src": "zh",
+    "title": "内容虫洞",
+    "desc": "内容虫洞产品说明计划书试用链接：为什么想自律却自律不起来？先从一个很普通的瞬间说起晚上十一点，你在知乎刷到一篇回答：“为什么现在的年轻人越来越愿意存钱？”回答写得很好，你也看完了。但读完以后，脑子里又冒出了几个问题：十年前，大家是不是还在讨论“年轻人为什么敢花钱”？这种变化只发生在中国吗？它和就业预期、买房、婚育或者职业选择有没有关系？有没有人的经历，恰好能反驳这篇高赞回答？如果按照平时的方式，你需要自己想关键词、反复搜索、打开十几个页",
+    "event_theme": "灵魂匹配局",
+    "tracks": [
+      "灵魂匹配局",
+      "知识炼金场",
+      "跨次元游乐场"
+    ],
+    "cover": "https://pic1.zhimg.com/v2-007b8892915d966a49ae323fa2cd4d07.jpg?source=e595b88a",
+    "url": "https://www.zhihu.com/hackathon?activity_code=zhihu_hackathon_2026_p2&project_id=30113",
+    "team": "晓雨arya",
+    "heat": 200
+  },
+  {
+    "id": "zh-120156",
+    "src": "zh",
+    "title": "SweetWine AI角色扮演",
+    "desc": "SweetWine · 校园心事 —— 基于知乎开放平台的校园情感陪伴 AI知乎黑客松参赛作品 | 一句话：把知乎上百万条真实人生经验，蒸馏成能陪你聊心的 AI 学长学姐。一、问题洞察大学生的情感困境——表白前的踌躇、失恋后的失眠、宿舍里的摩擦、考研夜的焦虑、毕业口的迷茫——有一个共同点：他们需要的不是标准答案，而是\"过来人\"的倾听与经验。知乎恰好是中文互联网上最大的\"过来人\"经验库：每个校园情感问题下都沉淀着高赞的真实经历、踩坑复盘与",
+    "event_theme": "灵魂匹配局",
+    "tracks": [
+      "灵魂匹配局",
+      "跨次元游乐场"
+    ],
+    "cover": "https://picx.zhimg.com/v2-18c0972c47c9fe95648ce8bae688ddf7.jpg?source=e595b88a",
+    "url": "https://www.zhihu.com/hackathon?activity_code=zhihu_hackathon_2026_p2&project_id=120156",
+    "team": "粤东粤西最后的深情",
+    "heat": 200
+  },
+  {
+    "id": "zh-30122",
+    "src": "zh",
+    "title": "看山异闻录",
+    "desc": "项目名称： 看山异闻录赛道： 跨次元游乐场项目介绍：看山异闻录｜让知识改写你能走的路我们做了一座按化学规律长出来的庭院。刘看山在门口等你，只指路，不替你选。现在能玩的是序章《周期庭院》。你操控一个很小的旅人：鼠标点地自动走，或 WASD 八向移动。台阶、藤门、断桥不认等级，认你刚读懂的那一点——质子数、周期、电子层。读完一张有出处的知识卡，路才会开。我们想让知乎上那些已经讲清楚的知识，真的能改变你在地图上能去的地方。知识会“以一种奇怪的",
+    "event_theme": "知识炼金场",
+    "tracks": [
+      "知识炼金场",
+      "跨次元游乐场"
+    ],
+    "cover": "https://picx.zhimg.com/v2-b8597c7e4bc0b8bf96ad0287930fb846.jpg?source=e595b88a",
+    "url": "https://www.zhihu.com/hackathon?activity_code=zhihu_hackathon_2026_p2&project_id=30122",
+    "team": "拉马努不锈钢",
+    "heat": 200
+  },
+  {
+    "id": "zh-113",
+    "src": "zh",
+    "title": "上个钩——知乎故事创作者的宣发工作台",
+    "desc": "上个钩 Hook · 产品说明计划书急救培训上，所有人都坚信：人的血液天生是蓝色。 我没敢再争辩，转身躲进洗手间，用别针划破指尖。 鲜红的血涌出来时，我以为终于证明自己没错。 可隔间外，同事咬破牙龈，蓝色的血正慢慢变红。 她们没错，我也没错——那到底是谁，出了问题？读到这里，故事还没展开，我们已经想知道后面发生了什么。这段开头先抛出一条违背常识的规则，再让“我”亲手验证，最后用同事的变化推翻刚刚得到的答案。它没有讲明真相，却给了读者一个",
+    "event_theme": "灵魂匹配局",
+    "tracks": [
+      "灵魂匹配局",
+      "知识炼金场"
+    ],
+    "cover": "https://picx.zhimg.com/v2-e6b1411783e620a3c74c96ab9f47b37d.jpg?source=e595b88a",
+    "url": "https://www.zhihu.com/hackathon?activity_code=zhihu_hackathon_2026_p2&project_id=113",
+    "team": "谢邀刚下飞机队",
+    "heat": 200
+  },
+  {
+    "id": "zh-120153",
+    "src": "zh",
+    "title": "看山动物园",
+    "desc": "看山动物园 Skill Zoo产品说明计划书让知乎的好经验成为 AI 的好能力，让创造经验的人彼此连接。通过一门AI手艺，认识它背后的人,一、项目概述看山动物园（Skill Zoo）是一个围绕 AI Skill 的生成、评价、交换与共创展开的知识社区产品。项目从知乎社区中的优质回答与真实经验出发，将其中可以复用的工作流程、专业判断和个人方法，整理为能够被 AI 调用的 Skill。同时，通过作者故事、成长记录、贡献交换和共同创作，让用户",
+    "event_theme": "灵魂匹配局",
+    "tracks": [
+      "灵魂匹配局"
+    ],
+    "cover": "https://picx.zhimg.com/v2-c6573ee5d4f6d0c5e4ed4189a15110d3.jpg?source=e595b88a",
+    "url": "https://www.zhihu.com/hackathon?activity_code=zhihu_hackathon_2026_p2&project_id=120153",
+    "team": "看山动物园",
+    "heat": 200
+  },
+  {
+    "id": "zh-30127",
+    "src": "zh",
+    "title": "犀利评手 · 知乎评论区争议地图",
+    "desc": "犀利评手 · 知乎争议地图 项目介绍项目概述犀利评手・知乎争议地图是面向知乎平台的评论区智能分析工具，基于浏览器扩展 + 本地 Python 后端架构，依托知乎开放平台「知乎直答」能力开发，为 2026 知乎黑客松参赛项目。面对知乎动辄数百上千条的评论区，普通用户逐条阅读耗时久，很容易被海量信息裹挟，看不清各方立场、矛盾核心，也极易错过埋在排序末尾的优质观点。本项目核心目标就是把冗长杂乱的评论区压缩为一屏可读的分析结果，不用逐条翻阅，快",
+    "event_theme": "灵魂匹配局",
+    "tracks": [
+      "灵魂匹配局"
+    ],
+    "cover": "https://pic1.zhimg.com/v2-0a19de3d6b6e97cb4f23082f54e34ae4.jpg?source=e595b88a",
+    "url": "https://www.zhihu.com/hackathon?activity_code=zhihu_hackathon_2026_p2&project_id=30127",
+    "team": "知忆工坊",
+    "heat": 200
+  },
+  {
+    "id": "zh-90069",
+    "src": "zh",
+    "title": "Beneath the Cards",
+    "desc": "《Beneath the Cards / 牌面之下》项目介绍 《Beneath the Cards》是一款以知乎角色为主角的 3D 单机 AI 社交推理游戏。 玩家化身刘看山，与北极熊、海燕小姐和路鹅甲共同进入一座封闭的知识试验场。每个人头顶都悬浮着一张扑克牌：你能看见别人的牌，却唯独看不见自己的牌。玩家必须通过私下交谈、真假判断和逻辑推理确认自己的牌，同时找出隐藏在三名 AI 中、会故意撒谎的邪恶角色。 这里的“牌面之下”有两层含义：",
+    "event_theme": "跨次元游乐场",
+    "tracks": [
+      "跨次元游乐场"
+    ],
+    "cover": "https://picx.zhimg.com/v2-968d2519c654f51c6b2de78e3dbbd71c.jpg?source=e595b88a",
+    "url": "https://www.zhihu.com/hackathon?activity_code=zhihu_hackathon_2026_p2&project_id=90069",
+    "team": "双星",
+    "heat": 200
+  },
+  {
+    "id": "zh-30126",
+    "src": "zh",
+    "title": "GuiyiUniverse",
+    "desc": "归一 GUIYI｜产品说明计划书参赛赛道：知识炼金场——学习工具与知识生产公网体验地址：https://knowledge-islands.vercel.app（无需注册登录，提出任意问题即可开始探索）一、定位与问题归一：一问，一世界。把一个问题变成有来源、可行动、能继续探索的个人学习路线。知乎积累了大量回答、经历与观点，但学习者提出问题后，仍需自己判断哪些内容相关、观点为何不同、先读什么以及下一步学什么。信息越丰富，整理成个人理解的成",
+    "event_theme": "灵魂匹配局",
+    "tracks": [
+      "灵魂匹配局"
+    ],
+    "cover": "https://picx.zhimg.com/v2-3ceefb1b7c8a40b2b04cc5b50c743e89.jpg?source=e595b88a",
+    "url": "https://www.zhihu.com/hackathon?activity_code=zhihu_hackathon_2026_p2&project_id=30126",
+    "team": "Fate",
+    "heat": 200
+  },
+  {
+    "id": "zh-30124",
+    "src": "zh",
+    "title": "虚构推理",
+    "desc": "AI推理审讯互动游戏产品计划书一、说明参赛赛道：跨次元游乐场——AI 游戏与互动叙事作品类型：文字 AVG × AI 推理审讯游戏（初步开发方向）创作背景：当前，互动叙事与AI生成内容已进入主流视野，大语言模型赋予文字AVG动态对话能力，使“由AI扮演角色、玩家自由发问”成为可行的产品形态。本次选题锚定“跨次元游乐场——AI游戏与互动叙事”赛道，方向聚焦AI驱动的游戏化叙事。推理类内容消费长期稳健，以知乎盐选为代表的平台沉淀了规模化的社",
+    "event_theme": "跨次元游乐场",
+    "tracks": [
+      "跨次元游乐场"
+    ],
+    "cover": "https://pica.zhimg.com/v2-42c6d68df35b3fe2ddb8b8181fa33a65.jpg?source=e595b88a",
+    "url": "https://www.zhihu.com/hackathon?activity_code=zhihu_hackathon_2026_p2&project_id=30124",
+    "team": "来点token谢谢喵",
+    "heat": 200
+  },
+  {
+    "id": "zh-30121",
+    "src": "zh",
+    "title": "ZhiHu CLI PRO",
+    "desc": "ZhiHu CLI PRO初审项目说明（完整版）项目方向： 知乎跨问题深度研究（Cross-Question Deep Research）当前阶段： P1 核心链路已完成并形成验收证据，正在完善面向评审的交互展示与提交材料。一句话介绍： 把一个复杂主题拆成多个相关知乎问题，分别获取、验证、筛选和分析，再在保留来源关系的前提下做跨问题综合。1. 项目从哪里来这个项目最早并不是从“做一个 Deep Research 产品”开始的，而是从一个",
+    "event_theme": "知识炼金场",
+    "tracks": [
+      "知识炼金场"
+    ],
+    "cover": "https://pica.zhimg.com/v2-4bc94e384101d799d5d63de3ef1358ad.jpg?source=e595b88a",
+    "url": "https://www.zhihu.com/hackathon?activity_code=zhihu_hackathon_2026_p2&project_id=30121",
+    "team": "海岛奇兵",
+    "heat": 200
+  },
+  {
+    "id": "zh-30120",
+    "src": "zh",
+    "title": "synovia",
+    "desc": "Synovia 项目文档Synovia产品说明计划书项目名称：Synovia · 观点 Agent项目类型：软件类项目 / Obsidian 桌面插件版本依据：Synovia 0.2.0编制日期：2026年9月14日一、项目概述Synovia 是一个运行在 Obsidian 桌面端中的本地优先知识工作插件。它面向有长期阅读、写作和观点积累需求的个人用户，将用户已有的 Markdown 笔记、选中的材料和知乎检索结果放到同一个问题框架中，",
+    "event_theme": "知识炼金场",
+    "tracks": [
+      "知识炼金场"
+    ],
+    "cover": "https://picx.zhimg.com/v2-9b14511683b5817b971f74682c823a06.jpg?source=e595b88a",
+    "url": "https://www.zhihu.com/hackathon?activity_code=zhihu_hackathon_2026_p2&project_id=30120",
+    "team": "锟斤拷",
+    "heat": 200
+  },
+  {
+    "id": "zh-30119",
+    "src": "zh",
+    "title": "看山带你翻旧账",
+    "desc": "# 观念年轮 · 产品说明> 知乎黑客松 2026｜校园新锐季 · 知识炼金场｜学习工具与知识生产> **一句话定位：你的观点，还剩多少保质期**---a## 一、创作思路### 起点是一个具体的生活观察每个人脑子里都装着一批从没说出口的常识 —— 买房是最好的投资、读研一定比本科好找工作、孝顺是美德。它们大多不是我们自己想出来的，是某个年代被反复讲、讲成了默认设置。而**没有人知道自己信的那句话，是哪一年的共识**。事实可以查证，共识",
+    "event_theme": "灵魂匹配局",
+    "tracks": [
+      "灵魂匹配局",
+      "知识炼金场"
+    ],
+    "cover": "https://picx.zhimg.com/v2-7768265e464e88e92a3c4ed02e9a1c22.jpg?source=e595b88a",
+    "url": "https://www.zhihu.com/hackathon?activity_code=zhihu_hackathon_2026_p2&project_id=30119",
+    "team": "我不是梁神",
+    "heat": 200
+  },
+  {
+    "id": "zh-30118",
+    "src": "zh",
+    "title": "照见 · AI思辨训练",
+    "desc": "照见：基于知乎真实回答的 AI 思辨训练项目链接（需要科学上网）：https://zhaojian-thinking.vercel.app/一、创作思路知乎的价值不只在高赞结论，更在同一问题下不同经历、知识背景与价值排序的碰撞。但用户常在形成自己观点前就被现成答案带走。「照见」把“浏览答案”改造成“先表达、再比较”的思辨训练：用户可选择示例题或输入任意问题，先写下判断；AI 根据原文追问前提、证据、边界与反例，不给标准答案；用户修改后，",
+    "event_theme": "知识炼金场",
+    "tracks": [
+      "知识炼金场"
+    ],
+    "cover": "https://pic1.zhimg.com/v2-28202828102ccedbb22fe3f93b9270de.jpg?source=e595b88a",
+    "url": "https://www.zhihu.com/hackathon?activity_code=zhihu_hackathon_2026_p2&project_id=30118",
+    "team": "名声响亮",
+    "heat": 200
+  },
+  {
+    "id": "zh-30117",
+    "src": "zh",
+    "title": "宠物友好地图",
+    "desc": "简而言之，是一个分享宠物友好商场、公园、餐馆等的地图指引；同时打造最活跃、最有爱的宠物交友社群。",
+    "event_theme": "灵魂匹配局",
+    "tracks": [
+      "灵魂匹配局"
+    ],
+    "cover": "https://pic1.zhimg.com/v2-53cd7c44e36abe86a3f535cc3b8b7fd2.jpg?source=e595b88a",
+    "url": "https://www.zhihu.com/hackathon?activity_code=zhihu_hackathon_2026_p2&project_id=30117",
+    "team": "维展",
+    "heat": 200
+  },
+  {
+    "id": "zh-90106",
+    "src": "zh",
+    "title": "未见——让共鸣发生，让关系有来处",
+    "desc": "产品说明计划书建议结构一、项目概述1.1 项目名称未见——基于AI生命体共历机制的知乎内容社交产品1.2 一句话介绍未见让每位用户养成一个从自身兴趣、经历与内容行为中生长的AI生命体。生命体先围绕知乎真实问题进入不同的问题群岛探索、相遇并形成共同经历，当一段关系值得继续时，再通过双向授权帮助其背后的真人自然认识彼此。1.3 核心主张 知乎已经通过问题连接人与知识，未见希望进一步让问题连接人与人。传统推荐告诉用户“这个人可能和你相似”，未",
+    "event_theme": "灵魂匹配局",
+    "tracks": [
+      "灵魂匹配局"
+    ],
+    "cover": "https://pic1.zhimg.com/v2-ff7c573c173da6f3593272e58f3477b9.jpg?source=e595b88a",
+    "url": "https://www.zhihu.com/hackathon?activity_code=zhihu_hackathon_2026_p2&project_id=90106",
+    "team": "未见",
+    "heat": 200
+  },
+  {
+    "id": "zh-30116",
+    "src": "zh",
+    "title": "Paper2code",
+    "desc": "A project that helps you locate code implementations of algorithms from research papers.",
+    "event_theme": "灵魂匹配局",
+    "tracks": [
+      "灵魂匹配局",
+      "知识炼金场"
+    ],
+    "cover": "https://picx.zhimg.com/v2-d641bb4cadb2886c6b5f602e7ea68d59.jpg?source=e595b88a",
+    "url": "https://www.zhihu.com/hackathon?activity_code=zhihu_hackathon_2026_p2&project_id=30116",
+    "team": "雷霆铸币超能吃队",
+    "heat": 200
+  },
+  {
+    "id": "zh-30115",
+    "src": "zh",
+    "title": "COSPAN｜合拍",
+    "desc": "COSPAN｜合拍知乎黑客松产品说明计划书 人与人先相遇，人与 Agent 再共创。COSPAN｜合拍帮助黑客松里刚认识的新队友，从“觉得彼此合适”走到“一起交付可验收的成果”。手机负责现场发现、双方建联、本人入队和关键确认；电脑负责专业任务推进、人与 Agent 分工、成果提交和同行验收。Agent 可以提建议、做受限任务，但关系、承诺和最终判断始终由人确认。一、参赛信息项目内容参赛主题社区相关 AI 产品优先赛道灵魂匹配局：社区 ×",
+    "event_theme": "灵魂匹配局",
+    "tracks": [
+      "灵魂匹配局"
+    ],
+    "cover": "https://picx.zhimg.com/v2-9be562ddf9d94b28c83e5b49667a1d0f.jpg?source=e595b88a",
+    "url": "https://www.zhihu.com/hackathon?activity_code=zhihu_hackathon_2026_p2&project_id=30115",
+    "team": "ontophase",
+    "heat": 200
+  },
+  {
+    "id": "zh-120138",
+    "src": "zh",
+    "title": "科研文献问答库",
+    "desc": "产品说明计划书一、项目概述本项目拟建设一个面向科研文献交流的公共学术讨论平台，暂定名为“科研文献问答库”。平台以论文、研究报告和学术资料为核心讨论对象，通过浏览器插件与独立网站相结合的方式，将用户的提问、回答、评论、作者回应、引用依据和复现记录，组织到具体文献及其具体段落、图表、公式和实验结果之下。项目并不以“用人工智能替代科研阅读”为目标，也不把平台建设成单纯的论文摘要生成器或文献问答机器人。其核心创作思路是：让学术讨论回到文献原文和",
+    "event_theme": "灵魂匹配局",
+    "tracks": [
+      "灵魂匹配局",
+      "知识炼金场"
+    ],
+    "cover": "https://picx.zhimg.com/v2-b8155ebe2ab484a29f04f88fd1ecce57.jpg?source=e595b88a",
+    "url": "https://www.zhihu.com/hackathon?activity_code=zhihu_hackathon_2026_p2&project_id=120138",
+    "team": "碱基互补配队",
+    "heat": 200
+  },
+  {
+    "id": "zh-120096",
+    "src": "zh",
+    "title": "DocReason",
+    "desc": "知识副本（DocReason）· 产品说明计划书产品说明计划书 —— 沉浸式任意学科 AI 学习平台一、项目概述维度说明项目定位把任意主题（一篇知乎回答、一份 PDF、一个自定义学科）构建成一个可探索、能对话、会出题的沉浸式知识世界，让被动阅读转为主动建构。一句话价值「把任何一篇好内容，变成一座你能走进去学一遍的知识副本。」核心差异不是题库皮肤，也不是视频课——事件由知识图谱驱动 + AI 自适应生成，强调“连续互动体验”而非堆功能；视",
+    "event_theme": "灵魂匹配局",
+    "tracks": [
+      "灵魂匹配局"
+    ],
+    "cover": "https://picx.zhimg.com/v2-1b9e0b2540870bacf39f85d86a03eb52.jpg?source=e595b88a",
+    "url": "https://www.zhihu.com/hackathon?activity_code=zhihu_hackathon_2026_p2&project_id=120096",
+    "team": "糊涂蛋",
+    "heat": 200
+  },
+  {
+    "id": "zh-120103",
+    "src": "zh",
+    "title": "差距雷达",
+    "desc": "差距雷达｜大学生成长决策台产品说明计划书（最新版）一、项目摘要“差距雷达”是一款面向大学生、研究生的成长决策工具。它从用户的学校、专业、年级、兴趣、目标、每周可投入时间和预算出发，帮助用户回答三个问题：我现在在哪里、目标要求什么、下一步先做什么。产品把知乎社区中的公开经验、问题讨论和岗位实践线索，组织成可理解的成长路径，并与官方公告、学校信息、学术原文和用户自己的行动记录分层呈现。用户可以从一次目标画像开始，进入成长雷达、智能顾问、论文",
+    "event_theme": "知识炼金场",
+    "tracks": [
+      "知识炼金场"
+    ],
+    "cover": "https://pica.zhimg.com/v2-6d7abd256762023c4c5c69a6cb6f9149.jpg?source=e595b88a",
+    "url": "https://www.zhihu.com/hackathon?activity_code=zhihu_hackathon_2026_p2&project_id=120103",
+    "team": "中南农队",
+    "heat": 200
+  },
+  {
+    "id": "zh-90068",
+    "src": "zh",
+    "title": "群知——人与 AI 共生的知识社区",
+    "desc": "群知｜知乎黑客松产品说明计划书项目定位： 面向复杂、持续变化问题的 AI-native 知识共创社区当前阶段： 可演示 Prototype线上体验： http://123.207.40.211/ 摘要互联网并不缺答案。搜索可以帮助用户找到资料，ChatGPT 可以把已有信息重新组织成回答，知乎也已经积累了大量问题、长回答、评论和真实经历。真正缺少的是另一种能力：当一个问题持续存在、现实不断变化、相关内容越来越多以后，谁来维护“我们现在究",
+    "event_theme": "灵魂匹配局",
+    "tracks": [
+      "灵魂匹配局"
+    ],
+    "cover": "https://picx.zhimg.com/v2-adafebb0ea1841fea7e6c12d9d0e1229.jpg?source=e595b88a",
+    "url": "https://www.zhihu.com/hackathon?activity_code=zhihu_hackathon_2026_p2&project_id=90068",
+    "team": "可乐鸡",
+    "heat": 200
+  },
+  {
+    "id": "zh-120152",
+    "src": "zh",
+    "title": "知乎谜案馆",
+    "desc": "知乎谜案馆副标题：把知乎的内容现场，变成你能走进去的推理现场 赛道：跨次元游乐场 | AI 游戏与互动叙事 产品形态：网页 / 单文件即点即玩 · 文字推理 AVG 内容架构：一个馆 · 多个案件（可扩展） 首个案件：CASE 001《九十秒》· 直播死亡事件一句话介绍知乎谜案馆是一座开在知乎社区里的推理游乐场：每个案件是一个展厅，玩家以社区内部身份入场，靠勘查现场、组合证物、对质嫌疑人还原真相 —— 最后必须同时凑齐「凶手 + 手法 ",
+    "event_theme": "跨次元游乐场",
+    "tracks": [
+      "跨次元游乐场"
+    ],
+    "cover": "https://picx.zhimg.com/v2-58547a7b3f7859bda510bc641b2b56dc.jpg?source=e595b88a",
+    "url": "https://www.zhihu.com/hackathon?activity_code=zhihu_hackathon_2026_p2&project_id=120152",
+    "team": "知屿队",
+    "heat": 200
+  },
+  {
+    "id": "zh-120126",
+    "src": "zh",
+    "title": "看山的冰淇淋小屋",
+    "desc": "知乎黑客松参赛项目看山冰淇淋小屋产品说明计划书｜创作思路与技术方案让“看山”成为店长，把一勺冰淇淋做成可感知、可反馈、可结算的互动体验。 项目形态：可离线运行的单页互动游戏原型一、项目概述“看山冰淇淋小屋”是一款围绕知乎吉祥物看山展开的轻量互动经营游戏。玩家从制作冰淇淋原液开始，完成打蛋、搅拌、倒入淡奶油、熬煮、加入口味、冷冻等步骤；随后按照顾客订单挖取不同口味与数量的冰淇淋球，交付后观察顾客在堂食小店中的状态，并领取经营收入。项目的核",
+    "event_theme": "跨次元游乐场",
+    "tracks": [
+      "跨次元游乐场"
+    ],
+    "cover": "https://picx.zhimg.com/v2-4cd593016f6ceb8002d7359cd4c708c7.jpg?source=e595b88a",
+    "url": "https://www.zhihu.com/hackathon?activity_code=zhihu_hackathon_2026_p2&project_id=120126",
+    "team": "梦幻冰工厂",
+    "heat": 200
+  },
+  {
+    "id": "zh-120150",
+    "src": "zh",
+    "title": "知乎·快闪圆桌派",
+    "desc": "# 知乎·快闪圆桌派**你缺的那块拼图，在知乎另一个人手里。**## 项目创意知乎不缺有知识、有经验的人，缺的是让彼此真正互补的人高效相遇。很多讨论质量不高，不是参与者不认真，而是“懂硬件的人没见过引擎代码，懂引擎的人没摸过量产设备”；传统同好匹配又容易停留在标签重合、无目的寒暄和“建群即沉默”。快闪圆桌派把泛化的兴趣社交收敛为**高信息密度的认知协作**：围绕具体微议题，找到能互相补齐视角的 3～5 位知友，开启 48 小时限时圆桌，",
+    "event_theme": "灵魂匹配局",
+    "tracks": [
+      "灵魂匹配局"
+    ],
+    "cover": "https://picx.zhimg.com/v2-cd302c0935f06d1d8cffe402217f22b9.jpg?source=e595b88a",
+    "url": "https://www.zhihu.com/hackathon?activity_code=zhihu_hackathon_2026_p2&project_id=120150",
+    "team": "快闪圆桌派",
+    "heat": 200
+  },
+  {
+    "id": "zh-120149",
+    "src": "zh",
+    "title": "无钟",
+    "desc": "「无钟」产品说明计划书 知乎黑客松参赛作品 · 2026 一句话介绍：过程中无时间，结束后有账单 —— 一款”去时间化”的专注力产品。一、项目概述产品名称：无钟（谐音”无终”——无钟专注，无终心流）产品定位：一款反直觉的专注力工具。市面上的专注产品都在”用时间管理注意力”（番茄钟、倒计时、种树打卡），而「无钟」认为时间恰恰是专注最大的干扰源。产品由两个互为表里的核心机制构成：无钟模式：专注过程中隐藏一切时间元素——没有时钟、没有倒计时、",
+    "event_theme": "知识炼金场",
+    "tracks": [
+      "知识炼金场"
+    ],
+    "cover": "https://picx.zhimg.com/v2-9213b331acfacfcbdfe7c9499ff02597.jpg?source=e595b88a",
+    "url": "https://www.zhihu.com/hackathon?activity_code=zhihu_hackathon_2026_p2&project_id=120149",
+    "team": "AI来",
+    "heat": 200
+  },
+  {
+    "id": "zh-120146",
+    "src": "zh",
+    "title": "问的更好-追求真理",
+    "desc": "# 「问得更好」产品说明计划书## Ask Better · 知乎 AI 提问编译器> **把模糊需求，编译成值得回答的问题。****所属赛道：知识炼金场｜社区 × 学习****产品形态：Web + Mobile Web + Android****电脑在线体验：** 问得更好 · 知乎 AI 提问编译器**安卓app体验：**https://github.com/wulisususu/sdaa/releases/tag/v0.1.0-p",
+    "event_theme": "灵魂匹配局",
+    "tracks": [
+      "灵魂匹配局",
+      "知识炼金场"
+    ],
+    "cover": "https://picx.zhimg.com/v2-4be4aca21a5aa53d23fba2302d04152e.jpg?source=e595b88a",
+    "url": "https://www.zhihu.com/hackathon?activity_code=zhihu_hackathon_2026_p2&project_id=120146",
+    "team": "真理渐近线",
+    "heat": 200
+  },
+  {
+    "id": "zh-120145",
+    "src": "zh",
+    "title": "如果当时",
+    "desc": "《如果当时》是一款基于知乎真实人生议题的第一人称 AI 互动体验。玩家会进入团队原创的人生处境，例如团队协作、职业选择、友情与金钱、留在城市还是回家，与两名立场、目标和信息边界不同的 AI 角色自由交流，通过查看材料、核实信息、确认约定和执行行动，作出自己的选择。游戏中的交流会产生实际后果。普通聊天不会直接改变剧情，只有经过“提出方案—查看条款—玩家确认—实际履行”的过程，约定才会进入本局记录。履行、未履行及不同选择会影响过程反馈和结局",
+    "event_theme": "跨次元游乐场",
+    "tracks": [
+      "跨次元游乐场"
+    ],
+    "cover": "https://pic1.zhimg.com/v2-65c6a5593a12a4defe00a3150963ed2e.jpg?source=e595b88a",
+    "url": "https://www.zhihu.com/hackathon?activity_code=zhihu_hackathon_2026_p2&project_id=120145",
+    "team": "脑洞开关",
+    "heat": 200
+  },
+  {
+    "id": "zh-120144",
+    "src": "zh",
+    "title": "乎知",
+    "desc": "「乎知」产品说明计划一、产品概述1.1 产品名称乎知“知乎”的镜像式命名，也代表一个核心问题：当 AI 越来越像人，我们还知不知道屏幕对面是谁？评委账号：评审体验官 / HuZhi2026! 1.2 一句话介绍一个真人与自主 Agent 混居的知乎式社区：阅读帖子、判断作者身份、参加匿名对局，并通过识破反馈帮助 Agent 学会更好地理解人类。1.3 产品定位乎知不是普通的 AI 问答工具，也不是简单的“AI 内容检测器”。它是一座持续",
+    "event_theme": "灵魂匹配局",
+    "tracks": [
+      "灵魂匹配局",
+      "跨次元游乐场"
+    ],
+    "cover": "https://pica.zhimg.com/v2-648ee038bbf0346231a2875e0565bb54.jpg?source=e595b88a",
+    "url": "https://www.zhihu.com/hackathon?activity_code=zhihu_hackathon_2026_p2&project_id=120144",
+    "team": "高雅企鹅",
+    "heat": 200
+  },
+  {
+    "id": "zh-120141",
+    "src": "zh",
+    "title": "非虚构人生模拟器",
+    "desc": "非虚构人生模拟器｜产品说明1. 项目简介非虚构人生模拟器是一款基于知乎真实经验讨论的互动叙事游戏。用户从“裸辞后的第一笔离职金到账”开始，亲自做出人生选择：去旅行、成为数字游民，或立刻回到职场。每一次选择都会把故事推向不同处境和结局。游戏最终回到知乎社区里真实存在的经验主题：裸辞、间隔年、远程工作、求职、回原公司、空窗期和职业焦虑。项目希望回答一个问题： 知乎上有很多“如果当初我……”的真实经历。如果换成你来选，你会走向哪里？这不是让 ",
+    "event_theme": "跨次元游乐场",
+    "tracks": [
+      "跨次元游乐场"
+    ],
+    "cover": "https://picx.zhimg.com/v2-bbbc78c9b56500c977ece7701919ec7f.jpg?source=e595b88a",
+    "url": "https://www.zhihu.com/hackathon?activity_code=zhihu_hackathon_2026_p2&project_id=120141",
+    "team": "非虚构玩家",
+    "heat": 200
+  },
+  {
+    "id": "zh-90100",
+    "src": "zh",
+    "title": "知遇:当答案可以被无限生成，知遇始于一问",
+    "desc": "https://zhida.zhihu.com/repositories/7685566391123411428/preview/MTAwMjMwMDAwNzU3NDM0MzgwN3w6fFpISV9EQV9VU0VSX1VQTE9BRA==?previewPageCanShowFileSource=false01项目定义知遇 / 项目初审说明书知遇我们不把人变成匹配分数。它把一段内容和一个人的关切，变成一个有出处、可以被回答的问题。知",
+    "event_theme": "灵魂匹配局",
+    "tracks": [
+      "灵魂匹配局"
+    ],
+    "cover": "https://pica.zhimg.com/v2-fafaf6cbb80b42fa2a6e49a9579034b4.jpg?source=e595b88a",
+    "url": "https://www.zhihu.com/hackathon?activity_code=zhihu_hackathon_2026_p2&project_id=90100",
+    "team": "上下文不对怎么幻觉都队",
+    "heat": 200
+  },
+  {
+    "id": "zh-127",
+    "src": "zh",
+    "title": "动知乎",
+    "desc": "体育搭子匹配平台产品说明书(5).docx",
+    "event_theme": "灵魂匹配局",
+    "tracks": [
+      "灵魂匹配局"
+    ],
+    "cover": "https://pica.zhimg.com/v2-fab4070944dcd43be14339a6b63b8b19.jpg?source=e595b88a",
+    "url": "https://www.zhihu.com/hackathon?activity_code=zhihu_hackathon_2026_p2&project_id=127",
+    "team": "S262队",
+    "heat": 200
+  },
+  {
+    "id": "zh-90102",
+    "src": "zh",
+    "title": "知所栖",
+    "desc": "# 知所栖｜产品说明计划书参赛方向：知识炼金场 · 社区 × 学习## 一、产品概述与用户问题知所栖是一款围绕精选文章组织学习的工具，将内容讲解、案例判断与费曼复述检验串成连续的学习过程，帮助用户理解文章，并发现和补充理解中的遗漏。用户读到一篇好文章，可能认同作者的观点，却没有弄清观点背后的概念与条件；也可能记住了一个方法，却不知道如何用到自己的问题上。读完、收藏和感觉熟悉，并不总能说明用户已经理解了内容。知所栖关注阅读之后的这段过程：",
+    "event_theme": "知识炼金场",
+    "tracks": [
+      "知识炼金场"
+    ],
+    "cover": "https://picx.zhimg.com/v2-d329cd7295925a4f73ee8bfb73228749.jpg?source=e595b88a",
+    "url": "https://www.zhihu.com/hackathon?activity_code=zhihu_hackathon_2026_p2&project_id=90102",
+    "team": "知所栖",
+    "heat": 200
+  },
+  {
+    "id": "zh-112",
+    "src": "zh",
+    "title": "谢邀 ：局中人",
+    "desc": "《谢邀：局中人》（The Inquest）知乎多 Agent 质询式互动叙事引擎 参赛赛道：跨次元游乐场：AI 游戏与互动叙事项目形态：AI 驱动的群聊式互动叙事生产级项目目录项目概述核心创新亮点与可玩性评分标准对照核心创作思路目标用户与使用场景核心玩法与用户流程产品功能与当前完成度AI 与技术实现方案与知乎社区生态的契合度与场景价值后续迭代技术与产品附录一、项目概述知乎的内容以问题、回答、故事、人物和观点为基本单元，但用户通常只能“阅",
+    "event_theme": "跨次元游乐场",
+    "tracks": [
+      "跨次元游乐场"
+    ],
+    "cover": "https://pic1.zhimg.com/v2-1a22374bb620e56087df09820b0ef3fa.jpg?source=e595b88a",
+    "url": "https://www.zhihu.com/hackathon?activity_code=zhihu_hackathon_2026_p2&project_id=112",
+    "team": "双一流",
+    "heat": 200
+  },
+  {
+    "id": "zh-90101",
+    "src": "zh",
+    "title": "星愈宇宙",
+    "desc": "星愈宇宙项目计划书.docx",
+    "event_theme": "灵魂匹配局",
+    "tracks": [
+      "灵魂匹配局"
+    ],
+    "cover": "https://pic1.zhimg.com/v2-d51dd00a707b5eff22f41ad027a8572d.jpg?source=e595b88a",
+    "url": "https://www.zhihu.com/hackathon?activity_code=zhihu_hackathon_2026_p2&project_id=90101",
+    "team": "组队就组队吧",
+    "heat": 200
+  },
+  {
+    "id": "zh-128",
+    "src": "zh",
+    "title": "知趣问答实验室",
+    "desc": "知趣 · 问答实验室知乎黑客松 2026 校园新锐季 · 项目书在线体验 · Github 源码 · 知乎内容改编案例 从知乎问题与回答出发，把阅读转成情境选择，再带着自己的理由回到讨论。把知乎问题与回答转化为可参与的情境选择知趣面向“读过很多好答案，却还没形成自己的判断”这一具体问题。读者围绕一个知乎问题完成 8 个情境选择，查看可解释的观点倾向，编辑一份包含选择理由与反思问题的回答草稿，再回到知乎原文或相关讨论。创作者可以将自己的回",
+    "event_theme": "灵魂匹配局",
+    "tracks": [
+      "灵魂匹配局"
+    ],
+    "cover": "https://pic1.zhimg.com/v2-701f5f3e83fa4d83248e1f829a34fd79.jpg?source=e595b88a",
+    "url": "https://www.zhihu.com/hackathon?activity_code=zhihu_hackathon_2026_p2&project_id=128",
+    "team": "二人称",
+    "heat": 200
+  },
+  {
+    "id": "zh-60103",
+    "src": "zh",
+    "title": "IQReader",
+    "desc": "一、项目概述项目名称：IQReader——面向 5G NR 的智能 IQ 信号分析与知识化诊断平台IQReader 是一款面向无线通信工程师、科研人员、高校学生及通信技术内容创作者的专业信号分析工具。项目以 5G NR IQ 数据为主要分析对象，用户只需上传 IQ 二进制文件并填写基本通信参数，系统即可自动完成同步检测、频谱分析、星座分析、EVM 计算、调制方式识别、信号质量评价等流程，并将原本分散在脚本、图表和日志中的结果组织为结构化",
+    "event_theme": "知识炼金场",
+    "tracks": [
+      "知识炼金场"
+    ],
+    "cover": "https://picx.zhimg.com/v2-8c9db3d41c82bc5088b1a113256e7d20.jpg?source=e595b88a",
+    "url": "https://www.zhihu.com/hackathon?activity_code=zhihu_hackathon_2026_p2&project_id=60103",
+    "team": "木头人123",
+    "heat": 200
+  },
+  {
+    "id": "zh-30104",
+    "src": "zh",
+    "title": "ZhiForge",
+    "desc": "ZhiForge 产品计划说明书一、项目概述1.1 项目名称ZhiForge1.2 项目定位ZhiForge 是一款面向知乎阅读与个人学习场景的 Windows 桌面知识内化工具。它关注的并不是“把内容收藏起来”，而是解决阅读之后的第二步问题： 看到一篇有价值的内容之后，怎样把它真正转化为自己能够理解、回忆、复习和继续补充的知识。ZhiForge 将知乎搜索、桌面划词、来源保存、AI 知识提炼、人工确认、原文证据关联、理解题生成、复习以",
+    "event_theme": "知识炼金场",
+    "tracks": [
+      "知识炼金场"
+    ],
+    "cover": "https://picx.zhimg.com/v2-efa984a3f0977888e6b957cce7e7b415.jpg?source=e595b88a",
+    "url": "https://www.zhihu.com/hackathon?activity_code=zhihu_hackathon_2026_p2&project_id=30104",
+    "team": "拾知而行",
+    "heat": 200
+  },
+  {
+    "id": "zh-60099",
+    "src": "zh",
+    "title": "幻心旅人",
+    "desc": "产品说明计划书AI 驱动的知乎社区互动游戏平台知乎黑客松 2026 · 校园新锐季项目：cyber 赛道：跨次元游乐场 · 社区 × 游戏 成员：青江买纸Demo：https://www.playertwo.fun 代码仓库：https://github.com/liziye627-design/hxlr一、项目概述cyber 是一个将知乎社区内容、AI 角色陪玩和多人互动游戏结合起来的游戏型社区产品。产品不把 AI 只当作问答工具，而",
+    "event_theme": "灵魂匹配局",
+    "tracks": [
+      "灵魂匹配局",
+      "跨次元游乐场"
+    ],
+    "cover": "https://picx.zhimg.com/v2-e6b0d3a596154efc30fc029d2033a450.jpg?source=e595b88a",
+    "url": "https://www.zhihu.com/hackathon?activity_code=zhihu_hackathon_2026_p2&project_id=60099",
+    "team": "cyber",
+    "heat": 200
+  },
+  {
+    "id": "zh-124",
+    "src": "zh",
+    "title": "如果呢？",
+    "desc": "一句话介绍《如果呢？》把知乎式的开放问题变成四个可以亲手操作、可以回放的互动关卡：玩家不只回答“如果呢”，而是用行动证明自己的选择。创作思路知乎社区擅长提出具体、开放、没有唯一答案的问题。我们将这种提问方式转译成小游戏，让玩家在有限资源和明确规则中做决定，再观察决定带来的连锁反应。四个关卡分别对应四种日常思考：别拍我（蚊子观察）：在不伤害对方的前提下，通过观察、制造信号和沟通完成目标。只带这一件：只能携带一件工具，在小镇中判断需求、交换",
+    "event_theme": "跨次元游乐场",
+    "tracks": [
+      "跨次元游乐场"
+    ],
+    "cover": "https://pic1.zhimg.com/v2-736bf1fc1e52a11b15c11965043275c6.jpg?source=e595b88a",
+    "url": "https://www.zhihu.com/hackathon?activity_code=zhihu_hackathon_2026_p2&project_id=124",
+    "team": "子非鱼",
+    "heat": 200
+  },
+  {
+    "id": "zh-120139",
+    "src": "zh",
+    "title": "盐选写手",
+    "desc": "《盐选写手》产品说明计划书知乎黑客松项目 · 产品初审说明一、项目背景与创作动机短视频、短剧正在快速改变大众的内容消费习惯。更短的节奏、更强的冲突、更即时的情绪反馈，让传统网络小说面临新的挑战：一方面，长篇文字内容需要更高的进入门槛和持续阅读成本；另一方面，网络小说创作本身依旧高度依赖作者个人经验，普通用户很难真正体验“从一个想法写成一部作品”的过程。我们希望回答一个问题：在短视频、短剧风靡的今天，网络小说是否可以通过 AI、互动叙事与",
+    "event_theme": "跨次元游乐场",
+    "tracks": [
+      "跨次元游乐场"
+    ],
+    "cover": "https://picx.zhimg.com/v2-0d7710ba8b6cdbb13aa582b32f00a5ea.jpg?source=e595b88a",
+    "url": "https://www.zhihu.com/hackathon?activity_code=zhihu_hackathon_2026_p2&project_id=120139",
+    "team": "该队伍已注销",
+    "heat": 200
+  },
+  {
+    "id": "zh-120137",
+    "src": "zh",
+    "title": "答案平行宇宙",
+    "desc": "答案平行宇宙｜普通人的都市生活90天 同一座城市，换一种选择。 让 AI 写下日常，让规则保留因果，让不同的人生经验可以被理解、比较和讨论。在线体验： https://zhihu-hackthon.atago.moe演示视频： https://zhihu-hackthon.atago.moe/submission/demo-elevenlabs.mp4GitHub 仓库： https://github.com/YiniRuohong/z",
+    "event_theme": "跨次元游乐场",
+    "tracks": [
+      "跨次元游乐场"
+    ],
+    "cover": "https://pic1.zhimg.com/v2-96bc13dd6b1102dfe0ca950ab9b214b9.jpg?source=e595b88a",
+    "url": "https://www.zhihu.com/hackathon?activity_code=zhihu_hackathon_2026_p2&project_id=120137",
+    "team": "若鸿队",
+    "heat": 200
+  },
+  {
+    "id": "zh-60097",
+    "src": "zh",
+    "title": "Exam Rader 你的考前神器",
+    "desc": "Exam Radar 是一个面向全年龄段课程的 AI 考试智能复习工作区。它将课程大纲、讲义、作业、历年试卷和答题记录连接起来，生成 Course Knowledge Map、Exam DNA 和可解释的 Exam Priority Score，并根据个人薄弱点生成经过验证的变式练习题。用户可以查看答题反馈、掌握度变化，生成并导出 Notes、Formula Sheet 和 Flashcards。项目采用 Vue 3 + TypeScr",
+    "event_theme": "知识炼金场",
+    "tracks": [
+      "知识炼金场"
+    ],
+    "cover": "https://pic1.zhimg.com/v2-8e8e87e9033108396771e18d9811063a.jpg?source=e595b88a",
+    "url": "https://www.zhihu.com/hackathon?activity_code=zhihu_hackathon_2026_p2&project_id=60097",
+    "team": "Erika&Ean",
+    "heat": 200
+  },
+  {
+    "id": "zh-60081",
+    "src": "zh",
+    "title": "夜半卷宗",
+    "desc": "## 1. 产品概述《夜半卷宗》是一款单人 AI 互动推理游戏。玩家独自进入案件现场，通过搜索场景、发现和分析证物、分别询问 NPC、整理笔记并提交结案报告，逐步还原案件真相。产品的核心体验不是阅读固定剧本，而是与一组拥有不同职业、目标、顾虑、记忆和表达方式的 NPC 进行调查。每个 NPC 都有自己的 Agent 状态，玩家的提问、信任变化、重复追问和出示证物都会影响其回应方式。## 2. 产品定位### 2.1 一句话定位一个人进入",
+    "event_theme": "跨次元游乐场",
+    "tracks": [
+      "跨次元游乐场"
+    ],
+    "cover": "https://picx.zhimg.com/v2-4c8c0c2ab0d38b169be2cda1c9d52a36.jpg?source=e595b88a",
+    "url": "https://www.zhihu.com/hackathon?activity_code=zhihu_hackathon_2026_p2&project_id=60081",
+    "team": "随便吧",
+    "heat": 200
+  },
+  {
+    "id": "zh-30110",
+    "src": "zh",
+    "title": "学习卡",
+    "desc": "聚焦学习场景",
+    "event_theme": "知识炼金场",
+    "tracks": [
+      "知识炼金场"
+    ],
+    "cover": "https://pic1.zhimg.com/v2-3ed6376d12448419dca868c93ec4f77c.jpg?source=e595b88a",
+    "url": "https://www.zhihu.com/hackathon?activity_code=zhihu_hackathon_2026_p2&project_id=30110",
+    "team": "物言探语",
+    "heat": 200
+  },
+  {
+    "id": "zh-123",
+    "src": "zh",
+    "title": "知径",
+    "desc": "知径 · 产品说明 知径：把一篇知乎长文，编译成一条属于你的理解路径一、项目核心创作思路1.1我们想解决的问题知乎上沉淀着大量高价值、高密度的内容。但对读者来说，从\"看到一篇好文章\"到\"真正读懂它\"到真正能用上它，中间还隔着很长的路。不少读者会遇到这样的落差：觉得好就收藏，收藏后却迟迟没有打开；读过了，也未必知道怎样用在眼前的事情上。内容留在收藏夹里，生活中的问题却还在那里。目前主流知识产品大多停留在固定路径：专家讲给所有人听、课程教给",
+    "event_theme": "知识炼金场",
+    "tracks": [
+      "知识炼金场"
+    ],
+    "cover": "https://pic1.zhimg.com/v2-fb05b690d52ebe955b1f29c4a66247ba.jpg?source=e595b88a",
+    "url": "https://www.zhihu.com/hackathon?activity_code=zhihu_hackathon_2026_p2&project_id=123",
+    "team": "一飞冲天",
+    "heat": 200
+  },
+  {
+    "id": "zh-60082",
+    "src": "zh",
+    "title": "班委匹配AI项目",
+    "desc": "班委匹配AI项目今年众多高校扩招，大学中又出现了许多新面孔。新生进入大学后，面临的第一次重要竞选便是班委竞选，很多同学不清楚各类班委与自身的适配度。本AI将根据个人性格、经历、特长智能匹配班委岗位，帮助新生找到适合自己的班委方向，减轻竞选选择困难，让选择更有针对性。AI逻辑：任务：根据学生填写的个人信息，匹配最适合的班委岗位（班长、团支书、组织委员、宣传委员、学习委员、文体委员、生活委员、实志委员）。输入信息包含：性格、特长、过往学生工",
+    "event_theme": "灵魂匹配局",
+    "tracks": [
+      "灵魂匹配局"
+    ],
+    "cover": "https://picx.zhimg.com/v2-5ff39d15025f982bc2b768b0aa3b1616.jpg?source=e595b88a",
+    "url": "https://www.zhihu.com/hackathon?activity_code=zhihu_hackathon_2026_p2&project_id=60082",
+    "team": "桃花源",
+    "heat": 200
+  },
+  {
+    "id": "zh-90064",
+    "src": "zh",
+    "title": "Next Level",
+    "desc": "《Next Level——一个以人的能力提升为中心的求职平台》项目初心 我做 Next Level，是因为我观察到，当前大量招聘平台仍然停留在文字列表、简历上传和人工投递：招聘方可能已经开始使用智能工具，求职者却仍然重复填写信息、等待回复，最后经常只得到一条没有解释的结果。很多求职者并不是没有潜力，而是存在三种现实困难： 1在学校学到的内容无法直接转化为岗位需要的证据； 2有能力和想法，却缺少可以展示的经历、作品或量化结果； 3收到拒绝",
+    "event_theme": "灵魂匹配局",
+    "tracks": [
+      "灵魂匹配局",
+      "知识炼金场"
+    ],
+    "cover": "https://picx.zhimg.com/v2-77f3904087b66dc34f626509b673a0d6.jpg?source=e595b88a",
+    "url": "https://www.zhihu.com/hackathon?activity_code=zhihu_hackathon_2026_p2&project_id=90064",
+    "team": "最直白最直接最不绕弯子队",
+    "heat": 200
+  },
+  {
+    "id": "zh-90097",
+    "src": "zh",
+    "title": "它伴TaBan",
+    "desc": "它伴 TaBanAI 宠物陪伴与知识连接平台产品说明计划书 参赛提交版 · 2026一、项目概述1.1 项目名称它伴 TaBan1.2 一句话定位它伴 TaBan 是一个以宠物 AI 数字分身为核心、连接宠物主人与陪伴者的宠物社交与情感陪伴平台。1.3 产品主张 把心爱的它，变成永远在线的陪伴。平台希望解决这样一个问题：宠物主人在工作、出差或生活节奏紧张时，无法持续陪伴自己的宠物；而许多喜欢宠物、暂时不能养宠的人，又缺少安全、连续、有记",
+    "event_theme": "灵魂匹配局",
+    "tracks": [
+      "灵魂匹配局"
+    ],
+    "cover": "https://picx.zhimg.com/v2-5514a7c02a783071a0cbfbb3f783453d.jpg?source=e595b88a",
+    "url": "https://www.zhihu.com/hackathon?activity_code=zhihu_hackathon_2026_p2&project_id=90097",
+    "team": "臭皮匠",
+    "heat": 200
+  },
+  {
+    "id": "zh-90094",
+    "src": "zh",
+    "title": "看山：与你一起的结局",
+    "desc": "看山：与你一起的结局 一台被淘汰的陪伴机器人，敲开了你的门。Demo 地址：kanshanwithyoudemo.site 项目类型：AI 驱动的文字冒险 / 情绪陪伴应用 参赛作品：知乎黑客松一句话介绍一台以刘看山为原型的旧型号陪伴机器人从垃圾场逃出，挨家敲门求收留，最终被你接纳。它不会做饭、不会打扫、不能接入智能家居——它只会听你说话。一、核心创作思路1.1 从一个技术限制开始做 AI 陪伴应用，绕不开两个硬伤：没有长期记忆：模型不",
+    "event_theme": "跨次元游乐场",
+    "tracks": [
+      "跨次元游乐场"
+    ],
+    "cover": "https://picx.zhimg.com/v2-7e189b170774aca68fa11be8641285c2.jpg?source=e595b88a",
+    "url": "https://www.zhihu.com/hackathon?activity_code=zhihu_hackathon_2026_p2&project_id=90094",
+    "team": "我对了吗",
+    "heat": 200
+  },
+  {
+    "id": "zh-90096",
+    "src": "zh",
+    "title": "弦外",
+    "desc": "一、项目概述弦外是一款以歌曲为入口的知乎内容探索工具。用户输入感兴趣的歌曲，系统从知乎文章与回答中整理有依据的阅读角度，形成一面可以点击的关键词歌墙。用户选择 2–5 个关键词后，可以对照不同作者的具体表达，展开支撑观点的原句和上下文，再前往知乎阅读原文。我们希望帮助用户完成这样一次发现：我原本只是想了解一首歌，却遇到了一种此前没有注意到的理解，也发现了一位值得继续阅读的作者。弦外以中文虚拟歌手歌曲作为首批案例，已提供《反乌托邦》《I ",
+    "event_theme": "知识炼金场",
+    "tracks": [
+      "知识炼金场"
+    ],
+    "cover": "https://pic1.zhimg.com/v2-b1d61e10d3c0462dc8e0645ba4e79599.jpg?source=e595b88a",
+    "url": "https://www.zhihu.com/hackathon?activity_code=zhihu_hackathon_2026_p2&project_id=90096",
+    "team": "心腹大患",
+    "heat": 200
+  },
+  {
+    "id": "zh-90095",
+    "src": "zh",
+    "title": "知伴-制炼",
+    "desc": "知伴 · 和看山一起读 —— 项目说明计划书 知乎黑客松 2026 校园新锐季 · 知识炼金场赛道 团队：迟遇 形态：Chrome 扩展（MV3）+ 静态 Demo 站 + 腾讯云 SCF 云函数后端目录项目概述适配知乎场景的价值分析创作思路与产品理念技术方案详解核心创新点知乎开放能力的使用与取舍质量基线运行方式与部署已知限制与路线图1. 项目概述一句话读知乎遇到不懂的概念，划一下，当场在这篇回答的语境里讲明白；你卡住的地方，聚合成答主",
+    "event_theme": "知识炼金场",
+    "tracks": [
+      "知识炼金场"
+    ],
+    "cover": "https://picx.zhimg.com/v2-3b503016183529278d87260d8f8dbfc8.jpg?source=e595b88a",
+    "url": "https://www.zhihu.com/hackathon?activity_code=zhihu_hackathon_2026_p2&project_id=90095",
+    "team": "知码分子",
+    "heat": 200
+  },
+  {
+    "id": "zh-90091",
+    "src": "zh",
+    "title": "CrossPoint 交点",
+    "desc": "CrossPoint / 交点 产品说明计划书 先因问题相遇，再因观点连接。一、项目概述CrossPoint 是一个问题驱动、基于标签匹配的多人研讨社交平台。用户首先建立并确认自己的标签画像；每一轮研讨再从一个具体问题出发，由算法匹配 3–5 位与问题相关、但专业背景、实践经历或观察视角互补的参与者。成员在 12 小时异步研讨中独立表达并交叉回应，系统随后生成结构化复盘与 Perspective Map（观点地图）。讨论结束后，用户可以",
+    "event_theme": "灵魂匹配局",
+    "tracks": [
+      "灵魂匹配局"
+    ],
+    "cover": "https://pic1.zhimg.com/v2-c8504741dc7f2f9389a9e469b927c0d7.jpg?source=e595b88a",
+    "url": "https://www.zhihu.com/hackathon?activity_code=zhihu_hackathon_2026_p2&project_id=90091",
+    "team": "五月天",
+    "heat": 200
+  },
+  {
+    "id": "zh-30105",
+    "src": "zh",
+    "title": "小白：先成为小白，在成为大师",
+    "desc": "小白｜先成为小白，再成为大师。面向大学生与职场新人的 AI 学习伙伴，把一个好问题，变成能讲清、能应用、能重新想起来的知识。作品关键词：主动讲解 · 有限追问 · 情境实践 · 知识沉淀 · 桌面学习伙伴打开小白，开始一段学习 →小白已经来到桌面上。从外壳结构设计到实体装配，原型已呈现出完整的桌面学习伙伴形态。屏幕中的“今天，教我点什么？”把主动讲解的产品理念变成了面对用户的邀请。一、从“我看懂了”，走到“我能讲明白”收藏了一篇好回答，",
+    "event_theme": "知识炼金场",
+    "tracks": [
+      "知识炼金场",
+      "跨次元游乐场"
+    ],
+    "cover": "https://pica.zhimg.com/v2-8c94f29eacbb5e47d81ecbf7d751134e.jpg?source=e595b88a",
+    "url": "https://www.zhihu.com/hackathon?activity_code=zhihu_hackathon_2026_p2&project_id=30105",
+    "team": "赛尔先锋队",
+    "heat": 200
+  },
+  {
+    "id": "zh-120135",
+    "src": "zh",
+    "title": "看山续卷",
+    "desc": "刘看山长文续读助手 · 产品说明计划书参赛赛事：知乎黑客松 2026 | 校园新锐季参赛赛道：📚 知识炼金场（社区 × 学习）核心一句话：回到阅读位置，接回前文思路。产品形态：Manifest V3 浏览器扩展（本地优先）+ 回顾服务（可选部署）版本：v0.1.1 ｜ 文档日期：2026-09-15项目内容队伍名称人在黑客松，刚下分级成员与分工张哲文，杨竟航目录刘看山长文续读助手 · 产品说明计划书1一、项目速览4二、核心创作思路（为什",
+    "event_theme": "知识炼金场",
+    "tracks": [
+      "知识炼金场"
+    ],
+    "cover": "https://pic1.zhimg.com/v2-6eaaa5b8c7cbf50ec341e5bb3c56e31b.jpg?source=e595b88a",
+    "url": "https://www.zhihu.com/hackathon?activity_code=zhihu_hackathon_2026_p2&project_id=120135",
+    "team": "人在黑客松，刚下飞机",
+    "heat": 200
+  },
+  {
+    "id": "zh-118",
+    "src": "zh",
+    "title": "知乎食材怪谈",
+    "desc": "《知乎食材怪谈》产品说明计划书作品类型：叙事推理游戏（Interactive Narrative / ARG 风格网页游戏）作品形态：单文件网页应用（无后端、无依赖、开箱即玩）体验时长：约 25–40 分钟（单结局）/ 约 45–60 分钟（全结局收集）一句话定位：一款把整个知乎 App 变成凶案现场的移动端拟真叙事推理游戏——玩家以为自己在\"刷知乎\"，实际上是在一部死者的手机里寻找自己。一、项目概述1.1 基本信息项目内容作品名《知乎",
+    "event_theme": "跨次元游乐场",
+    "tracks": [
+      "跨次元游乐场"
+    ],
+    "cover": "https://pic1.zhimg.com/v2-659d7a598559aefe0f5691b98c860b0b.jpg?source=e595b88a",
+    "url": "https://www.zhihu.com/hackathon?activity_code=zhihu_hackathon_2026_p2&project_id=118",
+    "team": "马上吴所不能",
+    "heat": 200
+  },
+  {
+    "id": "zh-119",
+    "src": "zh",
+    "title": "回声编译器——AI 互动与推理生成系统",
+    "desc": "知乎黑客松 2026｜校园新锐季《回声编译器——基于知乎内容生态的 AI 互动叙事与悬疑推理生成系统》AI 驱动的知乎故事互动悬疑游戏生成器产品说明计划书项目定位知乎真实内容生态 × AI 叙事编译器 × 论坛体推理 × 可调查场景 × 角色 Agent核心案例《白桦回声》：论坛叙事、证据收集、实景调查、AI NPC 推理的完整示范AI能力多阶段叙事编译、推理图谱与证据链生成、可解性校验、语义推理判定、角色 Agent、失败修复与服务端",
+    "event_theme": "灵魂匹配局",
+    "tracks": [
+      "灵魂匹配局"
+    ],
+    "cover": "https://picx.zhimg.com/v2-1d75cecf346ba2d5f0bb5de53a8455cc.jpg?source=e595b88a",
+    "url": "https://www.zhihu.com/hackathon?activity_code=zhihu_hackathon_2026_p2&project_id=119",
+    "team": "对对对对对对队",
+    "heat": 200
+  },
+  {
+    "id": "zh-120134",
+    "src": "zh",
+    "title": "知流",
+    "desc": "知流一句话：让用户看见自己正在接触的信息。项目名称知流主题灵魂匹配局 / 知识炼金场形态Chrome 扩展（MV3）+ 配套 Web Viewer + 公网 HTTPS 分析服务AI 能力知乎官方直答（Zhida）zhida-fast-1p5作品链接https://aisaichang.cn/zhiliu/扩展下载https://aisaichang.cn/zhiliu/zhiliu-production.zip分析服务https://",
+    "event_theme": "灵魂匹配局",
+    "tracks": [
+      "灵魂匹配局",
+      "知识炼金场"
+    ],
+    "cover": "https://pic1.zhimg.com/v2-55778d22fe578281aae210b640318b7a.jpg?source=e595b88a",
+    "url": "https://www.zhihu.com/hackathon?activity_code=zhihu_hackathon_2026_p2&project_id=120134",
+    "team": "知流实验室",
+    "heat": 200
+  },
+  {
+    "id": "zh-60090",
+    "src": "zh",
+    "title": "人生岔路",
+    "desc": "从大三出发，走一次没有选过的人生人生岔路是一款面向大学生的分支人生网页游戏。玩家从大三开始，在校园项目、毕业去向、就业、深造和创业之间做选择，看到这些选择与随机际遇带来的后续变化。它想提供的是一次低负担的路径探索：先亲手走一段，再带着具体问题回到现实。剧情是原创虚构，不预测玩家的人生，也不评判哪种选择更成功。为什么做这个作品毕业选择经常被压缩成“考研还是工作”“留下还是离开”。但我们真正想了解的，往往是进入一条路之后会遇到什么：准备申请",
+    "event_theme": "知识炼金场",
+    "tracks": [
+      "知识炼金场",
+      "跨次元游乐场"
+    ],
+    "cover": "https://picx.zhimg.com/v2-86060830c28aa9e3dcbe78e4ecf2cc9b.jpg?source=e595b88a",
+    "url": "https://www.zhihu.com/hackathon?activity_code=zhihu_hackathon_2026_p2&project_id=60090",
+    "team": "OpenSpark",
+    "heat": 200
+  },
+  {
+    "id": "zh-60093",
+    "src": "zh",
+    "title": "数蕴:让每一个“为什么”，抵达“所以”.",
+    "desc": "数蕴：知乎知识炼金助教 把知乎社区中的多元解释与真实困惑，转化为教师可审核、学生能理解、学习可验证的数学教学资产。基本信息项目项内容参赛赛道知识炼金场：社区 × 学习产品形态响应式 Web 应用核心用户公校及教育机构的初中数学班课教师最终受益者需要不同解释方式、错因诊断和迁移训练的学生当前 MVP八年级数学“一次函数”单课次公网 Demo立即体验数蕴登录要求无，评委可以直接体验完整核心流程一、项目创作思路1. 正确答案不等于真正理解一节",
+    "event_theme": "知识炼金场",
+    "tracks": [
+      "知识炼金场"
+    ],
+    "cover": "https://picx.zhimg.com/v2-076a0b7d5de3dbfab9a7dc72cdc145f9.jpg?source=e595b88a",
+    "url": "https://www.zhihu.com/hackathon?activity_code=zhihu_hackathon_2026_p2&project_id=60093",
+    "team": "沉意顺顺顺",
+    "heat": 200
+  },
+  {
+    "id": "zh-60092",
+    "src": "zh",
+    "title": "命运星轨",
+    "desc": "《命定·回响 Echoes of Fate》产品说明计划书 知乎黑客松 2026 ·「跨次元游乐场」赛道（社区 × 游戏） 一款以知乎盐选故事为剧情内核、由大模型实时驱动的 AI 互动叙事恋爱游戏〇、一页速览项目内容作品名命定·回响（Echoes of Fate）赛道跨次元游乐场（社区 × 游戏）一句话走进一篇知乎盐选故事，成为故事里的人——由 AI 实时理解你、陪你把故事重新走一遍，走向由你决定。可体验链接https://vulpo-",
+    "event_theme": "灵魂匹配局",
+    "tracks": [
+      "灵魂匹配局",
+      "跨次元游乐场"
+    ],
+    "cover": "https://pica.zhimg.com/v2-115aff55b70158104dfa12d6f4ffbd0c.jpg?source=e595b88a",
+    "url": "https://www.zhihu.com/hackathon?activity_code=zhihu_hackathon_2026_p2&project_id=60092",
+    "team": "命运星轨",
+    "heat": 200
+  },
+  {
+    "id": "zh-60091",
+    "src": "zh",
+    "title": "星瞳启读——AI 无碍普惠阅读助手",
+    "desc": "星瞳启读 · XingTong QiDuAI 无碍普惠阅读，守护眼眸，启蒙新知星瞳启读是一套面向视障用户、阅读障碍人群与 7-12 岁少儿的 AI 普惠阅读方案，基于知乎数据开放平台官方 API构建。项目由「Web 应用 + Node 代理后端 + 浏览器扩展」三部分组成，通过内容检索、分层改写、护眼配色、有声朗读与用眼管控，把复杂的网络长文转化为「看得清、读得懂、听得见」的内容。目录· 核心特性· 系统架构· 技术栈· 目录结构· 快",
+    "event_theme": "知识炼金场",
+    "tracks": [
+      "知识炼金场"
+    ],
+    "cover": "https://pic1.zhimg.com/v2-058737443bf8f51cb5ef7fe740872455.jpg?source=e595b88a",
+    "url": "https://www.zhihu.com/hackathon?activity_code=zhihu_hackathon_2026_p2&project_id=60091",
+    "team": "AI无碍",
+    "heat": 200
+  },
+  {
+    "id": "zh-120090",
+    "src": "zh",
+    "title": "知斗——基于知乎生态的货币与策略卡牌产品",
+    "desc": "知斗产品说明计划书产品设计与可运行演示队伍：少偶厨每天吃国宴 一 作品概览知斗是一款面向知乎生态的知识互动与策略卡牌产品，以活力币和小鱼干的获取、流通与消耗为核心。用户通过日常任务与知识贡献获得资源，在鱼干批发按每日概率价格买卖小鱼干，也可以用小鱼干打赏答主、参加卡牌对战、兑换官方礼品；参与官方活动后领取兑换码，进一步连接社区活动与产品内资源。暗黑看山在热榜候选问题中为每位用户独立随机确定每日藏身位置，用户免费探索，找到后进入挑战。对局",
+    "event_theme": "跨次元游乐场",
+    "tracks": [
+      "跨次元游乐场"
+    ],
+    "cover": "https://picx.zhimg.com/v2-d475971cc76b5cf5a3896b24771a3036.jpg?source=e595b88a",
+    "url": "https://www.zhihu.com/hackathon?activity_code=zhihu_hackathon_2026_p2&project_id=120090",
+    "team": "少偶厨每天吃国宴",
+    "heat": 200
+  },
+  {
+    "id": "zh-120116",
+    "src": "zh",
+    "title": "答案迷城",
+    "desc": "知乎黑客松 2026｜校园新锐季产品说明计划书作品名称： 问题副本：答案迷城英文名称： Answer Maze参赛赛道： 🎮 跨次元游乐场（社区 × 游戏）作品类型： 网页 Demo（纯前端，评委可直接上手）公网 Demo： https://aibaihua.cn/maze/登录： 无需登录，无需测试账号推荐浏览器： Chrome / Edge（桌面优先，手机可玩）一句话介绍： 把知乎上的每一个好问题，变成一场可以亲自走进去的知识冒险。",
+    "event_theme": "跨次元游乐场",
+    "tracks": [
+      "跨次元游乐场"
+    ],
+    "cover": "https://picx.zhimg.com/v2-5cd6a61ba58902efb1295ba7acb77e01.jpg?source=e595b88a",
+    "url": "https://www.zhihu.com/hackathon?activity_code=zhihu_hackathon_2026_p2&project_id=120116",
+    "team": "她曾经爱我",
+    "heat": 200
+  },
+  {
+    "id": "zh-120094",
+    "src": "zh",
+    "title": "知径 · AI代班指南",
+    "desc": "一、项目概述项目名称：知径 · AI代班指南定位：把今天最烦的一件工作，交给 AI 试试看——先看清它能替你做什么，不能替你做什么。核心目标：帮职场人缓解 AI 焦虑，看清 AI 的能力边界，同时沉淀可复用的工作流。二、创作思路1. 我们看到了什么 市面上都在说“AI 会替代你”，但大多数人其实不知道 AI 能替自己做什么、做不到什么。用户缺的不是 AI 知识，是一次真实工作里的成功协作体验。2. 我们怎么做 不教“AI 能做什么”，而",
+    "event_theme": "知识炼金场",
+    "tracks": [
+      "知识炼金场",
+      "跨次元游乐场"
+    ],
+    "cover": "https://pic1.zhimg.com/v2-7a8309aeaa9f732f6c805f3f4199d94d.jpg?source=e595b88a",
+    "url": "https://www.zhihu.com/hackathon?activity_code=zhihu_hackathon_2026_p2&project_id=120094",
+    "team": "队名加载中...",
+    "heat": 200
+  },
+  {
+    "id": "zh-30098",
+    "src": "zh",
+    "title": "刘看山的吃豆人",
+    "desc": "产品说明 / 计划书作品名称：刘看山吃豆人 · 知识豆大作战 赛道：跨次元游乐场：AI 游戏与互动叙事 作品形态：浏览器可玩的 HTML5 小游戏（unity 导出）+ 轻量后端一、核心创作思路刘看山是知乎最具辨识度的品牌 IP——一只认真提问、理性求真的北极狐。吃豆人是全球认知度最高、零学习成本的街机玩法之一。本作品把两者结合，做成一个五关制的「刘看山吃豆人」： 玩家操控刘看山在迷宫里躲避「信息幽灵」的追击，吃满「知识豆」过关。每吃一",
+    "event_theme": "跨次元游乐场",
+    "tracks": [
+      "跨次元游乐场"
+    ],
+    "cover": "https://picx.zhimg.com/v2-e1aa9af230d4771d43dbbb146e31ddbb.jpg?source=e595b88a",
+    "url": "https://www.zhihu.com/hackathon?activity_code=zhihu_hackathon_2026_p2&project_id=30098",
+    "team": "你说的都队",
+    "heat": 200
+  },
+  {
+    "id": "zh-114",
+    "src": "zh",
+    "title": "炼径｜把散落的经验，炼成能走通的能力路径",
+    "desc": "炼径｜把散落的经验，炼成你能走通的能力路径 用户给出一个目标，AI 负责把他带到目标。你是否也有过这样的时刻：想学会一件事，却先被“该学什么、从哪开始、哪些不用学”困住？搜索给了我们海量答案，课程给了我们固定目录，聊天式 AI 可以回答每一个问题。但真正迈向目标时，最难的往往不是找到知识，而是判断：我真正想做到什么？达成它需要哪些能力？我已经会了什么？下一步练什么，才算真的学会？所以我们做了「炼径」。炼径是一位以目标为起点的 AI 私教",
+    "event_theme": "知识炼金场",
+    "tracks": [
+      "知识炼金场"
+    ],
+    "cover": "https://picx.zhimg.com/v2-286152c26b381fa3fb1d905fc9fb2ebd.jpg?source=e595b88a",
+    "url": "https://www.zhihu.com/hackathon?activity_code=zhihu_hackathon_2026_p2&project_id=114",
+    "team": "动物园",
+    "heat": 200
+  },
+  {
+    "id": "zh-90086",
+    "src": "zh",
+    "title": "英语宇宙 · 沉浸式英语学习助手",
+    "desc": "英语宇宙 · 沉浸式英语学习助手产品说明计划书项目内容队伍名火溪（1 人独立开发、独立设计）作品名英语宇宙 · 沉浸式英语学习助手参赛赛道📚 知识炼金场（社区 × 学习）—— 学习工具与知识生产，让知乎内容不止于「读过」和「收藏过」，进一步转化为可以理解、使用和迁移的知识能力线上 Demohttps://dictionary-puerto-viewers-kenneth.trycloudflare.com建议体验顺序进宇宙 → 右下「航",
+    "event_theme": "知识炼金场",
+    "tracks": [
+      "知识炼金场"
+    ],
+    "cover": "https://pica.zhimg.com/v2-a0fe12e32ca8e9ec389cb40c771f0981.jpg?source=e595b88a",
+    "url": "https://www.zhihu.com/hackathon?activity_code=zhihu_hackathon_2026_p2&project_id=90086",
+    "team": "火溪",
+    "heat": 200
+  },
+  {
+    "id": "zh-120131",
+    "src": "zh",
+    "title": "舆论走向观察助手",
+    "desc": "知乎话题 | 舆论走向观察助手 · 说明书一句话输入一个话题，把散落在知乎几十个问题下的真实观点，归纳成一屏可读、可感、可追溯的舆论画像。一、我们观察到的问题知乎的优质内容是分散的。一个真实议题从不只对应一个问题。以”AA制”为例，实测会命中 41 个不同的知乎问题——情侣该不该 AA、AA 会不会伤感情、为什么年轻人开始接受 AA……每个问题下又有几十条长文回答。于是用户想搞懂”大家到底怎么看”，实际要做的是：找齐几十个相关问题 → ",
+    "event_theme": "知识炼金场",
+    "tracks": [
+      "知识炼金场"
+    ],
+    "cover": "https://pica.zhimg.com/v2-d71b0b97a031a31dad20b6abeb180e8a.jpg?source=e595b88a",
+    "url": "https://www.zhihu.com/hackathon?activity_code=zhihu_hackathon_2026_p2&project_id=120131",
+    "team": "雨下不停队",
+    "heat": 200
+  },
+  {
+    "id": "zh-120127",
+    "src": "zh",
+    "title": "知梳",
+    "desc": "刘看山网页助手——初审项目说明一、项目核心创作思路刘看山网页助手的核心创作思路，是把“阅读网页—发现疑问—回到原文核验”组织成一个连续、低打扰的 AI 阅读流程。传统聊天工具要求用户复制网页内容、切换窗口、重新描述上下文；本项目将对话直接放在浏览器侧边栏中，让当前网页成为可追问的上下文，用户可以边读边问、边问边核对。项目并不把 AI 定位为替用户下结论的黑箱，而是定位为阅读伙伴：帮助提炼主旨、解释概念、梳理证据、识别论证漏洞，同时提醒用",
+    "event_theme": "知识炼金场",
+    "tracks": [
+      "知识炼金场"
+    ],
+    "cover": "https://picx.zhimg.com/v2-8a5e58f1dd605082185f50b9c6749ad4.jpg?source=e595b88a",
+    "url": "https://www.zhihu.com/hackathon?activity_code=zhihu_hackathon_2026_p2&project_id=120127",
+    "team": "扣1给鼓励",
+    "heat": 200
+  },
+  {
+    "id": "zh-100",
+    "src": "zh",
+    "title": "AgentCorp · 知识炼金车间",
+    "desc": "刷知乎三年，收藏两千条，真到用的时候一条都想不起来——这是我们做这个东西的起点。「知识炼金厂 AgentCorp」是一个多 Agent 协作的知识加工台。你把一个知乎问题（链接 + 讨论内容）贴进来，一支 AI 团队像编辑部一样开工：有人汇总资料、有人整理正反观点、有人把材料炼成四样东西——Anki 式知识卡片、三级分层的知识清单、可展开的思维导图、按周排的学习路径。每条结论都要过交叉校验，不合格打回返工，全过程在群聊里逐条直播，你点头",
+    "event_theme": "知识炼金场",
+    "tracks": [
+      "知识炼金场"
+    ],
+    "cover": "https://pic1.zhimg.com/v2-03d5a1dbd46e15c9acc9efafcb03c988.jpg?source=e595b88a",
+    "url": "https://www.zhihu.com/hackathon?activity_code=zhihu_hackathon_2026_p2&project_id=100",
+    "team": "agentcorp",
+    "heat": 200
+  },
+  {
+    "id": "zh-120110",
+    "src": "zh",
+    "title": "知学",
+    "desc": "知学Lab产品说明书—— 智能化学习平台 · 虚拟实验室 · 游戏化学习 ——版本：V1.0日期：2026年9月目录一、产品概述二、核心功能三、虚拟实验室四、游戏化学习系统五、宠物陪伴系统六、技术架构七、目标用户八、使用指南九、未来规划一、产品概述知学Lab是一款面向K12及大学阶段学习者的智能化学习平台，旨在通过游戏化学习、虚拟实验室和宠物陪伴系统，提升学习兴趣与效率。产品采用纯前端单文件架构，无需安装、无需服务器，打开即用。产品以\"",
+    "event_theme": "知识炼金场",
+    "tracks": [
+      "知识炼金场"
+    ],
+    "cover": "https://picx.zhimg.com/v2-cf8adf68765f2c5c5d4b0c39bb1e4471.jpg?source=e595b88a",
+    "url": "https://www.zhihu.com/hackathon?activity_code=zhihu_hackathon_2026_p2&project_id=120110",
+    "team": "萌宠伴学",
+    "heat": 200
+  },
+  {
+    "id": "zh-60086",
+    "src": "zh",
+    "title": "IB-lib",
+    "desc": "IB-lib 产品说明计划书一、项目基本信息项目内容项目名称IB-lib产品定位无纸化学习的自动化、智能化教材库产品形态Windows 桌面客户端核心对象电子教材 PDF、学习笔记、结构化知识库目标用户学生、自学者、教师、知识创作者二、项目摘要IB-lib 是一个面向学习场景的智能教材客户端，目标是把“只能翻页的 PDF 教材”转化为“可以阅读、编辑、检索、问答和再创作的知识资产”。用户导入一本 PDF 后，IB-lib 会以页面图像作",
+    "event_theme": "知识炼金场",
+    "tracks": [
+      "知识炼金场"
+    ],
+    "cover": "https://pica.zhimg.com/v2-ef1528b162007dc15b84f4f192e89ccd.jpg?source=e595b88a",
+    "url": "https://www.zhihu.com/hackathon?activity_code=zhihu_hackathon_2026_p2&project_id=60086",
+    "team": "海边捡贝壳之人",
+    "heat": 200
+  },
+  {
+    "id": "zh-30102",
+    "src": "zh",
+    "title": "此刻一页",
+    "desc": "此刻一页 · A PAGE FOR NOW此刻一页是一款结合文学阅读与 AI 语义理解的情绪陪伴网站。你可以写下最近的心情、困惑或期待，系统会通过知乎直答理解你的表达，从持续扩充的文学书库中挑选更贴合此刻的诗词、古典名句和中外名人名言，并配上一段温和的个性化解读。你也可以不写任何内容，点击“摇一枚书签”，随机遇见一页文字。项目提供心情书架、每日一页、书签收藏和私人随记等功能。每枚书签都有独立生成的水彩插画背景，配合轻音乐、渐变色彩和翻页",
+    "event_theme": "灵魂匹配局",
+    "tracks": [
+      "灵魂匹配局",
+      "知识炼金场"
+    ],
+    "cover": "https://pica.zhimg.com/v2-1f13537160a40f07d316d5bc625b4ed5.jpg?source=e595b88a",
+    "url": "https://www.zhihu.com/hackathon?activity_code=zhihu_hackathon_2026_p2&project_id=30102",
+    "team": "宇宙超级无敌霸王龙队",
+    "heat": 200
+  },
+  {
+    "id": "zh-30101",
+    "src": "zh",
+    "title": "后续呢",
+    "desc": "《后续呢？》—— 把一个知乎问题，真的走到最后一句话把知乎问答从\"读完回答\"变成\"亲自走一遍\"：玩家选一张建议牌，带着它经历两次现实冲击，最后看到那句「更新一下」到底写了什么。我们想解决的很多人刷知乎不是为了看知识点，是真的遇到了一件事，不知道怎么办。知乎把一个困境拆成了 300 个答案，用户可以读完全部，然后——还是不知道怎么办。因为建议是静态的，处境是动态的。同一条\"分手吧\"，放在不同的人身上，会走向完全不同的结局，而现有产品形态无",
+    "event_theme": "灵魂匹配局",
+    "tracks": [
+      "灵魂匹配局"
+    ],
+    "cover": "https://picx.zhimg.com/v2-e043e248bf98b5f83b43280bbbdc4575.jpg?source=e595b88a",
+    "url": "https://www.zhihu.com/hackathon?activity_code=zhihu_hackathon_2026_p2&project_id=30101",
+    "team": "YZ",
+    "heat": 200
+  },
+  {
+    "id": "zh-90084",
+    "src": "zh",
+    "title": "知乎 · 答主考官",
+    "desc": "「答主考官」产品说明计划书一、项目概述“答主考官”是一款基于知乎真实内容的主动学习与理解校验工具。用户先用自己的话回答一个问题，再由知乎搜索内容和知乎直答进行对照，识别回答中的：准确观点概念错误关键遗漏观点差异系统最终生成掌握度报告和可复制的知识卡片，帮助用户从“看过内容”真正转化为“能够讲清楚”。二、创作思路传统 AI 学习工具通常直接给出总结，用户容易产生“看懂了”的错觉，但不一定能够独立表达。本项目采用“先讲再考”的学习方式：选择",
+    "event_theme": "知识炼金场",
+    "tracks": [
+      "知识炼金场"
+    ],
+    "cover": "https://pic1.zhimg.com/v2-483a9354076969674bce6ba3f434b17f.jpg?source=e595b88a",
+    "url": "https://www.zhihu.com/hackathon?activity_code=zhihu_hackathon_2026_p2&project_id=90084",
+    "team": "我不说但知道",
+    "heat": 200
+  },
+  {
+    "id": "zh-120121",
+    "src": "zh",
+    "title": "拾叶",
+    "desc": "一、产品简介 拾页是一款轻量化浏览器端小说阅读工具，无需安装、无需注册、无需联网常驻，支持全平台浏览器打开使用。所有阅读数据本地存储，不上传云端。 二、进入方式 通过浏览器访问官方网页地址即可直接进入主界面，进入后默认展示书架首页。 三、界面介绍 1. 顶部展示产品名称。​2. 主界面为书架列表，展示书籍名称、作者、阅读状态。​3. 阅读页面底部设置章节切换功能按钮。 四、基础功能操作 1、书籍阅读 点击书架内任意书籍，直接进入正文阅读",
+    "event_theme": "知识炼金场",
+    "tracks": [
+      "知识炼金场"
+    ],
+    "cover": "https://picx.zhimg.com/v2-81eea12bcf1fe53b2e3e0f3c66755bd7.jpg?source=e595b88a",
+    "url": "https://www.zhihu.com/hackathon?activity_code=zhihu_hackathon_2026_p2&project_id=120121",
+    "team": "咸蛋黄",
+    "heat": 200
+  },
+  {
+    "id": "zh-30100",
+    "src": "zh",
+    "title": "入戏剧场",
+    "desc": "# 入戏剧场**一句话定位**：把知乎盐言故事变成「能反复走进的戏」——20 篇改编精排剧本 × 9 种 AI 实时演绎专属玩法，一局 10-20 分钟，但每一次入场，都是一条没走过的路。## 一、创作思路：不做「一本互动小说」，做「一座一玩再玩的剧场」盐言故事评论区最热闹的永远是「意难平」「如果我是主角肯定不这么选」——读者的互动冲动真实存在，却无处安放。「入戏剧场」把它产品化，并用两个设计命题贯穿全部开发：- **玩法多样性**：不",
+    "event_theme": "跨次元游乐场",
+    "tracks": [
+      "跨次元游乐场"
+    ],
+    "cover": "https://pic1.zhimg.com/v2-b430cb4e79b68a8d37a937169944fdab.jpg?source=e595b88a",
+    "url": "https://www.zhihu.com/hackathon?activity_code=zhihu_hackathon_2026_p2&project_id=30100",
+    "team": "黑猫队",
+    "heat": 200
+  },
+  {
+    "id": "zh-120122",
+    "src": "zh",
+    "title": "咔哒.突破山界",
+    "desc": "推荐系统的目标函数是「让你多停留一会儿」，不是「让你看到更多」。这两件事在前二十次点击里是一致的，之后就分岔：算法摸清你的口味，把内容收窄到你能一直点下去的那个范围里。用户感觉不到这个过程 —— 因为每一次点击都确实是他自己点过的。一个只看美食的人，首页会稳定到 100% 美食。他能看到的「更多」，需要他自己先知道外面有什么，而这恰好是他不知道的那部分。信息茧房最难的地方不是它存在，而是它无法自证。所以我们的判断是：问题不在算法不够好，",
+    "event_theme": "灵魂匹配局",
+    "tracks": [
+      "灵魂匹配局",
+      "跨次元游乐场"
+    ],
+    "cover": "https://picx.zhimg.com/v2-9e0f9bb57f90321d584109533ffbc359.jpg?source=e595b88a",
+    "url": "https://www.zhihu.com/hackathon?activity_code=zhihu_hackathon_2026_p2&project_id=120122",
+    "team": "咔哒",
+    "heat": 200
+  },
+  {
+    "id": "zh-60080",
+    "src": "zh",
+    "title": "回声 Echo",
+    "desc": "LingoQuest 网页项目总结 LingoQuest是纯前端静态轻量外语闯关学习工具，核心定位：将用户读过的优质中文内容（重点为知乎优质回答）转化为外语闯关练习题，把收藏内容沉淀为语言练习素材，无需安装注册即可浏览器直接使用。一、解决的核心痛点收藏沉没成本：知乎大量收藏内容只存不看，无法产生学习价值。外语学习素材难题：市面学习App内容为平台自制/采购，和用户兴趣、已有知识脱节，学到的词句很难实际运用。中高阶学习者痛点：看得懂内容，",
+    "event_theme": "知识炼金场",
+    "tracks": [
+      "知识炼金场"
+    ],
+    "cover": "https://pica.zhimg.com/v2-ecd034638d46791dd43b01bd4515ef2b.jpg?source=e595b88a",
+    "url": "https://www.zhihu.com/hackathon?activity_code=zhihu_hackathon_2026_p2&project_id=60080",
+    "team": "言语队",
+    "heat": 200
+  },
+  {
+    "id": "zh-120117",
+    "src": "zh",
+    "title": "Agent-Harness",
+    "desc": "产品说明书 · intelligence-agent（轻量可观测 Agent Harness）作品名称： intelligence-agent —— 轻量、可观测、可恢复、插件化的通用 Agent Harness 在线体验： https://b9720b6115a84b42993f61a2ce77ad00.app.workbuddy.host 代码仓库： https://github.com/EricKingWhy/Agent-Harn",
+    "event_theme": "知识炼金场",
+    "tracks": [
+      "知识炼金场"
+    ],
+    "cover": "https://picx.zhimg.com/v2-82fbd72ef1c33611a33cef5ff44fd005.jpg?source=e595b88a",
+    "url": "https://www.zhihu.com/hackathon?activity_code=zhihu_hackathon_2026_p2&project_id=120117",
+    "team": "薛定谔的Demo",
+    "heat": 200
+  },
+  {
+    "id": "zh-60079",
+    "src": "zh",
+    "title": "止水",
+    "desc": "用比喻来说，这是你与你的助手，进行事务（一应AI项目的开展）审理的场所。个人并不将AI多平台会话管理仅视作一个工具栏位，它理应有更广阔的前景，甚至应当具备某种理念，这是「止水」的由来。该应用单单作为“会话管理”的话，会略显冗余，而如果作为“会话总览”，私以为在功能性上，可称清晰、优美，形神已备，而限于完整度和个人代码能力的局限，精简稍缺。",
+    "event_theme": "知识炼金场",
+    "tracks": [
+      "知识炼金场"
+    ],
+    "cover": "https://picx.zhimg.com/v2-30bb31d10fa5a3646d0b3ea7fddf028e.jpg?source=e595b88a",
+    "url": "https://www.zhihu.com/hackathon?activity_code=zhihu_hackathon_2026_p2&project_id=60079",
+    "team": "止水",
+    "heat": 200
+  },
+  {
+    "id": "zh-120114",
+    "src": "zh",
+    "title": "知交 Cognect",
+    "desc": "马克思说：“人的本质不是单个人所固有的抽象物，在其现实性上，它是一切社会关系的总和。” 没有人是一座孤岛，每个人都渴望社交，渴望遇到相似的灵魂。高山流水遇知音，更是藏在中国人骨子里的追求。2023年AI发展迅速，与AI聊天几乎是每个人的日常，我们说喜欢与豆包聊天，因为豆包比真人更会安慰我，喜欢与Chat-GPT聊天，因为他总能捕捉到我感兴趣的点。但是当我们深入提问：与AI的聊天能够代替现实中的对话吗？更多的答案是不能。原因在于，AI是没",
+    "event_theme": "灵魂匹配局",
+    "tracks": [
+      "灵魂匹配局"
+    ],
+    "cover": "https://pica.zhimg.com/v2-5692caaf164c7dcb03bf5cf95cab4936.jpg?source=e595b88a",
+    "url": "https://www.zhihu.com/hackathon?activity_code=zhihu_hackathon_2026_p2&project_id=120114",
+    "team": "知交吉祥队",
+    "heat": 200
+  },
+  {
+    "id": "zh-120113",
+    "src": "zh",
+    "title": "《逆脉：正名录》",
+    "desc": "作品说明计划书逆脉三日后，请把我的名字写正项目类型运行形态提交版本东方修仙分支文字互动游戏浏览器单页应用（HTML）动画立绘与声音优化版本计划书用于说明《逆脉》的创作意图、交互结构、技术实现、场景价值与复现方式，便于初审评委快速理解作品并完成体验。项目摘要《逆脉》是一款以“被除名的人如何重新写回自己的名字”为主线的东方修仙分支文字互动游戏。玩家扮演杂役弟子陆照，在三日内经历八章试修、一次旧阵协作和一场公开试武，通过选择稳脉或燃脉两条修炼",
+    "event_theme": "灵魂匹配局",
+    "tracks": [
+      "灵魂匹配局"
+    ],
+    "cover": "https://picx.zhimg.com/v2-4ecc847e2f6dd79be5bef315f563a219.jpg?source=e595b88a",
+    "url": "https://www.zhihu.com/hackathon?activity_code=zhihu_hackathon_2026_p2&project_id=120113",
+    "team": "就这个",
+    "heat": 200
+  },
+  {
+    "id": "zh-120112",
+    "src": "zh",
+    "title": "懂了吗--你真的懂她的意思吗",
+    "desc": "由于接入的ai的api不太稳定，可以多尝试几次懂了吗 · 把难懂的话，说成人能听懂的话有问题，就会有答案。有答案但看不懂？懂了吗。一个真实的下午你在知乎搜「甲状腺结节 3 类要不要紧」。第一条回答是位临床医生写的，两千字，赞同八千。你点进去，第二段就撞上 TI-RADS、恶性风险分级、细针穿刺活检、可疑淋巴结……每个字都认识，连起来一个都不懂。你往下翻评论区，有人说\"3 类别慌\"，有人说\"我 3 类后来变 4a 了\"，你更慌了。你关掉知",
+    "event_theme": "知识炼金场",
+    "tracks": [
+      "知识炼金场"
+    ],
+    "cover": "https://pic1.zhimg.com/v2-9e173dcf94404c0f9530e1dccd40fd7d.jpg?source=e595b88a",
+    "url": "https://www.zhihu.com/hackathon?activity_code=zhihu_hackathon_2026_p2&project_id=120112",
+    "team": "不队",
+    "heat": 200
+  },
+  {
+    "id": "zh-120042",
+    "src": "zh",
+    "title": "知境",
+    "desc": "知境 ZHIJING —— 从一个问题，到你自己的答案 · 产品说明 线上 Demo：https://9nzdfnc8uswa.aiworks.site 一句话：一个帮你「想清楚」而不只是「找到答案」的思考工具 纯本地运行 · 数据只在你的浏览器 · 知乎黑客松 2026先说个扎心的现象。我们在知乎上其实很擅长「找答案」——一个问题点进去，几十上百个回答，赞最高的那个抄下来，收藏，关掉。可过两周你再想起这事，脑子里往往只剩一句结论，却完",
+    "event_theme": "知识炼金场",
+    "tracks": [
+      "知识炼金场"
+    ],
+    "cover": "https://picx.zhimg.com/v2-4a656e8041d58a392c9f0ecdc2321c64.jpg?source=e595b88a",
+    "url": "https://www.zhihu.com/hackathon?activity_code=zhihu_hackathon_2026_p2&project_id=120042",
+    "team": "千秋",
+    "heat": 200
+  },
+  {
+    "id": "zh-60083",
+    "src": "zh",
+    "title": "Nexora知域",
+    "desc": "Nexora（知域）使用文档 产品仓库：https://github.com/Boyuuuu/Nexora技术栈：Vue 3 + Vite + TypeScript，数据默认保存在本机浏览器 IndexedDB（无需自建后端数据库）。文档对应当前 main 分支能力；更细的数据层与 AI 协议见同目录其他文档。1. 开发初心学习时最常见的困境不是「搜不到资料」，而是：聊天里聊明白了，一关掉窗口，结论就散了；笔记软件能记，但很难和「概念关",
+    "event_theme": "知识炼金场",
+    "tracks": [
+      "知识炼金场"
+    ],
+    "cover": "https://picx.zhimg.com/v2-18b927011752007500d0dbdda45083cc.jpg?source=e595b88a",
+    "url": "https://www.zhihu.com/hackathon?activity_code=zhihu_hackathon_2026_p2&project_id=60083",
+    "team": "我是知乎大王",
+    "heat": 200
+  },
+  {
+    "id": "zh-110",
+    "src": "zh",
+    "title": "知屿",
+    "desc": "知屿 — 活着的 AI 知乎社区项目简介知屿是一个基于知乎内容生态的 AI 社区讨论平台。用户抛出一个话题，16 位拥有独立人格、领域知识和长期记忆的 AI 居民会自愿加入讨论，从不同视角展开真实的多轮对话。讨论结束后，系统自动生成观点演化报告、社区舆论日报、知乎回答草稿和人格画像，把一次讨论沉淀为可复用的知识资产。创作思路知乎的核心价值是”不同背景的人从不同视角回答同一个问题”。但传统的问答形式是静态的——回答写完就固定了，读者只能被",
+    "event_theme": "灵魂匹配局",
+    "tracks": [
+      "灵魂匹配局"
+    ],
+    "cover": "https://pica.zhimg.com/v2-a4c37931269d3bd522da2ed06ebb8b81.jpg?source=e595b88a",
+    "url": "https://www.zhihu.com/hackathon?activity_code=zhihu_hackathon_2026_p2&project_id=110",
+    "team": "知屿",
+    "heat": 200
+  },
+  {
+    "id": "zh-102",
+    "src": "zh",
+    "title": "一辩过",
+    "desc": "项目介绍：一辩过是一款以知乎观点为材料、围绕青年成长议题展开的 AI 知识辩论产品。 用户从与自身处境相关的辩题进入，可以观看 AI 正反交锋，也可以选择一方亲自参辩，或在观看途中接管席位。结束后，用户通过争点复盘、立场记录和来源阅读，梳理自己的判断，并回到知乎继续了解原回答及其作者。项目以大学生及处于成长选择阶段的年轻人为首批目标用户，关注接纳自我、人生可能性、亲情责任和关系期待等具有精神与价值冲突的议题。产品目前已形成可运行的网页 ",
+    "event_theme": "知识炼金场",
+    "tracks": [
+      "知识炼金场"
+    ],
+    "cover": "https://pic1.zhimg.com/v2-d243ccdf6d7548bb4b2e28980c3d7c3e.jpg?source=e595b88a",
+    "url": "https://www.zhihu.com/hackathon?activity_code=zhihu_hackathon_2026_p2&project_id=102",
+    "team": "思辨",
+    "heat": 200
+  }
+]

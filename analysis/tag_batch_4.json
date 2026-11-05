@@ -1,0 +1,1473 @@
+[
+  {
+    "id": "pr-AfJYZQKslDpcDKI",
+    "src": "hm",
+    "title": "MCP^2",
+    "desc": "Your Personal AI Assistant Ecosystem based on a cracked MCP",
+    "theme": "",
+    "tracks": [
+      "Education"
+    ],
+    "tags": [
+      "Education",
+      "Windsurf Challenge",
+      "Wispr: Yap ur App",
+      "Lica Challenge",
+      "Anthropic: Best Use Of Claude",
+      "YC Challenge: Challenge an Iconic YC Company with AI",
+      "Interaction: Best MCP Automation"
+    ]
+  },
+  {
+    "id": "pr-k13DLUcqHhpsGae",
+    "src": "hm",
+    "title": "MEDIdata",
+    "desc": "A centralized system that bridges hospitals and senior homes through secure patient identification. Our multi-agent AI assists doctors in achieving accurate diagnostics while respecting their clinical intuition, ensuring seamless care continuity.",
+    "theme": "",
+    "tracks": [
+      "Healthcare"
+    ],
+    "tags": [
+      "Healthcare",
+      "Fetch.ai: Bridge Intent and Action: Build AI Agents That Think, Plan, and Deliver",
+      "Windsurf Challenge",
+      "YC Challenge: Challenge an Iconic YC Company with AI"
+    ]
+  },
+  {
+    "id": "pr-wbC5V5JvDWItwHb",
+    "src": "hm",
+    "title": "MRB3",
+    "desc": "A gamified experience of learning Informatics",
+    "theme": "",
+    "tracks": [
+      "Education"
+    ],
+    "tags": [
+      "Education",
+      "Mentra Challenge",
+      "Cerebras: Best Use of the Cerebras API"
+    ]
+  },
+  {
+    "id": "pr-IJlYOrIwqgMOrjS",
+    "src": "hm",
+    "title": "Maestro",
+    "desc": "Touchless musical interface",
+    "theme": "",
+    "tracks": [
+      "Beginner"
+    ],
+    "tags": [
+      "Beginner",
+      "Suno: Best Musical Hack"
+    ]
+  },
+  {
+    "id": "pr-WeoYdUHHk82VZRq",
+    "src": "hm",
+    "title": "Marvis",
+    "desc": "An AI-powered handyman, through smart glasses running on MentraOS.",
+    "theme": "",
+    "tracks": [
+      "Beginner"
+    ],
+    "tags": [
+      "Beginner",
+      "Anthropic: Best Use Of Claude",
+      "Mentra Challenge",
+      "Cerebras: Best Use of the Cerebras API"
+    ]
+  },
+  {
+    "id": "pr-h7TdexXdN5eCcFz",
+    "src": "hm",
+    "title": "Med Triage",
+    "desc": "We built a medical triage website that lets patients report symptoms before arrival, assigns an urgency score, and gives doctors a real-time dashboard to prioritize care and cut Er times.",
+    "theme": "",
+    "tracks": [
+      "Beginner"
+    ],
+    "tags": [
+      "Beginner"
+    ]
+  },
+  {
+    "id": "pr-5DWfgyGuRuaJot4",
+    "src": "hm",
+    "title": "MedPass",
+    "desc": "AI-powered EHR Manager",
+    "theme": "",
+    "tracks": [
+      "Healthcare"
+    ],
+    "tags": [
+      "Healthcare",
+      "Anthropic: Best Use Of Claude"
+    ]
+  },
+  {
+    "id": "pr-y8oPX42R8H5Z0Fq",
+    "src": "hm",
+    "title": "MediTrack",
+    "desc": "A smart, hospital-first inventory platform",
+    "theme": "",
+    "tracks": [
+      "Healthcare"
+    ],
+    "tags": [
+      "Healthcare",
+      "Warp: Best Financial Visualization Agent",
+      "EigenCloud Challenge #1: Build a Domain-Specific AI Judge",
+      "Rox Challenge",
+      "Arrowstreet: Best Graph Visualization Hack",
+      "Cerebras: Best Use of the Cerebras API"
+    ]
+  },
+  {
+    "id": "pr-1QcxKZORkwdZrki",
+    "src": "hm",
+    "title": "Melolingo",
+    "desc": "Learn the language, feel the music! This website can help you learn your favorite new language with any song you can imagine.",
+    "theme": "",
+    "tracks": [
+      "Education"
+    ],
+    "tags": [
+      "Education",
+      "Suno: Best Musical Hack"
+    ]
+  },
+  {
+    "id": "pr-JY27X7HPkEeNHV6",
+    "src": "hm",
+    "title": "MementoAI",
+    "desc": "Introducing MementoAI, your ultimate recruiting ally for high-speed networking. At career fairs, conferences, and meetups, MementoAI makes sure no top candidate slips through the cracks. Using smart glasses or your phone, it instantly captures faces, conversations, and context so",
+    "theme": "",
+    "tracks": [
+      "Education"
+    ],
+    "tags": [
+      "Education",
+      "Windsurf Challenge",
+      "Rox Challenge",
+      "Anthropic: Best Use Of Claude",
+      "Mentra Challenge",
+      "Extraordinary: Deep Research Challenge"
+    ]
+  },
+  {
+    "id": "pr-9KSWItcYPXJIkdZ",
+    "src": "hm",
+    "title": "Mementor",
+    "desc": "Agentic Aid for Dementia Patients",
+    "theme": "",
+    "tracks": [
+      "Healthcare"
+    ],
+    "tags": [
+      "Healthcare",
+      "Windsurf Challenge",
+      "Wispr: Yap ur App",
+      "Anthropic: Best Use Of Claude",
+      "Interaction: Best MCP Automation"
+    ]
+  },
+  {
+    "id": "pr-J0wqDmwPR3QcxZu",
+    "src": "hm",
+    "title": "MentraMidi",
+    "desc": "Our project uses the Mentra smart glasses to live stream video in real time. The video feed is processed to track one hand, and based on its movements using pose estimation, the system maps finger positions to notes on a piano scale ranging from C4 to F4. In essence, the camera f",
+    "theme": "",
+    "tracks": [
+      "Entertainment"
+    ],
+    "tags": [
+      "Entertainment",
+      "Suno: Best Musical Hack",
+      "Mentra Challenge"
+    ]
+  },
+  {
+    "id": "pr-jSDCYnMXJFk7OG9",
+    "src": "hm",
+    "title": "Mercury",
+    "desc": "Voice-first, Energy-Resilient Smart-Home Multi-Agent System",
+    "theme": "",
+    "tracks": [
+      "Sustainability"
+    ],
+    "tags": [
+      "Sustainability",
+      "Fetch.ai: Bridge Intent and Action: Build AI Agents That Think, Plan, and Deliver",
+      "Windsurf Challenge",
+      "Wispr: Yap ur App",
+      "Rox Challenge",
+      "Anthropic: Best Use Of Claude",
+      "YC Challenge: Challenge an Iconic YC Company with AI",
+      "Infosys: Carbon-Conscious Intelligence – Building Smarter AI with a Smaller Footprint",
+      "Interaction: Best MCP Automation"
+    ]
+  },
+  {
+    "id": "pr-p2eQedFQNbO7J2w",
+    "src": "hm",
+    "title": "Mijiji",
+    "desc": "Sell anything online, easier than ever—with just a text to Poke!",
+    "theme": "",
+    "tracks": [
+      "General"
+    ],
+    "tags": [
+      "General",
+      "Anthropic: Best Use Of Claude",
+      "Interaction: Best MCP Automation"
+    ]
+  },
+  {
+    "id": "pr-i58Hvu0XxiFuJN9",
+    "src": "hm",
+    "title": "Minuet",
+    "desc": "Minuet is a web-app that combines voice journaling, AI-powered sentiment analysis, and music generation to support emotional well-being. Users record their voice as a daily journal, and the system not only listens but also responds with personalized reflections and soothing music",
+    "theme": "",
+    "tracks": [
+      "Beginner"
+    ],
+    "tags": [
+      "Beginner",
+      "Suno: Best Musical Hack",
+      "Fetch.ai: Bridge Intent and Action: Build AI Agents That Think, Plan, and Deliver",
+      "Wispr: Yap ur App",
+      "Anthropic: Best Use Of Claude"
+    ]
+  },
+  {
+    "id": "pr-2SrOTvAOq2FGXdP",
+    "src": "hm",
+    "title": "Mirage",
+    "desc": "Imagine opening a dense research paper and instantly seeing highlighted keywords with margin notes that capture the core ideas. And all this being something you can trust what you’re skimming without flipping elsewhere because it is embedded directly on top of your PDFs. Mirage m",
+    "theme": "",
+    "tracks": [
+      "Education"
+    ],
+    "tags": [
+      "Education"
+    ]
+  },
+  {
+    "id": "pr-PCbKcSlePEXu1d8",
+    "src": "hm",
+    "title": "ModelMadness",
+    "desc": "Model Madness is an interactive racing platform where two AI agents compete head-to-head using world models. Each agent compresses observations with a VAE, predicts latent dynamics with an MDN-RNN, and acts through a lightweight controller. Users can tune behavioral knobs, like r",
+    "theme": "",
+    "tracks": [
+      "Entertainment"
+    ],
+    "tags": [
+      "Entertainment",
+      "Windsurf Challenge",
+      "Anthropic: Best Use Of Claude",
+      "Infosys: Carbon-Conscious Intelligence – Building Smarter AI with a Smaller Footprint",
+      "Extraordinary: Deep Research Challenge"
+    ]
+  },
+  {
+    "id": "pr-U68oP74umoEO2fk",
+    "src": "hm",
+    "title": "Momentra",
+    "desc": "Momentra turns your day into a Spotify Wrapped–style highlight reel you can relive and share.",
+    "theme": "",
+    "tracks": [
+      "Entertainment"
+    ],
+    "tags": [
+      "Entertainment",
+      "Suno: Best Musical Hack",
+      "Anthropic: Best Use Of Claude",
+      "Mentra Challenge"
+    ]
+  },
+  {
+    "id": "pr-AGs4tVkn0GYqqlE",
+    "src": "hm",
+    "title": "MoodRing Markets",
+    "desc": "Moodring Market is a webapp that conducts financial sentiment analysis to help everyone become a better investor!",
+    "theme": "",
+    "tracks": [
+      "Beginner"
+    ],
+    "tags": [
+      "Beginner",
+      "Fetch.ai: Bridge Intent and Action: Build AI Agents That Think, Plan, and Deliver",
+      "Warp: Best Financial Visualization Agent",
+      "Voloridge Challenge",
+      "EigenCloud Challenge #1: Build a Domain-Specific AI Judge",
+      "Anthropic: Best Use Of Claude"
+    ]
+  },
+  {
+    "id": "pr-TeT0ppk22bzaLzm",
+    "src": "hm",
+    "title": "Multivariate Distribution Parallelism",
+    "desc": "A CUDA-accelerated framework achieving 220× faster mean–variance estimation",
+    "theme": "",
+    "tracks": [
+      "General"
+    ],
+    "tags": [
+      "General",
+      "Voloridge Challenge",
+      "Arrowstreet: Best Graph Visualization Hack"
+    ]
+  },
+  {
+    "id": "pr-sgfkLFBgCMRk9ff",
+    "src": "hm",
+    "title": "Muse-ic Mind",
+    "desc": "EEG brain state based song generation and alerts",
+    "theme": "",
+    "tracks": [
+      "Entertainment"
+    ],
+    "tags": [
+      "Entertainment",
+      "Suno: Best Musical Hack",
+      "Mentra Challenge"
+    ]
+  },
+  {
+    "id": "pr-7dIdh0ZBh0fOtm9",
+    "src": "hm",
+    "title": "Nectar: Gamifying Balance Training",
+    "desc": "Training head stability with real-time audio feedback",
+    "theme": "",
+    "tracks": [
+      "Healthcare"
+    ],
+    "tags": [
+      "Healthcare"
+    ]
+  },
+  {
+    "id": "pr-xAUpRuU3McvfxVM",
+    "src": "hm",
+    "title": "Nest",
+    "desc": "Nest is Dropbox made for the AI-native era. It is a document management platform that integrates file summaries, knowledge graphs, and AI agents for seamless team collaboration.",
+    "theme": "",
+    "tracks": [
+      "General"
+    ],
+    "tags": [
+      "General",
+      "Rox Challenge",
+      "Anthropic: Best Use Of Claude",
+      "YC Challenge: Challenge an Iconic YC Company with AI",
+      "Arrowstreet: Best Graph Visualization Hack"
+    ]
+  },
+  {
+    "id": "pr-fsbwGptWodMWGe5",
+    "src": "hm",
+    "title": "NoRA",
+    "desc": "Your invisible-indetectable pre-, mid-, and post-speech coach ",
+    "theme": "",
+    "tracks": [
+      "General"
+    ],
+    "tags": [
+      "General",
+      "Cerebras: Best Use of the Cerebras API"
+    ]
+  },
+  {
+    "id": "pr-FZisBLkGKXNRcO4",
+    "src": "hm",
+    "title": "Nosu",
+    "desc": "AI Soundtracks for Every Scene",
+    "theme": "",
+    "tracks": [
+      "Entertainment"
+    ],
+    "tags": [
+      "Entertainment",
+      "Suno: Best Musical Hack",
+      "EigenCloud Challenge #1: Build a Domain-Specific AI Judge",
+      "Rox Challenge",
+      "YC Challenge: Challenge an Iconic YC Company with AI"
+    ]
+  },
+  {
+    "id": "pr-pWtJwCjB0kGXt1p",
+    "src": "hm",
+    "title": "NoteWorthy",
+    "desc": "NoteWorthy ",
+    "theme": "",
+    "tracks": [
+      "Education"
+    ],
+    "tags": [
+      "Education",
+      "Suno: Best Musical Hack",
+      "Windsurf Challenge",
+      "Anthropic: Best Use Of Claude"
+    ]
+  },
+  {
+    "id": "pr-yS4lS1wFYdqyOGh",
+    "src": "hm",
+    "title": "Offset",
+    "desc": "Offset is a Next.js web app and Chrome extension that uses FastAPI backend, Claude AI & Cerebras API to analyze Amazon/Walmart/Target products in real-time before & after purchase, calculating delivery carbon footprints and recommending sustainable alternatives with Knot Transact",
+    "theme": "",
+    "tracks": [
+      "Sustainability"
+    ],
+    "tags": [
+      "Sustainability",
+      "Knot: Build a product using Knot's TransactionLink product",
+      "Windsurf Challenge",
+      "Anthropic: Best Use Of Claude",
+      "YC Challenge: Challenge an Iconic YC Company with AI",
+      "Cerebras: Best Use of the Cerebras API"
+    ]
+  },
+  {
+    "id": "pr-wZcTr0blpNiAY9q",
+    "src": "hm",
+    "title": "Ok, Socrates",
+    "desc": "Your real-time, AI-powered presentation coach",
+    "theme": "",
+    "tracks": [
+      "Education"
+    ],
+    "tags": [
+      "Education",
+      "Wispr: Yap ur App"
+    ]
+  },
+  {
+    "id": "pr-dS6XSxg0cX6tbVm",
+    "src": "hm",
+    "title": "OneSearch",
+    "desc": "Redefining file management. Stop searching. Start finding. 30 minutes -> 3 seconds",
+    "theme": "",
+    "tracks": [
+      "General"
+    ],
+    "tags": [
+      "General",
+      "Warp: Best Financial Visualization Agent",
+      "Windsurf Challenge",
+      "Rox Challenge",
+      "Anthropic: Best Use Of Claude",
+      "YC Challenge: Challenge an Iconic YC Company with AI",
+      "Extraordinary: Deep Research Challenge",
+      "Cerebras: Best Use of the Cerebras API"
+    ]
+  },
+  {
+    "id": "pr-QNB1WfrWKgmX4EZ",
+    "src": "hm",
+    "title": "Orato",
+    "desc": "A system that fully utilizes the computer's resources to implement a complete pipeline for real-time speaker diarization.",
+    "theme": "",
+    "tracks": [
+      "General"
+    ],
+    "tags": [
+      "General",
+      "Voloridge Challenge",
+      "Arrowstreet: Best Graph Visualization Hack"
+    ]
+  },
+  {
+    "id": "pr-hmCjsezsCtHuuJr",
+    "src": "hm",
+    "title": "Orcha",
+    "desc": "Automating Red Cross's Blood Donation Events",
+    "theme": "",
+    "tracks": [
+      "Beginner"
+    ],
+    "tags": [
+      "Beginner",
+      "Fetch.ai: Bridge Intent and Action: Build AI Agents That Think, Plan, and Deliver",
+      "Anthropic: Best Use Of Claude"
+    ]
+  },
+  {
+    "id": "pr-Hj74OUBOrbJwzEP",
+    "src": "hm",
+    "title": "Oscar - The Self-Sorting Trash Can ",
+    "desc": "Oscar, our smart trash can, utilizes image recognition to determine where to sort the trash. A user can place their garbage item on top of a plate, and then the camera recognizes the item. The Raspberry Pi categorizes the item as either food waste, recycling, or trash, after whic",
+    "theme": "",
+    "tracks": [
+      "Beginner"
+    ],
+    "tags": [
+      "Beginner"
+    ]
+  },
+  {
+    "id": "pr-w01gQs2r3cCBcFe",
+    "src": "hm",
+    "title": "PaperPlay",
+    "desc": "Our project transforms hand-drawn sketches into fully playable physics-based games. By combining computer vision, a custom-built physics engine, and AI-driven interactions, we built a platform where players can design levels on paper, digitize them, and share them online. Users c",
+    "theme": "",
+    "tracks": [
+      "Entertainment"
+    ],
+    "tags": [
+      "Entertainment",
+      "Warp Dev: Best Developer Tool",
+      "Windsurf Challenge",
+      "Anthropic: Best Use Of Claude",
+      "YC Challenge: Challenge an Iconic YC Company with AI",
+      "Cerebras: Best Use of the Cerebras API",
+      "Modal Challenge"
+    ]
+  },
+  {
+    "id": "pr-10lyxmV7lmcOnli",
+    "src": "hm",
+    "title": "Parallel Alpha: Democratized Market Intelligence for Diverse Alternative Data",
+    "desc": "Parallel Alpha enables people of all backgrounds to transform their lived experiences into financial insights, helping them navigate an otherwise convoluted market. While large firms exploit alternative data for market advantage, our system democratizes this capability by fusing ",
+    "theme": "",
+    "tracks": [
+      "Education"
+    ],
+    "tags": [
+      "Education",
+      "Warp: Best Financial Visualization Agent",
+      "Voloridge Challenge",
+      "Rox Challenge",
+      "Anthropic: Best Use Of Claude",
+      "YC Challenge: Challenge an Iconic YC Company with AI",
+      "Interaction: Best MCP Automation",
+      "Arrowstreet: Best Graph Visualization Hack"
+    ]
+  },
+  {
+    "id": "pr-J9UB9lyO3dyJ4ky",
+    "src": "hm",
+    "title": "Phantom",
+    "desc": "Closes the loop between thought, perception, and corrective feedback, building a foundation for non-invasive phantom limb therapy.",
+    "theme": "",
+    "tracks": [
+      "Healthcare"
+    ],
+    "tags": [
+      "Healthcare",
+      "Wispr: Yap ur App",
+      "Rox Challenge",
+      "Anthropic: Best Use Of Claude",
+      "Interaction: Best MCP Automation"
+    ]
+  },
+  {
+    "id": "pr-dLk8VeUsWV2voA7",
+    "src": "hm",
+    "title": "PickPal",
+    "desc": "PickPal is an AI Shopping Assistant that scrapes relevant reviews to show users the best 3 products for their query, with an overall score (based on sentiment of reviews, cost, average review ratings, and personal utility), and a description of pros and cons.   Our tool saves onl",
+    "theme": "",
+    "tracks": [
+      "General"
+    ],
+    "tags": [
+      "General",
+      "Fetch.ai: Bridge Intent and Action: Build AI Agents That Think, Plan, and Deliver",
+      "Windsurf Challenge",
+      "Anthropic: Best Use Of Claude"
+    ]
+  },
+  {
+    "id": "pr-KhKDMe6taqL6NPV",
+    "src": "hm",
+    "title": "PitchIt",
+    "desc": "YC Startup Map transforms 5,410 Y Combinator startups into an interactive 2D visualization where companies are positioned based on semantic similarity. \n\nUsers can: Discover and learn from similar ideas by clicking any startup to instantly see companies that tried similar approac",
+    "theme": "",
+    "tracks": [
+      "General"
+    ],
+    "tags": [
+      "General",
+      "Fetch.ai: Bridge Intent and Action: Build AI Agents That Think, Plan, and Deliver",
+      "Rox Challenge",
+      "Anthropic: Best Use Of Claude",
+      "YC Challenge: Challenge an Iconic YC Company with AI",
+      "Extraordinary: Deep Research Challenge",
+      "Arrowstreet: Best Graph Visualization Hack"
+    ]
+  },
+  {
+    "id": "pr-PrK19SkhzqolKOW",
+    "src": "hm",
+    "title": "Planning Parenthood",
+    "desc": "App to help parents with their personalized journeys.",
+    "theme": "",
+    "tracks": [
+      "Education"
+    ],
+    "tags": [
+      "Education",
+      "Windsurf Challenge",
+      "Anthropic: Best Use Of Claude",
+      "YC Challenge: Challenge an Iconic YC Company with AI",
+      "Infosys: Carbon-Conscious Intelligence – Building Smarter AI with a Smaller Footprint",
+      "Extraordinary: Deep Research Challenge",
+      "Cerebras: Best Use of the Cerebras API"
+    ]
+  },
+  {
+    "id": "pr-43EuvwN2IARfyvj",
+    "src": "hm",
+    "title": "Planty Multi-Source Deep Research Agent ",
+    "desc": "A Multi-Source AI Research Agent that searches Google, Bing, and Reddit at once, analyzes results with GPT-4.1, and produces a single, smart, evidence-backed answer—all in a sleek Streamlit interface.",
+    "theme": "",
+    "tracks": [
+      "Beginner"
+    ],
+    "tags": [
+      "Beginner",
+      "Fetch.ai: Bridge Intent and Action: Build AI Agents That Think, Plan, and Deliver",
+      "Anthropic: Best Use Of Claude",
+      "Extraordinary: Deep Research Challenge",
+      "Cerebras: Best Use of the Cerebras API"
+    ]
+  },
+  {
+    "id": "pr-SOanHtEIzGhw5Pk",
+    "src": "hm",
+    "title": "Polytopia Multi-agent Strategy Environment",
+    "desc": "Develop and evaluate a reinforcement learning benchmark environment for Polytopia that demonstrates how multi-agent strategy games can drive progress in generalizable game AI, with potential applications in both entertainment (adaptive, challenging, or cooperative NPCs) and machi",
+    "theme": "",
+    "tracks": [
+      "Entertainment"
+    ],
+    "tags": [
+      "Entertainment",
+      "Fetch.ai: Bridge Intent and Action: Build AI Agents That Think, Plan, and Deliver",
+      "EigenCloud Challenge #1: Build a Domain-Specific AI Judge",
+      "Windsurf Challenge",
+      "Anthropic: Best Use Of Claude",
+      "Extraordinary: Deep Research Challenge",
+      "EigenCloud Challenge #2 - Build an Autonomous AI Agent or Private Verifiable App"
+    ]
+  },
+  {
+    "id": "pr-6r2fMrRKrz8xTVN",
+    "src": "hm",
+    "title": "PowerUp",
+    "desc": "Our project is an AI-powered platform that directly connects blue-collar workers—such as electricians, plumbers, and handymen—to customers who need their services. Instead of going through a middleman company, workers can build their own reputation, and customers can find reliabl",
+    "theme": "",
+    "tracks": [
+      "Beginner"
+    ],
+    "tags": [
+      "Beginner",
+      "Windsurf Challenge",
+      "Anthropic: Best Use Of Claude",
+      "YC Challenge: Challenge an Iconic YC Company with AI"
+    ]
+  },
+  {
+    "id": "pr-YPNhQLzuEznDeOv",
+    "src": "hm",
+    "title": "Prevnt",
+    "desc": "Preventative AI physical therapy tool that uses smartwatch's sensors to analyze a user's walking gait to identify high-risk patterns and produce preventative/rehabilitation measures.",
+    "theme": "",
+    "tracks": [
+      "Healthcare"
+    ],
+    "tags": [
+      "Healthcare",
+      "Fetch.ai: Bridge Intent and Action: Build AI Agents That Think, Plan, and Deliver"
+    ]
+  },
+  {
+    "id": "pr-SHlZiKD1oAJtlph",
+    "src": "hm",
+    "title": "Prisma",
+    "desc": "Prisma is an AI reasoning mentor that personalizes the way students learn. Instead of handing out full answers, Prisma observes a student’s step-by-step reasoning, identifies recurring misconceptions, and delivers just-enough hints to guide them toward understanding.  By learning",
+    "theme": "",
+    "tracks": [
+      "Education"
+    ],
+    "tags": [
+      "Education",
+      "Fetch.ai: Bridge Intent and Action: Build AI Agents That Think, Plan, and Deliver",
+      "Voloridge Challenge",
+      "EigenCloud Challenge #1: Build a Domain-Specific AI Judge",
+      "Knot: Build a product using Knot's TransactionLink product",
+      "Wispr: Yap ur App",
+      "Lica Challenge",
+      "Tandemn Challenge",
+      "Rox Challenge",
+      "Anthropic: Best Use Of Claude",
+      "YC Challenge: Challenge an Iconic YC Company with AI",
+      "Infosys: Carbon-Conscious Intelligence – Building Smarter AI with a Smaller Footprint",
+      "Interaction: Best MCP Automation",
+      "Mentra Challenge",
+      "Extraordinary: Deep Research Challenge",
+      "Arrowstreet: Best Graph Visualization Hack",
+      "EigenCloud Challenge #2 - Build an Autonomous AI Agent or Private Verifiable App"
+    ]
+  },
+  {
+    "id": "pr-ju3qOYVFVBGSnLz",
+    "src": "hm",
+    "title": "Prismn",
+    "desc": "A carbon- and latency-aware placement engine that partitions LLM layers across a global GPU swarm to deliver faster responses, lower emissions, and higher utilization—without changing model quality.",
+    "theme": "",
+    "tracks": [
+      "Sustainability"
+    ],
+    "tags": [
+      "Sustainability",
+      "Voloridge Challenge",
+      "Tandemn Challenge",
+      "Infosys: Carbon-Conscious Intelligence – Building Smarter AI with a Smaller Footprint"
+    ]
+  },
+  {
+    "id": "pr-OldXFH3ovMmOtC1",
+    "src": "hm",
+    "title": "PromptArena",
+    "desc": "HackerRank for Prompt Engineering",
+    "theme": "",
+    "tracks": [
+      "Education"
+    ],
+    "tags": [
+      "Education",
+      "Warp Dev: Best Developer Tool",
+      "EigenCloud Challenge #1: Build a Domain-Specific AI Judge",
+      "Wispr: Yap ur App",
+      "Rox Challenge",
+      "Anthropic: Best Use Of Claude",
+      "YC Challenge: Challenge an Iconic YC Company with AI",
+      "Modal Challenge"
+    ]
+  },
+  {
+    "id": "pr-HPf0ZNVxDpxRldz",
+    "src": "hm",
+    "title": "PromptLens",
+    "desc": "Drowning in AI conversations but starving for insights? PromptLens transforms your scattered AI interactions into powerful analytics that reveal patterns, optimize performance, and turn every prompt into actionable intelligence.",
+    "theme": "",
+    "tracks": [
+      "Sustainability"
+    ],
+    "tags": [
+      "Sustainability",
+      "Warp: Best Financial Visualization Agent",
+      "Warp Dev: Best Developer Tool",
+      "Windsurf Challenge",
+      "Rox Challenge",
+      "Anthropic: Best Use Of Claude",
+      "Infosys: Carbon-Conscious Intelligence – Building Smarter AI with a Smaller Footprint"
+    ]
+  },
+  {
+    "id": "pr-9lMOWSlRgxjoiMf",
+    "src": "hm",
+    "title": "Prosperity",
+    "desc": "Our website serves as a comprehensive, accessible platform that democratizes financial education by providing step-by-step guidance toward financial freedom. It offers practical resources and easy-to-follow educational content that helps users develop awareness of their spending ",
+    "theme": "",
+    "tracks": [
+      "Beginner"
+    ],
+    "tags": [
+      "Beginner"
+    ]
+  },
+  {
+    "id": "pr-93CsQUKQp0D4rcN",
+    "src": "hm",
+    "title": "PulsePoint",
+    "desc": "PulsePoint is a safety monitoring platform for police officers that uses wearable devices like Apple Watch and Fitbit to track heart rate and stress in real time. Our system applies machine learning to compare each officer’s vitals against their personal baseline, classify their ",
+    "theme": "",
+    "tracks": [
+      "General"
+    ],
+    "tags": [
+      "General"
+    ]
+  },
+  {
+    "id": "pr-LNJZnnQkAFIXwbu",
+    "src": "hm",
+    "title": "REDFLAGGED",
+    "desc": "A domain-specific AI engine that audits Terms of Service for compliance & dark patterns using a transparent, rule-based constitution.",
+    "theme": "",
+    "tracks": [
+      "General"
+    ],
+    "tags": [
+      "General",
+      "EigenCloud Challenge #1: Build a Domain-Specific AI Judge",
+      "Windsurf Challenge",
+      "Anthropic: Best Use Of Claude"
+    ]
+  },
+  {
+    "id": "pr-Tr5nqi6JaVpY6gS",
+    "src": "hm",
+    "title": "ReLive!",
+    "desc": "Everyone has moments of self-doubt and social anxiety, especially so for individuals with ADHD and autism. We alleviate and remove that stress by processing your social interactions and giving you a recap with feedback and advice at the end of the day.",
+    "theme": "",
+    "tracks": [
+      "Entertainment"
+    ],
+    "tags": [
+      "Entertainment",
+      "Rox Challenge",
+      "Anthropic: Best Use Of Claude",
+      "YC Challenge: Challenge an Iconic YC Company with AI",
+      "Interaction: Best MCP Automation",
+      "Mentra Challenge"
+    ]
+  },
+  {
+    "id": "pr-aYMqn5E2Uaq2k6V",
+    "src": "hm",
+    "title": "ReThinkAI",
+    "desc": "Rethink your AI.",
+    "theme": "",
+    "tracks": [
+      "Sustainability"
+    ],
+    "tags": [
+      "Sustainability"
+    ]
+  },
+  {
+    "id": "pr-wbTmFxSP4xc1fkU",
+    "src": "hm",
+    "title": "ReadEase",
+    "desc": "Our intuitive, child-friendly platform, ReadEase, is designed to help all students improve their reading skills by providing an intuitive method for highlighting words as the student learns to read, allowing them to learn and follow along. \nIn particular, our project is geared to",
+    "theme": "",
+    "tracks": [
+      "Education"
+    ],
+    "tags": [
+      "Education"
+    ]
+  },
+  {
+    "id": "pr-pSBOQmUVoCtFk0o",
+    "src": "hm",
+    "title": "Rebi",
+    "desc": "We have developed AI-powered smart glasses that record audio & snap images every 2 seconds, guide users to misplaced items, detect empty consumables & auto-add to Amazon cart.",
+    "theme": "",
+    "tracks": [
+      "Healthcare"
+    ],
+    "tags": [
+      "Healthcare",
+      "Windsurf Challenge",
+      "Wispr: Yap ur App",
+      "Rox Challenge",
+      "Anthropic: Best Use Of Claude",
+      "Infosys: Carbon-Conscious Intelligence – Building Smarter AI with a Smaller Footprint",
+      "Mentra Challenge"
+    ]
+  },
+  {
+    "id": "pr-JnH01K7STIjm5JO",
+    "src": "hm",
+    "title": "Recipe Finder",
+    "desc": "This HTML page finds a list of recipes for you based off of what ingredients you have in your kitchen, reducing waste and helping you expand your culinary repertoire.",
+    "theme": "",
+    "tracks": [
+      "Beginner"
+    ],
+    "tags": [
+      "Beginner"
+    ]
+  },
+  {
+    "id": "pr-CZsfdUnJpHoNUNf",
+    "src": "hm",
+    "title": "Reed",
+    "desc": "Reed is a Chrome extension that makes reading easier for people with dyslexia by providing font adjustments, spacing optimization, and text-to-speech support.",
+    "theme": "",
+    "tracks": [
+      "Education"
+    ],
+    "tags": [
+      "Education"
+    ]
+  },
+  {
+    "id": "pr-0aEvVDafp6I6HIi",
+    "src": "hm",
+    "title": "RefGraph",
+    "desc": "AI-Powered Research, Reimagined",
+    "theme": "",
+    "tracks": [
+      "Beginner"
+    ],
+    "tags": [
+      "Beginner",
+      "Voloridge Challenge",
+      "Rox Challenge",
+      "Arrowstreet: Best Graph Visualization Hack"
+    ]
+  },
+  {
+    "id": "pr-pyhCkDMDue6FqvO",
+    "src": "hm",
+    "title": "Reflourish",
+    "desc": "Reflourish is a platform that transforms food waste into community impact. It's a sustainability-focused platform that addresses food waste through a three-tier system connecting volunteers, stores, and food banks.",
+    "theme": "",
+    "tracks": [
+      "Sustainability"
+    ],
+    "tags": [
+      "Sustainability",
+      "Infosys: Carbon-Conscious Intelligence – Building Smarter AI with a Smaller Footprint"
+    ]
+  },
+  {
+    "id": "pr-EJs4Kcudx7yHUlV",
+    "src": "hm",
+    "title": "Remy",
+    "desc": "Real-time VLM-powered cooking mentor via smart Mentra glasses.",
+    "theme": "",
+    "tracks": [
+      "Education"
+    ],
+    "tags": [
+      "Education",
+      "EigenCloud Challenge #1: Build a Domain-Specific AI Judge",
+      "Windsurf Challenge",
+      "Rox Challenge",
+      "Anthropic: Best Use Of Claude",
+      "Interaction: Best MCP Automation",
+      "Mentra Challenge"
+    ]
+  },
+  {
+    "id": "pr-sAHEoFxq1eYh05W",
+    "src": "hm",
+    "title": "Replica",
+    "desc": "",
+    "theme": "",
+    "tracks": [
+      "NO TRACK"
+    ],
+    "tags": []
+  },
+  {
+    "id": "pr-IPtMQggRL982zOC",
+    "src": "hm",
+    "title": "Researchly",
+    "desc": "Find labs. Write emails. Pitch with confidence.",
+    "theme": "",
+    "tracks": [
+      "Education"
+    ],
+    "tags": [
+      "Education",
+      "Windsurf Challenge",
+      "Wispr: Yap ur App",
+      "Interaction: Best MCP Automation",
+      "Extraordinary: Deep Research Challenge"
+    ]
+  },
+  {
+    "id": "pr-ZYgnSlvvu8NxIHW",
+    "src": "hm",
+    "title": "RhythmRun",
+    "desc": "Generate a playlist with tempos to follow during your runs.",
+    "theme": "",
+    "tracks": [
+      "Entertainment"
+    ],
+    "tags": [
+      "Entertainment",
+      "Suno: Best Musical Hack"
+    ]
+  },
+  {
+    "id": "pr-u3h59XMHG9KrXKw",
+    "src": "hm",
+    "title": "RythmFlow",
+    "desc": "We built a privacy focused platform that analyzes keystroke and typing patterns (not the content) to reveal signals of stress, mood, and team dynamics. Managers and educators get real-time insights into morale and engagement, helping them support their teams or students without i",
+    "theme": "",
+    "tracks": [
+      "Education"
+    ],
+    "tags": [
+      "Education",
+      "Wispr: Yap ur App",
+      "Anthropic: Best Use Of Claude"
+    ]
+  },
+  {
+    "id": "pr-vZ5UYvmAVHvlnkL",
+    "src": "hm",
+    "title": "SAIL: Socratic A.I. Learning",
+    "desc": "Yap to learn, let us be the wind beneath your educational SAIL.",
+    "theme": "",
+    "tracks": [
+      "Education"
+    ],
+    "tags": [
+      "Education",
+      "Wispr: Yap ur App",
+      "Anthropic: Best Use Of Claude"
+    ]
+  },
+  {
+    "id": "pr-Xl0IazIWCcrw1zP",
+    "src": "hm",
+    "title": "SCOPE",
+    "desc": "SCOPE offers a unified supply chain and risk management solution for stakeholders, traders, and supply chain managers. The core product is a visualization of Earth. Users can insert their product name, e.g. “Honda Civic”, and an LLM will source data from the web to generate a lis",
+    "theme": "",
+    "tracks": [
+      "Education"
+    ],
+    "tags": [
+      "Education",
+      "Fetch.ai: Bridge Intent and Action: Build AI Agents That Think, Plan, and Deliver",
+      "Warp: Best Financial Visualization Agent",
+      "Voloridge Challenge",
+      "EigenCloud Challenge #1: Build a Domain-Specific AI Judge",
+      "Windsurf Challenge",
+      "Rox Challenge",
+      "Anthropic: Best Use Of Claude",
+      "Arrowstreet: Best Graph Visualization Hack"
+    ]
+  },
+  {
+    "id": "pr-O6ja2Ofu1jvCZqB",
+    "src": "hm",
+    "title": "SUSSY tech",
+    "desc": "SUSSY (sustainability) tech analyzer. 4 dof compressed into 2 dimensions.",
+    "theme": "",
+    "tracks": [
+      "Sustainability"
+    ],
+    "tags": [
+      "Sustainability",
+      "Warp: Best Financial Visualization Agent",
+      "EigenCloud Challenge #1: Build a Domain-Specific AI Judge",
+      "Windsurf Challenge",
+      "Anthropic: Best Use Of Claude",
+      "Infosys: Carbon-Conscious Intelligence – Building Smarter AI with a Smaller Footprint",
+      "Arrowstreet: Best Graph Visualization Hack"
+    ]
+  },
+  {
+    "id": "pr-6TI1KsGOfJZBGgq",
+    "src": "hm",
+    "title": "SafeStamp",
+    "desc": "SafeStamp is an open-source tool that embeds invisible, verifiable watermarks in AI-generated images, ensuring transparency and trust. With demos, stats, and an open algorithm, it helps educate users on recognizing AI content and the importance of verification.",
+    "theme": "",
+    "tracks": [
+      "Education"
+    ],
+    "tags": [
+      "Education",
+      "Windsurf Challenge"
+    ]
+  },
+  {
+    "id": "pr-MOUcD8VjeVwDeHA",
+    "src": "hm",
+    "title": "Scheduler",
+    "desc": "Executive assistant that helps you automatically schedule meetings with others through email",
+    "theme": "",
+    "tracks": [
+      "General"
+    ],
+    "tags": [
+      "General",
+      "Interaction: Best MCP Automation"
+    ]
+  },
+  {
+    "id": "pr-G78bkC4xYxdEON4",
+    "src": "hm",
+    "title": "Science Olympiad Results API: MCP",
+    "desc": "We created a Duosmium.org MCP: a way to connect AI assistants to our data.",
+    "theme": "",
+    "tracks": [
+      "Education"
+    ],
+    "tags": [
+      "Education"
+    ]
+  },
+  {
+    "id": "pr-3LGrTUW3fjBspMM",
+    "src": "hm",
+    "title": "SecondLens",
+    "desc": "A second brain for memory retention - AI powered conversation tracking and 3D knowledge visualization",
+    "theme": "",
+    "tracks": [
+      "Healthcare"
+    ],
+    "tags": [
+      "Healthcare",
+      "EigenCloud Challenge #1: Build a Domain-Specific AI Judge",
+      "Windsurf Challenge",
+      "Anthropic: Best Use Of Claude",
+      "Mentra Challenge",
+      "Arrowstreet: Best Graph Visualization Hack"
+    ]
+  },
+  {
+    "id": "pr-77jCKdIFZ2ZHMFj",
+    "src": "hm",
+    "title": "SenseNav",
+    "desc": "Sensory navigation for visually impaired people that uses vibrations on obstacle detection (ultrasonic sensing) and spatial audio for guiding direction (infrared sensing).",
+    "theme": "",
+    "tracks": [
+      "Healthcare"
+    ],
+    "tags": [
+      "Healthcare",
+      "Suno: Best Musical Hack",
+      "Windsurf Challenge"
+    ]
+  },
+  {
+    "id": "pr-cHpWhXPnkwQipuq",
+    "src": "hm",
+    "title": "Serenade",
+    "desc": "Your life transformed into a song",
+    "theme": "",
+    "tracks": [
+      "Entertainment"
+    ],
+    "tags": [
+      "Entertainment",
+      "Suno: Best Musical Hack",
+      "Lica Challenge",
+      "Anthropic: Best Use Of Claude"
+    ]
+  },
+  {
+    "id": "pr-Xzs9apTSjqv2DE6",
+    "src": "hm",
+    "title": "Serendipity",
+    "desc": "Explore your city with Quests!",
+    "theme": "",
+    "tracks": [
+      "Entertainment"
+    ],
+    "tags": [
+      "Entertainment",
+      "Windsurf Challenge",
+      "Wispr: Yap ur App",
+      "Anthropic: Best Use Of Claude",
+      "Mentra Challenge"
+    ]
+  },
+  {
+    "id": "pr-5q3AeRyfF3UVQzI",
+    "src": "hm",
+    "title": "Serpentine",
+    "desc": "Energy Efficient, Neuro-Inspired AI for Autonomous Robots",
+    "theme": "",
+    "tracks": [
+      "Sustainability"
+    ],
+    "tags": [
+      "Sustainability",
+      "Fetch.ai: Bridge Intent and Action: Build AI Agents That Think, Plan, and Deliver",
+      "Wispr: Yap ur App",
+      "Infosys: Carbon-Conscious Intelligence – Building Smarter AI with a Smaller Footprint"
+    ]
+  },
+  {
+    "id": "pr-ejAdpX4rABwscvO",
+    "src": "hm",
+    "title": "ShotTrace",
+    "desc": "Every second counts. Every Angle Matters",
+    "theme": "",
+    "tracks": [
+      "Sustainability"
+    ],
+    "tags": [
+      "Sustainability",
+      "Voloridge Challenge",
+      "EigenCloud Challenge #1: Build a Domain-Specific AI Judge",
+      "Windsurf Challenge",
+      "Rox Challenge",
+      "Anthropic: Best Use Of Claude",
+      "YC Challenge: Challenge an Iconic YC Company with AI",
+      "Arrowstreet: Best Graph Visualization Hack",
+      "Cerebras: Best Use of the Cerebras API"
+    ]
+  },
+  {
+    "id": "pr-xuneO8lQwEiVByi",
+    "src": "hm",
+    "title": "Showcase",
+    "desc": "Showcase turns any codebase and product URL into a polished demo video complete with an AI avatar, screen actions and voiceover. ",
+    "theme": "",
+    "tracks": [
+      "Education"
+    ],
+    "tags": [
+      "Education",
+      "Suno: Best Musical Hack",
+      "Warp Dev: Best Developer Tool",
+      "Rox Challenge",
+      "Cerebras: Best Use of the Cerebras API"
+    ]
+  },
+  {
+    "id": "pr-9tNyv5oUvIn4ZNK",
+    "src": "hm",
+    "title": "Sidekick",
+    "desc": "Computer Native AI Assistant",
+    "theme": "",
+    "tracks": [
+      "General"
+    ],
+    "tags": [
+      "General",
+      "Windsurf Challenge",
+      "Rox Challenge",
+      "Anthropic: Best Use Of Claude",
+      "EigenCloud Challenge #2 - Build an Autonomous AI Agent or Private Verifiable App"
+    ]
+  },
+  {
+    "id": "pr-cRZ1L7y8udLTIpV",
+    "src": "hm",
+    "title": "SkinMatch",
+    "desc": "My project analyzes photos of peoples skin and identifies the skin type and skin issue that the user has. Following this it searches through a database of skincare products and recommends a variety of skincare products to help meet the users needs.",
+    "theme": "",
+    "tracks": [
+      "Healthcare"
+    ],
+    "tags": [
+      "Healthcare"
+    ]
+  },
+  {
+    "id": "pr-zfP5pkRl4RJsnyQ",
+    "src": "hm",
+    "title": "SkipIt",
+    "desc": "Tamagotchi for takeout - stay off the UberEats & DoorDash grind to keep your character in shape",
+    "theme": "",
+    "tracks": [
+      "Entertainment"
+    ],
+    "tags": [
+      "Entertainment",
+      "Knot: Build a product using Knot's TransactionLink product"
+    ]
+  },
+  {
+    "id": "pr-RUop8RD82DFOlwn",
+    "src": "hm",
+    "title": "Skribe",
+    "desc": "Skribe is an agentic AI app that turns real-time doctor–patient conversations into action.",
+    "theme": "",
+    "tracks": [
+      "Healthcare"
+    ],
+    "tags": [
+      "Healthcare",
+      "EigenCloud Challenge #1: Build a Domain-Specific AI Judge",
+      "Knot: Build a product using Knot's TransactionLink product",
+      "Windsurf Challenge",
+      "Wispr: Yap ur App",
+      "Rox Challenge",
+      "Anthropic: Best Use Of Claude"
+    ]
+  },
+  {
+    "id": "pr-DgmqiTxmyKSCmXS",
+    "src": "hm",
+    "title": "Slop",
+    "desc": "Slop is an AI-powered TikTok clone that generates personalized videos in real-time using Google’s Veo 3 model. Instead of relying on user-uploaded content, it continuously learns your preferences and creates an infinite, unique feed of videos tailored just for you.",
+    "theme": "",
+    "tracks": [
+      "Entertainment"
+    ],
+    "tags": [
+      "Entertainment",
+      "Windsurf Challenge",
+      "Anthropic: Best Use Of Claude"
+    ]
+  },
+  {
+    "id": "pr-HvrmpGlsa5h27Zy",
+    "src": "hm",
+    "title": "SmartRehab: RL-Powered Assistive Technology",
+    "desc": "SmartRehab is an AI-powered exoskeleton system that uses reinforcement learning to provide real-time, personalized assistance for people with movement disabilities. Trained in physics-based simulations, it adapts support based on muscle activation patterns, making rehabilitation ",
+    "theme": "",
+    "tracks": [
+      "Beginner"
+    ],
+    "tags": [
+      "Beginner",
+      "Windsurf Challenge",
+      "YC Challenge: Challenge an Iconic YC Company with AI"
+    ]
+  },
+  {
+    "id": "pr-fDRGZMYsRT9lxDT",
+    "src": "hm",
+    "title": "SmartSort",
+    "desc": "SmartSort automatically analyzes names, dates, and content to organize your files into neat, logical folders. No more messy desktops, just effortless order.",
+    "theme": "",
+    "tracks": [
+      "Beginner"
+    ],
+    "tags": [
+      "Beginner",
+      "Windsurf Challenge",
+      "Rox Challenge"
+    ]
+  },
+  {
+    "id": "pr-D3EO9WHIW2xcQnK",
+    "src": "hm",
+    "title": "Social Closet",
+    "desc": "Peer-to-peer closet sharing platform",
+    "theme": "",
+    "tracks": [
+      "Sustainability"
+    ],
+    "tags": [
+      "Sustainability"
+    ]
+  },
+  {
+    "id": "pr-H6bikw7u3rqt4o9",
+    "src": "hm",
+    "title": "Soleil",
+    "desc": "Novel solution database architecture that allows for intuitive visualization of solution paths, rigorous deduplication & grouping of submitted solutions, and complete efficiency in giving teacher feedback personalized to students.",
+    "theme": "",
+    "tracks": [
+      "Education"
+    ],
+    "tags": [
+      "Education",
+      "Rox Challenge"
+    ]
+  },
+  {
+    "id": "pr-qbj6WS7WyyUIB9W",
+    "src": "hm",
+    "title": "Solyd",
+    "desc": "The Clinical Intelligence Platform - Turn medical chaos into clinical clarity with AI-powered knowledge graphs",
+    "theme": "",
+    "tracks": [
+      "Healthcare"
+    ],
+    "tags": [
+      "Healthcare",
+      "Rox Challenge",
+      "Arrowstreet: Best Graph Visualization Hack",
+      "Cerebras: Best Use of the Cerebras API",
+      "EigenCloud Challenge #2 - Build an Autonomous AI Agent or Private Verifiable App"
+    ]
+  },
+  {
+    "id": "pr-TKyZDCwdRcdp8wx",
+    "src": "hm",
+    "title": "SongBird",
+    "desc": "Do you listen to music while you study? Does that catchy tune sometimes distract you and get stuck in your head? Now, you can use music TO study - we’ve developed a website dedicated to song generation for education, news, and learning languages. Is there something you want to le",
+    "theme": "",
+    "tracks": [
+      "Beginner"
+    ],
+    "tags": [
+      "Beginner",
+      "Suno: Best Musical Hack",
+      "Wispr: Yap ur App"
+    ]
+  },
+  {
+    "id": "pr-wzwd5XQcpbheHM0",
+    "src": "hm",
+    "title": "SpaceMed AI",
+    "desc": "A voice LLM that gives healthcare feedback and sends out emergency information (and interacts with Mentra glasses)",
+    "theme": "",
+    "tracks": [
+      "Healthcare"
+    ],
+    "tags": [
+      "Healthcare",
+      "Wispr: Yap ur App",
+      "Anthropic: Best Use Of Claude",
+      "Infosys: Carbon-Conscious Intelligence – Building Smarter AI with a Smaller Footprint",
+      "Mentra Challenge"
+    ]
+  },
+  {
+    "id": "pr-GTDgzvHu6UNaCWa",
+    "src": "hm",
+    "title": "Spark",
+    "desc": "See the extraordinary in everyone",
+    "theme": "",
+    "tracks": [
+      "General"
+    ],
+    "tags": [
+      "General",
+      "Wispr: Yap ur App",
+      "Rox Challenge",
+      "Anthropic: Best Use Of Claude",
+      "YC Challenge: Challenge an Iconic YC Company with AI",
+      "Mentra Challenge",
+      "Extraordinary: Deep Research Challenge"
+    ]
+  },
+  {
+    "id": "pr-nGExHOWcOjWdv84",
+    "src": "hm",
+    "title": "Spec",
+    "desc": "We were inspired by how OpenTable revolutionized restaurant reservations. It turned the messy process of calling, waiting, and negotiating into a single click. We asked ourselves: what if people’s time could be just as easy to book as a dinner table?\nThat question led to Spec, th",
+    "theme": "",
+    "tracks": [
+      "General"
+    ],
+    "tags": [
+      "General"
+    ]
+  },
+  {
+    "id": "pr-H426v3rdu843Vvz",
+    "src": "hm",
+    "title": "SpectraGraph",
+    "desc": "A generalized statistical semantic intuition framework",
+    "theme": "",
+    "tracks": [
+      "General"
+    ],
+    "tags": [
+      "General",
+      "Voloridge Challenge",
+      "Rox Challenge",
+      "Anthropic: Best Use Of Claude",
+      "YC Challenge: Challenge an Iconic YC Company with AI",
+      "Arrowstreet: Best Graph Visualization Hack"
+    ]
+  },
+  {
+    "id": "pr-v2nL0TZrtHFGc2m",
+    "src": "hm",
+    "title": "Spotlight",
+    "desc": "Spotlight is a browser-agent-powered demo tool that automatically generates video walkthroughs with synchronized voiceovers to showcase a website’s features.",
+    "theme": "",
+    "tracks": [
+      "Education"
+    ],
+    "tags": [
+      "Education",
+      "Suno: Best Musical Hack",
+      "Lica Challenge",
+      "Anthropic: Best Use Of Claude"
+    ]
+  }
+]
