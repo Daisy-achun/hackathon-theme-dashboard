@@ -6,7 +6,7 @@ import { renderCompareHeatmap } from "./heatmap.js";
 
 function renderKpis(list) {
   const n = list.length;
-  const rows = aggregateTopic(list, store.topics);
+  const rows = aggregateTopic(list, store.topics.filter((t) => t !== "不符合"));
   const top = rows[0];
 
   setHtml(document.getElementById("overview-kpis"),
@@ -25,11 +25,11 @@ function renderKpis(list) {
 }
 
 export function renderOverview() {
-  const list = currentPool();
+  const list = currentPool().filter((p) => p.topic !== "不符合");
   const n = list.length;
-  const topicRows = aggregateTopic(list, store.topics);
+  const topicRows = aggregateTopic(list, store.topics.filter((t) => t !== "不符合"));
   document.getElementById("topic-hint").textContent =
-    `对「${srcLabel()}」内嵌作品按复筛类别计数（含不符合；分母为全部作品）。分母 N=${n}。`;
+    `对「${srcLabel()}」内嵌作品按七个目标领域计数（分母仅含符合条件的作品）。分母 N=${n}。`;
   renderBarRows(document.getElementById("topic-bars"), topicRows, { den: n, kind: "topic" });
   renderCompareHeatmap(document.getElementById("compare-bars"));
   renderKpis(list);

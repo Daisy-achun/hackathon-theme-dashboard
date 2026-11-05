@@ -149,7 +149,7 @@ def js_bundle() -> str:
   }
   function renderKpis(list) {
     var n = list.length;
-    var rows = aggregateTopic(list);
+    var rows = aggregateTopic(list).filter(function (r) { return r[0] !== "不符合"; });
     var top = rows[0];
     var high = list.filter(function (p) { return p.topic_conf === "high"; }).length;
     var low = list.filter(function (p) { return p.topic_conf === "low"; }).length;
@@ -183,11 +183,11 @@ def js_bundle() -> str:
   }
   /* Heatmap renderer inserted from app/js/ui/heatmap.js below. */
   function renderOverview() {
-    var list = currentPool();
+    var list = currentPool().filter(function (p) { return p.topic !== "不符合"; });
     var n = list.length;
     document.getElementById("topic-hint").textContent =
-      "对「" + srcLabel() + "」内嵌作品按复筛类别计数（含不符合；分母为全部作品）。分母 N=" + n + "。";
-    renderBarRows(document.getElementById("topic-bars"), aggregateTopic(list), { den: n, kind: "topic" });
+      "对「" + srcLabel() + "」内嵌作品按七个目标领域计数（分母仅含符合条件的作品）。分母 N=" + n + "。";
+    renderBarRows(document.getElementById("topic-bars"), aggregateTopic(list).filter(function (r) { return r[0] !== "不符合"; }), { den: n, kind: "topic" });
     renderCompareHeatmap(document.getElementById("compare-bars"));
     renderKpis(list);
   }
@@ -265,7 +265,7 @@ def js_bundle() -> str:
   mountSourceSegments();
   var footer = document.querySelector("footer.page");
   if (footer) {
-    footer.innerHTML = "离线单文件 · 由 scripts/build_bundle.py 从 app/ 生成 · 七个目标领域 + 不符合<br/>" +
+    footer.innerHTML = "离线单文件 · 由 scripts/build_bundle.py 从 app/ 生成 · 青年需求 · 七个目标领域<br/>" +
       store.sources.map(function (s) {
         var n = (store.worksBySrc[s.id] || []).length;
         var label = s.id === "zh" ? "知乎" : s.id === "pcgai" ? "腾讯PCG获奖" : s.label;

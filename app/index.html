@@ -12,7 +12,7 @@
 <header class="top">
   <div class="brand">
     <b>高校黑客松 · 青年需求产品看板</b>
-    <span>大学生 / 年轻人 / 校园场景复筛 · 七个目标领域 + 不符合</span>
+    <span>大学生 / 年轻人 / 校园场景复筛 · 青年需求 · 七个目标领域</span>
   </div>
   <nav class="tabs" id="tabs" aria-label="看板分区">
     <button type="button" data-tab="overview" class="active">总览图表</button>
@@ -29,20 +29,20 @@
           <div class="seg" id="src-seg" role="group" aria-label="赛事"></div>
         </div>
       </div>
-      <p class="hint">按产品实际功能复筛，归入<strong>七个目标领域</strong>或<strong>不符合</strong>，共 8 类。其他 = 相关但不属于六个具体领域；不符合 = 受众 / 场景不符或证据不足。全部作品保留，边界项目请结合卡片依据复核。</p>
+      <p class="hint">总览仅统计符合大学生、年轻人痛点或校园场景的作品，按七个目标领域互斥分类。其他 = 相关但不属于六个具体领域；全部原始作品和筛选依据请到原帖浏览查看。</p>
       <div class="kpis" id="overview-kpis"></div>
     </div>
 
     <div class="card" id="topic-card">
-      <h2>目标领域分布 <span class="tag llm">七个领域 + 不符合</span></h2>
+      <h2>目标领域分布 <span class="tag llm">七个目标领域</span></h2>
       <p class="hint" id="topic-hint">对当前数据源内嵌作品按 topic 现场计数。分母 = 当前 N。</p>
-      <p class="topic-order-note">排序：按数量降序；八类互斥；不符合也计入总样本。</p>
+      <p class="topic-order-note">排序：按数量降序；七类互斥；分母仅为符合条件的作品。</p>
       <div id="topic-bars"></div>
     </div>
 
     <div class="card" id="compare-card">
       <div class="section-head">
-        <h2><span id="compare-title">赛事对照 · 目标领域占比热力图</span> <span class="tag">行=8 类 · 列=赛事</span></h2>
+        <h2><span id="compare-title">赛事对照 · 目标领域占比热力图</span> <span class="tag">行=7 类 · 列=赛事</span></h2>
         <div class="seg" id="compare-metric" role="group" aria-label="热力图统计口径">
           <button type="button" data-metric="share" class="active" aria-pressed="true">占比</button>
           <button type="button" data-metric="count" aria-pressed="false">数量</button>
