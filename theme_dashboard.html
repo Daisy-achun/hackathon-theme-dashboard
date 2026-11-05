@@ -392,16 +392,6 @@ tr.is-active-row .hm-row-name { color: var(--pri); }
         </div>
       </div>
       <p class="hint">按作品标题与简介，用大模型打<strong>单一主主题</strong>标签（15 类互斥）。腾讯PCG 仅为<strong>获奖短名单</strong>（N=12），非全量投稿。</p>
-      <div class="badge-row">
-        <span class="badge ok">作品级 LLM 标注 · 15 主题互斥</span>
-        <span class="badge ok" id="pool-badge">—</span>
-        <span class="badge" id="src-badge">当前：全部</span>
-        <span class="badge warn" id="conf-badge">置信度统计</span>
-      </div>
-      <div class="callout ok">
-        <strong>主分类 = LLM topic。</strong>
-        点击条形可跳转浏览。新增赛事：改 <code>data/sources.json</code> 并放入 works JSON 即可。
-      </div>
       <div class="kpis" id="overview-kpis"></div>
     </div>
 
@@ -569,8 +559,6 @@ window.__DASHBOARD_BOOT__ = {"topics": ["游戏与互动叙事", "心理健康�
       }).join("") +
       '<div class="kpi"><div class="k">Top 主题</div><div class="v" style="font-size:1rem">' +
         (top ? esc(top[0]) + " <small>" + top[1] + "</small>" : "—") + "</div></div>";
-    document.getElementById("src-badge").textContent = "当前：" + srcLabel() + " · N=" + n;
-    document.getElementById("conf-badge").textContent = "置信 high " + high + " · low " + low;
   }
   function heatBg(t) {
     var x = Math.max(0, Math.min(1, t));
@@ -797,7 +785,6 @@ function renderCompareHeatmap(el) {
   }
 
   mountSourceSegments();
-  document.getElementById("pool-badge").textContent = poolBadgeText();
   var footer = document.querySelector("footer.page");
   if (footer) {
     footer.innerHTML = "离线单文件 · 由 scripts/build_bundle.py 从 app/ 生成 · LLM 15 类主题<br/>" +

@@ -8,8 +8,6 @@ function renderKpis(list) {
   const n = list.length;
   const rows = aggregateTopic(list, store.topics);
   const top = rows[0];
-  const high = list.filter((p) => p.topic_conf === "high").length;
-  const low = list.filter((p) => p.topic_conf === "low").length;
 
   setHtml(document.getElementById("overview-kpis"),
     `<div class="kpi"><div class="k">当前 N</div><div class="v">${n} <small>作品</small></div></div>` +
@@ -24,8 +22,6 @@ function renderKpis(list) {
     `</div></div>`
   );
 
-  document.getElementById("src-badge").textContent = `当前：${srcLabel()} · N=${n}`;
-  document.getElementById("conf-badge").textContent = `置信 high ${high} · low ${low}`;
 }
 
 export function renderOverview() {

@@ -1,4 +1,4 @@
-import { initStore, poolBadgeText, store } from "./store.js";
+import { initStore, store } from "./store.js";
 import { renderBrowse, updateChartChip } from "./ui/browse.js";
 import { renderEvents } from "./ui/events.js";
 import { renderOverview } from "./ui/overview.js";
@@ -87,7 +87,6 @@ async function main() {
   }
 
   mountSourceSegments();
-  document.getElementById("pool-badge").textContent = poolBadgeText();
 
   const counts = store.sources.map((s) => (store.worksBySrc[s.id] || []).length);
   const footer = document.querySelector("footer.page");

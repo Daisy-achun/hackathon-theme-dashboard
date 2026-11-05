@@ -163,8 +163,6 @@ def js_bundle() -> str:
       }).join("") +
       '<div class="kpi"><div class="k">Top 主题</div><div class="v" style="font-size:1rem">' +
         (top ? esc(top[0]) + " <small>" + top[1] + "</small>" : "—") + "</div></div>";
-    document.getElementById("src-badge").textContent = "当前：" + srcLabel() + " · N=" + n;
-    document.getElementById("conf-badge").textContent = "置信 high " + high + " · low " + low;
   }
   function heatBg(t) {
     var x = Math.max(0, Math.min(1, t));
@@ -305,7 +303,6 @@ def js_bundle() -> str:
   }
 
   mountSourceSegments();
-  document.getElementById("pool-badge").textContent = poolBadgeText();
   var footer = document.querySelector("footer.page");
   if (footer) {
     footer.innerHTML = "离线单文件 · 由 scripts/build_bundle.py 从 app/ 生成 · LLM 15 类主题<br/>" +
