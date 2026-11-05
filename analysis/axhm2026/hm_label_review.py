@@ -1,11 +1,11 @@
 """Explicit semantic review assignments; indexes refer to frozen hm_label_input.json.
 No track/sponsor fields are consulted in classification.
-Topics use the zero-based order of app/data/topics.json at ingestion time.
+Topics use the zero-based order of app/data/topics_legacy15.json at ingestion time.
 """
 import json,pathlib
 D=pathlib.Path(__file__).parent
 rows=json.loads((D/'hm_label_input.json').read_text())
-topics=json.loads((D.parent.parent/'app/data/topics.json').read_text())
+topics=json.loads((D.parent.parent/'app/data/topics_legacy15.json').read_text())
 assignments='''
 3 12 3 7 3 3 11 14 14 14 8 10 3 3 0 3 0 7 8 0
 3 2 0 2 7 14 14 14 2 2 7 7 3 4 3 7 7 14 14 12

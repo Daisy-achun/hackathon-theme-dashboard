@@ -16,7 +16,7 @@ def save(p, value):
     p.write_text(json.dumps(value, ensure_ascii=False, indent=2) + '\n')
 
 def main():
-    topics = load(DATA / 'topics.json')
+    topics = load(DATA / 'topics_legacy15.json')
     canonical = {t.replace(' ', ''): t for t in topics}
     labels = {}
     for i in range(6):

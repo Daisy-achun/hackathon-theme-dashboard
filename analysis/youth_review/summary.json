@@ -1,0 +1,106 @@
+{
+  "criteria_version": "2026-11-05-v1",
+  "scope": "local snapshot, semantic review of 1530 records; no new crawling",
+  "classification_method": "Explicit per-record human/LLM semantic judgments; extraction regex only selects display evidence, never assigns goal.",
+  "total": 1530,
+  "matched": 918,
+  "not_matched": 612,
+  "goals": {
+    "健康和生活": 115,
+    "不符合": 612,
+    "兴趣和体验": 129,
+    "情绪和心理": 102,
+    "学业和求职": 308,
+    "关系和社交": 133,
+    "其他": 104,
+    "个人理财": 27
+  },
+  "sources": {
+    "ax": {
+      "total": 222,
+      "matched": 129,
+      "not_matched": 93,
+      "goals": {
+        "健康和生活": 13,
+        "不符合": 93,
+        "兴趣和体验": 27,
+        "情绪和心理": 25,
+        "学业和求职": 25,
+        "关系和社交": 17,
+        "其他": 19,
+        "个人理财": 3
+      }
+    },
+    "ax26": {
+      "total": 244,
+      "matched": 151,
+      "not_matched": 93,
+      "goals": {
+        "健康和生活": 35,
+        "兴趣和体验": 26,
+        "不符合": 93,
+        "情绪和心理": 24,
+        "学业和求职": 21,
+        "个人理财": 12,
+        "关系和社交": 22,
+        "其他": 11
+      }
+    },
+    "hm": {
+      "total": 319,
+      "matched": 175,
+      "not_matched": 144,
+      "goals": {
+        "不符合": 144,
+        "健康和生活": 37,
+        "其他": 25,
+        "学业和求职": 58,
+        "兴趣和体验": 32,
+        "情绪和心理": 7,
+        "个人理财": 8,
+        "关系和社交": 8
+      }
+    },
+    "hm26": {
+      "total": 299,
+      "matched": 134,
+      "not_matched": 165,
+      "goals": {
+        "学业和求职": 47,
+        "不符合": 165,
+        "其他": 15,
+        "兴趣和体验": 12,
+        "健康和生活": 26,
+        "关系和社交": 24,
+        "情绪和心理": 7,
+        "个人理财": 3
+      }
+    },
+    "zh": {
+      "total": 434,
+      "matched": 324,
+      "not_matched": 110,
+      "goals": {
+        "情绪和心理": 39,
+        "学业和求职": 156,
+        "不符合": 110,
+        "兴趣和体验": 31,
+        "关系和社交": 59,
+        "其他": 34,
+        "健康和生活": 4,
+        "个人理财": 1
+      }
+    },
+    "pcgai": {
+      "total": 12,
+      "matched": 5,
+      "not_matched": 7,
+      "goals": {
+        "不符合": 7,
+        "关系和社交": 3,
+        "学业和求职": 1,
+        "兴趣和体验": 1
+      }
+    }
+  }
+}

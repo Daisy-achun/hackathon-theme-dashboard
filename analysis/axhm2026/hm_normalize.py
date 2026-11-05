@@ -1,7 +1,7 @@
 import json,pathlib,collections,hashlib,datetime,re
 D=pathlib.Path(__file__).parent;root=D.parent.parent
 labels={p['id']:p for p in json.loads((D/'hm_classification.json').read_text())}
-topics=json.loads((root/'app/data/topics.json').read_text())
+topics=json.loads((root/'app/data/topics_legacy15.json').read_text())
 raw=[];pages=[];sources={}
 for page in range(1,15):
  f=D/f'hm_gallery_page_{page:02}.json';x=json.loads(f.read_text())

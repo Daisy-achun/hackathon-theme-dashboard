@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8"/>
 <meta name="viewport" content="width=device-width, initial-scale=1"/>
-<title>高校黑客松 · 作品主题看板</title>
+<title>高校黑客松 · 青年需求产品看板</title>
 <link rel="stylesheet" href="./css/tokens.css"/>
 <link rel="stylesheet" href="./css/base.css"/>
 <link rel="stylesheet" href="./css/components.css"/>
@@ -11,8 +11,8 @@
 <body>
 <header class="top">
   <div class="brand">
-    <b>高校黑客松 · 作品主题看板</b>
-    <span>LLM 主题标注 · AX / HM 分年对照 + 知乎 + 腾讯PCG</span>
+    <b>高校黑客松 · 青年需求产品看板</b>
+    <span>大学生 / 年轻人 / 校园场景复筛 · 七个目标领域 + 不符合</span>
   </div>
   <nav class="tabs" id="tabs" aria-label="看板分区">
     <button type="button" data-tab="overview" class="active">总览图表</button>
@@ -24,31 +24,31 @@
   <section id="tab-overview" class="tab active">
     <div class="card">
       <div class="section-head">
-        <h2>口径与数据状态</h2>
+        <h2>青年需求 · 场景复筛</h2>
         <div class="seg-wrap">
           <div class="seg" id="src-seg" role="group" aria-label="赛事"></div>
         </div>
       </div>
-      <p class="hint">按作品标题与简介，用大模型打<strong>单一主主题</strong>标签（15 类互斥）。腾讯PCG 仅为<strong>获奖短名单</strong>（N=12），非全量投稿。</p>
+      <p class="hint">按产品实际功能复筛，归入<strong>七个目标领域</strong>或<strong>不符合</strong>，共 8 类。其他 = 相关但不属于六个具体领域；不符合 = 受众 / 场景不符或证据不足。全部作品保留，边界项目请结合卡片依据复核。</p>
       <div class="kpis" id="overview-kpis"></div>
     </div>
 
     <div class="card" id="topic-card">
-      <h2>作品主题分布 <span class="tag llm">LLM · 单选互斥</span></h2>
+      <h2>目标领域分布 <span class="tag llm">七个领域 + 不符合</span></h2>
       <p class="hint" id="topic-hint">对当前数据源内嵌作品按 topic 现场计数。分母 = 当前 N。</p>
-      <p class="topic-order-note">排序：按数量降序；分类体系固定为 15 类。</p>
+      <p class="topic-order-note">排序：按数量降序；八类互斥；不符合也计入总样本。</p>
       <div id="topic-bars"></div>
     </div>
 
     <div class="card" id="compare-card">
       <div class="section-head">
-        <h2><span id="compare-title">赛事对照 · 主题占比热力图</span> <span class="tag">行=15 主题 · 列=赛事</span></h2>
+        <h2><span id="compare-title">赛事对照 · 目标领域占比热力图</span> <span class="tag">行=8 类 · 列=赛事</span></h2>
         <div class="seg" id="compare-metric" role="group" aria-label="热力图统计口径">
           <button type="button" data-metric="share" class="active" aria-pressed="true">占比</button>
           <button type="button" data-metric="count" aria-pressed="false">数量</button>
         </div>
       </div>
-      <p class="hint" id="compare-hint">格子 = 该赛作品中该主题占比。深蓝更高；腾讯PCG 样本极小（获奖 12），占比波动大，仅供参考。</p>
+      <p class="hint" id="compare-hint">格子 = 该赛作品中该目标领域占比。深蓝更高；腾讯PCG 样本极小（获奖 12），占比波动大，仅供参考。</p>
       <div id="compare-bars"></div>
     </div>
   </section>
@@ -61,14 +61,14 @@
           <div class="seg" id="browse-src-seg" role="group" aria-label="赛事"></div>
         </div>
       </div>
-      <p class="hint">按 <strong>LLM 主题</strong>筛选；卡片展示主题标签，可选看官方 Theme/Track。</p>
+      <p class="hint">按<strong>目标领域</strong>筛选，或单独选择“不符合”。展开卡片的“筛选依据”查看原文、理由和旧分类。</p>
       <div id="chart-filter-chip" class="chart-filter-chip" aria-live="polite">
         <span id="chart-filter-text"></span>
         <button type="button" id="chart-filter-clear">清除筛选</button>
       </div>
       <div class="toolbar" id="browse-toolbar">
-        <input type="search" id="q" placeholder="搜索标题 / 简介 / 主题…" />
-        <select id="topic-filter" aria-label="主题"><option value="">全部主题</option></select>
+        <input type="search" id="q" placeholder="搜索标题 / 简介 / 目标领域…" />
+        <select id="topic-filter" aria-label="目标领域"><option value="">全部目标领域</option></select>
         <span class="count">显示 <b id="shown-n">0</b> / <span id="total-n">0</span></span>
       </div>
       <div id="work-grid" class="work-grid"></div>
@@ -82,7 +82,7 @@
   <section id="tab-events" class="tab">
     <div class="card">
       <h2>赛事说明</h2>
-      <p class="hint">精选有公开参赛数的场次。工程国赛与游戏／小程序／公益黑客松应分层看，勿混成假主题占比。</p>
+      <p class="hint">精选有公开参赛数的场次。工程国赛与游戏／小程序／公益黑客松应分层看，勿混成假目标领域占比。</p>
       <div class="cards" id="event-cards"></div>
     </div>
   </section>

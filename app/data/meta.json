@@ -1,7 +1,7 @@
 {
-  "title": "高校黑客松 · 作品主题看板",
-  "subtitle": "LLM 主题标注 · AX / HM 分年对照 + 知乎 + 腾讯PCG",
-  "topicMode": "LLM 15 类互斥",
+  "title": "高校黑客松 · 青年需求产品看板",
+  "subtitle": "大学生 / 年轻人 / 校园场景 · 七个目标领域 + 不符合",
+  "topicMode": "8类互斥：七个目标领域 + 不符合",
   "refTitles": {
     "ax": [
       "AdventureX Theme",

@@ -36,16 +36,16 @@ function sourceFullName(s) {
 }
 
 /**
- * 15 主题 × 多赛事 热力图（行=主题，列=赛事全称）。
+ * 15 目标领域 × 多赛事 热力图（行=目标领域，列=赛事全称）。
  * @param {HTMLElement} el
  */
 export function renderCompareHeatmap(el) {
   const isCount = store.compareMetric === "count";
   const metricName = isCount ? "数量" : "占比";
-  document.getElementById("compare-title").textContent = `赛事对照 · 主题${metricName}热力图`;
+  document.getElementById("compare-title").textContent = `赛事对照 · 目标领域${metricName}热力图`;
   document.getElementById("compare-hint").textContent = isCount
-    ? "格子 = 该赛该主题的作品数量（项）。深蓝表示数量更多；各赛样本规模不同，腾讯PCG 仅含获奖 12 项。"
-    : "格子 = 该赛作品中该主题占比。深蓝更高；腾讯PCG 样本极小（获奖 12），占比波动大，仅供参考。";
+    ? "格子 = 该赛该目标领域的作品数量（项）。深蓝表示数量更多；各赛样本规模不同，腾讯PCG 仅含获奖 12 项。"
+    : "格子 = 该赛作品中该目标领域占比。深蓝更高；腾讯PCG 样本极小（获奖 12），占比波动大，仅供参考。";
   document.querySelectorAll("#compare-metric button").forEach((btn) => {
     const active = btn.dataset.metric === (isCount ? "count" : "share");
     btn.classList.toggle("active", active);
@@ -112,8 +112,8 @@ export function renderCompareHeatmap(el) {
 
   el.innerHTML =
     `<div class="hm-wrap">` +
-      `<table class="hm-table hm-table--topics-rows" aria-label="多赛事主题${metricName}热力图">` +
-        `<thead><tr><th class="hm-corner" scope="col">主题 \\ 赛事</th>${head}</tr></thead>` +
+      `<table class="hm-table hm-table--topics-rows" aria-label="多赛事目标领域${metricName}热力图">` +
+        `<thead><tr><th class="hm-corner" scope="col">目标领域 \\ 赛事</th>${head}</tr></thead>` +
         `<tbody>${body}</tbody>` +
       `</table>` +
     `</div>` +
@@ -122,6 +122,6 @@ export function renderCompareHeatmap(el) {
         `<span class="hm-legend-label">低</span>${legend}<span class="hm-legend-label">高</span>` +
         `<span class="hm-legend-note">${isCount ? "色阶按作品数量（相对矩阵最大值着色）" : "色阶按各赛内占比（相对矩阵最大值着色）"}</span>` +
       `</div>` +
-      `<p class="limit-note">行 = 15 类 LLM 主题 · 列 = 各届赛事 · 点击格子可筛选对应主题（腾讯PCG 为获奖短名单 N=12）</p>` +
+      `<p class="limit-note">行 = 8 类（七个目标领域 + 不符合） · 列 = 各届赛事 · 点击格子可筛选对应目标领域（腾讯PCG 为获奖短名单 N=12）</p>` +
     `</div>`;
 }

@@ -290,3 +290,7 @@ tr.is-active-row .hm-row-name { color: var(--pri); }
   .hm-cell { height: 32px; }
   .hm-cell span { font-size: 10.5px; }
 }
+
+.review-evidence { margin-top: 12px; font-size: 12px; line-height: 1.7; }
+.review-evidence summary { cursor: pointer; color: var(--pri); }
+.review-evidence blockquote { margin: 8px 0; padding: 8px 10px; background: var(--line-soft); overflow-wrap: anywhere; }

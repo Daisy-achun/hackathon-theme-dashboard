@@ -17,7 +17,7 @@ function renderKpis(list) {
       const small = s.id === "pcgai" ? ' <small>获奖</small>' : "";
       return `<div class="kpi"><div class="k">${esc(label)}</div><div class="v">${count}${small}</div></div>`;
     }).join("") +
-    `<div class="kpi"><div class="k">Top 主题</div><div class="v" style="font-size:1rem">` +
+    `<div class="kpi"><div class="k">Top 目标领域</div><div class="v" style="font-size:1rem">` +
       (top ? `${esc(top[0])} <small>${top[1]}</small>` : "—") +
     `</div></div>`
   );
@@ -29,7 +29,7 @@ export function renderOverview() {
   const n = list.length;
   const topicRows = aggregateTopic(list, store.topics);
   document.getElementById("topic-hint").textContent =
-    `对「${srcLabel()}」内嵌作品按 LLM topic 现场计数（互斥）。分母 N=${n}。`;
+    `对「${srcLabel()}」内嵌作品按复筛类别计数（含不符合；分母为全部作品）。分母 N=${n}。`;
   renderBarRows(document.getElementById("topic-bars"), topicRows, { den: n, kind: "topic" });
   renderCompareHeatmap(document.getElementById("compare-bars"));
   renderKpis(list);

@@ -4,7 +4,7 @@
     "label": "AdventureX 2025",
     "short": "AX25",
     "color": "#2563eb",
-    "file": "works/ax.json",
+    "file": "works_youth/ax.json",
     "chipClass": "src",
     "chipLabel": "赛事·AdventureX 2025",
     "note": null
@@ -14,7 +14,7 @@
     "label": "AdventureX 2026",
     "short": "AX26",
     "color": "#1d4ed8",
-    "file": "works/ax26.json",
+    "file": "works_youth/ax26.json",
     "chipClass": "src",
     "chipLabel": "赛事·AdventureX 2026",
     "note": "按 advx-2026 赛事字段筛选，244 个公开项目"
@@ -24,7 +24,7 @@
     "label": "HackMIT 2025",
     "short": "HM25",
     "color": "#059669",
-    "file": "works/hm.json",
+    "file": "works_youth/hm.json",
     "chipClass": "src",
     "chipLabel": "赛事·HackMIT 2025",
     "note": null
@@ -34,7 +34,7 @@
     "label": "HackMIT 2026",
     "short": "HM26",
     "color": "#047857",
-    "file": "works/hm26.json",
+    "file": "works_youth/hm26.json",
     "chipClass": "src",
     "chipLabel": "赛事·HackMIT 2026",
     "note": "Plume hack-2026 公开画廊，299 个唯一项目与接口总数一致"
@@ -44,7 +44,7 @@
     "label": "知乎黑客松",
     "short": "知乎",
     "color": "#ea580c",
-    "file": "works/zh.json",
+    "file": "works_youth/zh.json",
     "chipClass": "src src-zh",
     "chipLabel": "赛事·知乎",
     "note": null
@@ -54,7 +54,7 @@
     "label": "腾讯PCG（获奖）",
     "short": "PCG",
     "color": "#7c3aed",
-    "file": "works/pcgai.json",
+    "file": "works_youth/pcgai.json",
     "chipClass": "src src-pc",
     "chipLabel": "赛事·腾讯PCG获奖",
     "note": "获奖短名单，非全量投稿"

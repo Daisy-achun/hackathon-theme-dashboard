@@ -161,7 +161,7 @@ def js_bundle() -> str:
         var small = s.id === "pcgai" ? ' <small>获奖</small>' : "";
         return '<div class="kpi"><div class="k">' + esc(label) + '</div><div class="v">' + count + small + "</div></div>";
       }).join("") +
-      '<div class="kpi"><div class="k">Top 主题</div><div class="v" style="font-size:1rem">' +
+      '<div class="kpi"><div class="k">Top 目标领域</div><div class="v" style="font-size:1rem">' +
         (top ? esc(top[0]) + " <small>" + top[1] + "</small>" : "—") + "</div></div>";
   }
   function heatBg(t) {
@@ -186,7 +186,7 @@ def js_bundle() -> str:
     var list = currentPool();
     var n = list.length;
     document.getElementById("topic-hint").textContent =
-      "对「" + srcLabel() + "」内嵌作品按 LLM topic 现场计数（互斥）。分母 N=" + n + "。";
+      "对「" + srcLabel() + "」内嵌作品按复筛类别计数（含不符合；分母为全部作品）。分母 N=" + n + "。";
     renderBarRows(document.getElementById("topic-bars"), aggregateTopic(list), { den: n, kind: "topic" });
     renderCompareHeatmap(document.getElementById("compare-bars"));
     renderKpis(list);
@@ -196,7 +196,7 @@ def js_bundle() -> str:
     var text = document.getElementById("chart-filter-text");
     var f = store.chartFilter;
     if (!f) { chip.classList.remove("show"); text.textContent = ""; return; }
-    text.textContent = "按主题筛选 · 「" + f.value + "」";
+    text.textContent = "按目标领域筛选 · 「" + f.value + "」";
     chip.classList.add("show");
   }
   function clearChartFilter(rerender) {
@@ -229,7 +229,7 @@ def js_bundle() -> str:
     var present = {};
     list.forEach(function (p) { if (p.topic) present[p.topic] = 1; });
     var keys = store.topics.filter(function (t) { return present[t]; });
-    topicSel.innerHTML = '<option value="">全部主题</option>' +
+    topicSel.innerHTML = '<option value="">全部目标领域</option>' +
       keys.map(function (t) { return '<option value="' + esc(t) + '">' + esc(t) + "</option>"; }).join("");
     if (cur && present[cur]) topicSel.value = cur;
     if (store.chartFilter && store.chartFilter.kind === "topic") topicSel.value = store.chartFilter.value;
@@ -239,47 +239,7 @@ def js_bundle() -> str:
     if (!meta) return '<span class="chip src">赛事</span>';
     return '<span class="chip ' + meta.chipClass + '">' + esc(meta.chipLabel) + "</span>";
   }
-  function renderBrowse() {
-    var list = currentPool();
-    fillFilters(list);
-    updateChartChip();
-    document.getElementById("total-n").textContent = list.length;
-    var q = (document.getElementById("q").value || "").trim().toLowerCase();
-    var topicF = document.getElementById("topic-filter").value;
-    var filtered = list.filter(function (p) {
-      if (topicF && p.topic !== topicF) return false;
-      if (!q) return true;
-      var hay = [p.title, p.desc, p.topic, p.event_theme, (p.tracks || []).join(" "), p.award, p.author].join(" ").toLowerCase();
-      return hay.indexOf(q) >= 0;
-    });
-    document.getElementById("shown-n").textContent = filtered.length;
-    var grid = document.getElementById("work-grid");
-    var empty = document.getElementById("browse-empty");
-    if (!filtered.length) { grid.hidden = true; empty.hidden = false; return; }
-    empty.hidden = true; grid.hidden = false;
-    grid.innerHTML = filtered.map(function (p) {
-      var img = p.cover
-        ? '<img src="' + esc(p.cover) + '" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.parentNode.innerHTML=\'<span>暂无封面</span>\'"/>'
-        : "<span>暂无封面</span>";
-      var topicChip = p.topic ? '<span class="chip theme">主题·' + esc(p.topic) + "</span>" : "";
-      var confChip = p.topic_conf === "low" ? '<span class="chip conf-low">置信·低</span>'
-        : (p.topic_conf === "mid" ? '<span class="chip conf-mid">置信·中</span>' : "");
-      var extra = [];
-      if (p.award) extra.push('<span class="chip">' + esc(p.award) + "</span>");
-      if (p.event_theme) extra.push('<span class="chip">官方·' + esc(p.event_theme) + "</span>");
-      (p.tracks || []).slice(0, 3).forEach(function (t) {
-        if (!t || t === "NO TRACK" || t === p.event_theme) return;
-        extra.push('<span class="chip">' + esc(t) + "</span>");
-      });
-      var chips = srcChip(p) + topicChip + confChip + extra.slice(0, 4).join("");
-      var link = p.url
-        ? '<a class="work-link" href="' + esc(p.url) + '" target="_blank" rel="noopener">打开原帖 →</a>'
-        : '<span class="work-link" style="color:var(--mute)">无原链接</span>';
-      return '<article class="work-card"><div class="work-cover">' + img + '</div><div class="work-body"><h4>' +
-        esc(p.title) + '</h4><p class="desc">' + esc(p.desc || "（无简介）") + '</p><div class="chips">' +
-        chips + "</div>" + link + "</div></article>";
-    }).join("");
-  }
+  /* Shared browse renderer inserted below. */
   function renderEvents() {
     document.getElementById("event-cards").innerHTML = store.events.map(function (e) {
       return '<div class="ev-card"><h4>' + esc(e.name) + '</h4><div class="meta">' + esc(e.meta) +
@@ -305,7 +265,7 @@ def js_bundle() -> str:
   mountSourceSegments();
   var footer = document.querySelector("footer.page");
   if (footer) {
-    footer.innerHTML = "离线单文件 · 由 scripts/build_bundle.py 从 app/ 生成 · LLM 15 类主题<br/>" +
+    footer.innerHTML = "离线单文件 · 由 scripts/build_bundle.py 从 app/ 生成 · 七个目标领域 + 不符合<br/>" +
       store.sources.map(function (s) {
         var n = (store.worksBySrc[s.id] || []).length;
         var label = s.id === "zh" ? "知乎" : s.id === "pcgai" ? "腾讯PCG获奖" : s.label;
@@ -368,6 +328,9 @@ def js_bundle() -> str:
     heatmap = read(APP / "js" / "ui" / "heatmap.js")
     renderer = heatmap[heatmap.index("export function renderCompareHeatmap"):].replace("export function", "function", 1)
     runtime = runtime.replace("  /* Heatmap renderer inserted from app/js/ui/heatmap.js below. */", renderer)
+    browse = read(APP / "js" / "ui" / "browse.js")
+    browse = browse[browse.index("export function renderBrowse"):browse.index("export { updateChartChip }")].replace("export function", "function", 1)
+    runtime = runtime.replace("  /* Shared browse renderer inserted below. */", browse)
     return boot + "\n" + runtime
 
 
@@ -385,7 +348,7 @@ def main() -> None:
 <head>
 <meta charset="utf-8"/>
 <meta name="viewport" content="width=device-width, initial-scale=1"/>
-<title>高校黑客松 · 作品主题看板</title>
+<title>高校黑客松 · 青年需求产品看板</title>
 <style>
 {css_bundle()}
 </style>

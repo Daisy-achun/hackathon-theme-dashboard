@@ -92,7 +92,7 @@ async function main() {
   const footer = document.querySelector("footer.page");
   if (footer) {
     footer.innerHTML =
-      `模块化看板 · LLM 15 类主题 · ` +
+      `模块化看板 · 七个目标领域 + 不符合 · ` +
       store.sources.map((s, i) => {
         const label = s.id === "zh" ? "知乎" : s.id === "pcgai" ? "腾讯PCG获奖" : s.label;
         return `${label} ${counts[i]}`;

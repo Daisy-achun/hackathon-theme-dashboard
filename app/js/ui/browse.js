@@ -10,7 +10,7 @@ function updateChartChip() {
     text.textContent = "";
     return;
   }
-  text.textContent = `按主题筛选 · 「${f.value}」`;
+  text.textContent = `按目标领域筛选 · 「${f.value}」`;
   chip.classList.add("show");
 }
 
@@ -20,7 +20,7 @@ function fillFilters(list) {
   const present = Object.create(null);
   list.forEach((p) => { if (p.topic) present[p.topic] = 1; });
   const keys = store.topics.filter((t) => present[t]);
-  topicSel.innerHTML = '<option value="">全部主题</option>' +
+  topicSel.innerHTML = '<option value="">全部目标领域</option>' +
     keys.map((t) => `<option value="${esc(t)}">${esc(t)}</option>`).join("");
   if (cur && present[cur]) topicSel.value = cur;
   if (store.chartFilter && store.chartFilter.kind === "topic") {
@@ -67,7 +67,7 @@ export function renderBrowse() {
     const img = p.cover
       ? `<img src="${esc(p.cover)}" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.parentNode.innerHTML='<span>暂无封面</span>'"/>`
       : "<span>暂无封面</span>";
-    const topicChip = p.topic ? `<span class="chip theme">主题·${esc(p.topic)}</span>` : "";
+    const topicChip = p.topic ? `<span class="chip theme">目标领域·${esc(p.topic)}</span>` : "";
     const confChip = p.topic_conf === "low"
       ? '<span class="chip conf-low">置信·低</span>'
       : (p.topic_conf === "mid" ? '<span class="chip conf-mid">置信·中</span>' : "");
@@ -88,6 +88,10 @@ export function renderBrowse() {
       `<h4>${esc(p.title)}</h4>` +
       `<p class="desc">${esc(p.desc || "（无简介）")}</p>` +
       `<div class="chips">${chips}</div>${link}` +
+      `<details class="review-evidence"><summary>筛选依据</summary>` +
+      `<p>${esc(p.youth_reason || "")}</p><p><strong>判定依据：</strong>${esc(p.youth_basis || "")}</p>` +
+      `<blockquote>${esc(p.youth_evidence || "（缺少实质说明，待补充）")}</blockquote>` +
+      `<p>原分类：${esc(p.previous_topic || "—")} · 复筛置信度：${esc(p.topic_conf || "mid")}</p></details>` +
       `</div></article>`;
   }).join("");
 }
