@@ -41,12 +41,12 @@
   },
   {
     "id": "zh",
-    "label": "知乎黑客松",
-    "short": "知乎",
+    "label": "知乎校园黑客松",
+    "short": "知乎校园",
     "color": "#ea580c",
     "file": "works_youth/zh.json",
     "chipClass": "src src-zh",
-    "chipLabel": "赛事·知乎",
+    "chipLabel": "赛事·知乎校园黑客松",
     "note": null
   },
   {

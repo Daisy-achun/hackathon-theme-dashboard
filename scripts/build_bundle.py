@@ -157,7 +157,7 @@ def js_bundle() -> str:
       '<div class="kpi"><div class="k">当前 N</div><div class="v">' + n + ' <small>作品</small></div></div>' +
       store.sources.map(function (s) {
         var count = list.filter(function (p) { return p.src === s.id; }).length;
-        var label = s.id === "zh" ? "知乎" : s.id === "pcgai" ? "腾讯PCG" : s.label;
+        var label = s.id === "zh" ? "知乎校园黑客松" : s.id === "pcgai" ? "腾讯PCG" : s.label;
         var small = s.id === "pcgai" ? ' <small>获奖</small>' : "";
         return '<div class="kpi"><div class="k">' + esc(label) + '</div><div class="v">' + count + small + "</div></div>";
       }).join("") +
@@ -177,7 +177,7 @@ def js_bundle() -> str:
   function sourceFullName(s) {
     if (s.id === "ax") return s.label;
     if (s.id === "hm") return s.label;
-    if (s.id === "zh") return "知乎黑客松";
+    if (s.id === "zh") return "知乎校园黑客松";
     if (s.id === "pcgai") return "腾讯PCG校园AI产品创意大赛";
     return s.label || s.short || s.id;
   }
@@ -268,7 +268,7 @@ def js_bundle() -> str:
     footer.innerHTML = "离线单文件 · 由 scripts/build_bundle.py 从 app/ 生成 · 青年需求 · 七个目标领域<br/>" +
       store.sources.map(function (s) {
         var n = (store.worksBySrc[s.id] || []).length;
-        var label = s.id === "zh" ? "知乎" : s.id === "pcgai" ? "腾讯PCG获奖" : s.label;
+        var label = s.id === "zh" ? "知乎校园黑客松" : s.id === "pcgai" ? "腾讯PCG获奖" : s.label;
         return label + " " + n;
       }).join(" + ");
   }

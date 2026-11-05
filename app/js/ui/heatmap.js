@@ -30,7 +30,7 @@ function heatText(t) {
 function sourceFullName(s) {
   if (s.id === "ax") return s.label;
   if (s.id === "hm") return s.label;
-  if (s.id === "zh") return "知乎黑客松";
+  if (s.id === "zh") return "知乎校园黑客松";
   if (s.id === "pcgai") return "腾讯PCG校园AI产品创意大赛";
   return s.label || s.short || s.id;
 }

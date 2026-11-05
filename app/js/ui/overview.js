@@ -13,7 +13,7 @@ function renderKpis(list) {
     `<div class="kpi"><div class="k">当前 N</div><div class="v">${n} <small>作品</small></div></div>` +
     store.sources.map((s) => {
       const count = list.filter((p) => p.src === s.id).length;
-      const label = s.id === "zh" ? "知乎" : s.id === "pcgai" ? "腾讯PCG" : s.label;
+      const label = s.id === "zh" ? "知乎校园黑客松" : s.id === "pcgai" ? "腾讯PCG" : s.label;
       const small = s.id === "pcgai" ? ' <small>获奖</small>' : "";
       return `<div class="kpi"><div class="k">${esc(label)}</div><div class="v">${count}${small}</div></div>`;
     }).join("") +
