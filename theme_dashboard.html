@@ -414,7 +414,7 @@ tr.is-active-row .hm-row-name { color: var(--pri); }
           <button type="button" data-metric="count" aria-pressed="false">数量</button>
         </div>
       </div>
-      <p class="hint" id="compare-hint">格子 = 该赛作品中该目标领域占比。深蓝更高；腾讯PCG 样本极小（获奖 12），占比波动大，仅供参考。</p>
+      <p class="hint" id="compare-hint">格子 = 该赛作品中该目标领域占比。深蓝更高；分母为该赛符合条件的作品数。</p>
       <div id="compare-bars"></div>
     </div>
   </section>
@@ -535,18 +535,21 @@ window.__DASHBOARD_BOOT__ = {"topics": ["学业和求职", "关系和社交", "�
       btn.classList.toggle("active", btn.getAttribute("data-src") === src);
     });
   }
-  function mountSourceSegments() {
-    var html = '<button type="button" data-src="both" class="active">全部赛事</button>' +
-      store.sources.map(function (s) {
-        var note = s.id === "pcgai" ? '<span class="note-pill">获奖12</span>' : "";
-        var label = s.id === "pcgai" ? "腾讯PCG" : s.label;
-        return '<button type="button" data-src="' + esc(s.id) + '">' + esc(label) + note + "</button>";
-      }).join("");
-    ["src-seg", "browse-src-seg"].forEach(function (id) {
-      var el = document.getElementById(id);
-      if (el) el.innerHTML = html;
-    });
-  }
+function mountSourceSegments() {
+  ["src-seg", "browse-src-seg"].forEach((id) => {
+    const sources = store.sources.filter((s) => id !== "src-seg" || s.id !== "pcgai");
+    const html = [
+      `<button type="button" data-src="both" class="active">全部赛事</button>`,
+      ...sources.map((s) => {
+        const note = s.id === "pcgai" ? '<span class="note-pill">获奖12</span>' : "";
+        return `<button type="button" data-src="${esc(s.id)}">${esc(s.label)}${note}</button>`;
+      }),
+    ].join("");
+    const el = document.getElementById(id);
+    if (el) el.innerHTML = html;
+  });
+}
+
   function renderKpis(list) {
     var n = list.length;
     var rows = aggregateTopic(list).filter(function (r) { return r[0] !== "不符合"; });
@@ -555,7 +558,7 @@ window.__DASHBOARD_BOOT__ = {"topics": ["学业和求职", "关系和社交", "�
     var low = list.filter(function (p) { return p.topic_conf === "low"; }).length;
     document.getElementById("overview-kpis").innerHTML =
       '<div class="kpi"><div class="k">当前 N</div><div class="v">' + n + ' <small>作品</small></div></div>' +
-      store.sources.map(function (s) {
+      store.sources.filter(function (s) { return s.id !== "pcgai"; }).map(function (s) {
         var count = list.filter(function (p) { return p.src === s.id; }).length;
         var label = s.id === "zh" ? "知乎校园黑客松" : s.id === "pcgai" ? "腾讯PCG" : s.label;
         var small = s.id === "pcgai" ? ' <small>获奖</small>' : "";
@@ -586,15 +589,15 @@ function renderCompareHeatmap(el) {
   const metricName = isCount ? "数量" : "占比";
   document.getElementById("compare-title").textContent = `赛事对照 · 目标领域${metricName}热力图`;
   document.getElementById("compare-hint").textContent = isCount
-    ? "格子 = 该赛该目标领域的作品数量（项）。深蓝表示数量更多；各赛样本规模不同，腾讯PCG 纳入 5 项相关获奖作品。"
-    : "格子 = 该赛符合条件作品中该目标领域占比。深蓝更高；腾讯PCG 仅纳入相关的 5 项获奖作品，占比波动大，仅供参考。";
+    ? "格子 = 该赛该目标领域的作品数量（项）。深蓝表示数量更多；各赛样本规模不同。"
+    : "格子 = 该赛符合条件作品中该目标领域占比。深蓝更高；分母为该赛符合条件的作品数。";
   document.querySelectorAll("#compare-metric button").forEach((btn) => {
     const active = btn.dataset.metric === (isCount ? "count" : "share");
     btn.classList.toggle("active", active);
     btn.setAttribute("aria-pressed", String(active));
   });
   const topics = store.topics.filter((t) => t !== "不符合");
-  const pools = store.sources.map((s) => ({
+  const pools = store.sources.filter((s) => s.id !== "pcgai").map((s) => ({
     id: s.id,
     name: sourceFullName(s),
     list: (store.worksBySrc[s.id] || []).filter((p) => p.topic !== "不符合"),
@@ -664,15 +667,16 @@ function renderCompareHeatmap(el) {
         `<span class="hm-legend-label">低</span>${legend}<span class="hm-legend-label">高</span>` +
         `<span class="hm-legend-note">${isCount ? "色阶按作品数量（相对矩阵最大值着色）" : "色阶按各赛内占比（相对矩阵最大值着色）"}</span>` +
       `</div>` +
-      `<p class="limit-note">行 = 七个目标领域 · 列 = 各届赛事 · 点击格子可筛选对应目标领域（分母为各赛符合条件作品；腾讯PCG 仅为获奖短名单）</p>` +
+      `<p class="limit-note">行 = 七个目标领域 · 列 = 各届赛事 · 点击格子可筛选对应目标领域（分母为各赛符合条件作品）</p>` +
     `</div>`;
 }
 
   function renderOverview() {
-    var list = currentPool().filter(function (p) { return p.topic !== "不符合"; });
+    var pool = store.src === "pcgai" ? store.sources.flatMap(function (s) { return store.worksBySrc[s.id] || []; }) : currentPool();
+    var list = pool.filter(function (p) { return p.topic !== "不符合" && p.src !== "pcgai"; });
     var n = list.length;
     document.getElementById("topic-hint").textContent =
-      "对「" + srcLabel() + "」内嵌作品按七个目标领域计数（分母仅含符合条件的作品）。分母 N=" + n + "。";
+      "对「" + (store.src === "pcgai" ? "全部统计赛事" : srcLabel()) + "」内嵌作品按七个目标领域计数（分母仅含符合条件的作品）。分母 N=" + n + "。";
     renderBarRows(document.getElementById("topic-bars"), aggregateTopic(list).filter(function (r) { return r[0] !== "不符合"; }), { den: n, kind: "topic" });
     renderCompareHeatmap(document.getElementById("compare-bars"));
     renderKpis(list);
@@ -812,14 +816,7 @@ function renderBrowse() {
 
   mountSourceSegments();
   var footer = document.querySelector("footer.page");
-  if (footer) {
-    footer.innerHTML = "离线单文件 · 由 scripts/build_bundle.py 从 app/ 生成 · 青年需求 · 七个目标领域<br/>" +
-      store.sources.map(function (s) {
-        var n = (store.worksBySrc[s.id] || []).length;
-        var label = s.id === "zh" ? "知乎校园黑客松" : s.id === "pcgai" ? "腾讯PCG获奖" : s.label;
-        return label + " " + n;
-      }).join(" + ");
-  }
+  if (footer) footer.textContent = "青年需求 · 七个目标领域 · 原始作品与筛选依据见原帖浏览";
   document.getElementById("tabs").addEventListener("click", function (e) {
     var btn = e.target.closest("button[data-tab]");
     if (!btn) return;

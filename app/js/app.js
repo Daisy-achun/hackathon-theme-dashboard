@@ -88,17 +88,8 @@ async function main() {
 
   mountSourceSegments();
 
-  const counts = store.sources.map((s) => (store.worksBySrc[s.id] || []).length);
   const footer = document.querySelector("footer.page");
-  if (footer) {
-    footer.innerHTML =
-      `模块化看板 · 青年需求 · 七个目标领域 · ` +
-      store.sources.map((s, i) => {
-        const label = s.id === "zh" ? "知乎" : s.id === "pcgai" ? "腾讯PCG获奖" : s.label;
-        return `${label} ${counts[i]}`;
-      }).join(" + ") +
-      `<br/>标注字段：topic（主分类）· topic_conf · 腾讯PCG 非全量投稿`;
-  }
+  if (footer) footer.textContent = "青年需求 · 七个目标领域 · 原始作品与筛选依据见原帖浏览";
 
   renderEvents();
   bindInteractions();

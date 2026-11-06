@@ -57,15 +57,15 @@ export function applyChartFilter(kind, value) {
 
 /** Build source segment buttons from sources.json */
 export function mountSourceSegments() {
-  const html = [
-    `<button type="button" data-src="both" class="active">全部赛事</button>`,
-    ...store.sources.map((s) => {
-      const note = s.id === "pcgai" ? '<span class="note-pill">获奖12</span>' : "";
-      const label = s.id === "pcgai" ? "腾讯PCG" : s.label;
-      return `<button type="button" data-src="${esc(s.id)}">${esc(label)}${note}</button>`;
-    }),
-  ].join("");
   ["src-seg", "browse-src-seg"].forEach((id) => {
+    const sources = store.sources.filter((s) => id !== "src-seg" || s.id !== "pcgai");
+    const html = [
+      `<button type="button" data-src="both" class="active">全部赛事</button>`,
+      ...sources.map((s) => {
+        const note = s.id === "pcgai" ? '<span class="note-pill">获奖12</span>' : "";
+        return `<button type="button" data-src="${esc(s.id)}">${esc(s.label)}${note}</button>`;
+      }),
+    ].join("");
     const el = document.getElementById(id);
     if (el) el.innerHTML = html;
   });

@@ -44,15 +44,15 @@ export function renderCompareHeatmap(el) {
   const metricName = isCount ? "数量" : "占比";
   document.getElementById("compare-title").textContent = `赛事对照 · 目标领域${metricName}热力图`;
   document.getElementById("compare-hint").textContent = isCount
-    ? "格子 = 该赛该目标领域的作品数量（项）。深蓝表示数量更多；各赛样本规模不同，腾讯PCG 纳入 5 项相关获奖作品。"
-    : "格子 = 该赛符合条件作品中该目标领域占比。深蓝更高；腾讯PCG 仅纳入相关的 5 项获奖作品，占比波动大，仅供参考。";
+    ? "格子 = 该赛该目标领域的作品数量（项）。深蓝表示数量更多；各赛样本规模不同。"
+    : "格子 = 该赛符合条件作品中该目标领域占比。深蓝更高；分母为该赛符合条件的作品数。";
   document.querySelectorAll("#compare-metric button").forEach((btn) => {
     const active = btn.dataset.metric === (isCount ? "count" : "share");
     btn.classList.toggle("active", active);
     btn.setAttribute("aria-pressed", String(active));
   });
   const topics = store.topics.filter((t) => t !== "不符合");
-  const pools = store.sources.map((s) => ({
+  const pools = store.sources.filter((s) => s.id !== "pcgai").map((s) => ({
     id: s.id,
     name: sourceFullName(s),
     list: (store.worksBySrc[s.id] || []).filter((p) => p.topic !== "不符合"),
@@ -122,6 +122,6 @@ export function renderCompareHeatmap(el) {
         `<span class="hm-legend-label">低</span>${legend}<span class="hm-legend-label">高</span>` +
         `<span class="hm-legend-note">${isCount ? "色阶按作品数量（相对矩阵最大值着色）" : "色阶按各赛内占比（相对矩阵最大值着色）"}</span>` +
       `</div>` +
-      `<p class="limit-note">行 = 七个目标领域 · 列 = 各届赛事 · 点击格子可筛选对应目标领域（分母为各赛符合条件作品；腾讯PCG 仅为获奖短名单）</p>` +
+      `<p class="limit-note">行 = 七个目标领域 · 列 = 各届赛事 · 点击格子可筛选对应目标领域（分母为各赛符合条件作品）</p>` +
     `</div>`;
 }

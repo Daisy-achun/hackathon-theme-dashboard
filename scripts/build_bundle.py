@@ -135,18 +135,7 @@ def js_bundle() -> str:
       btn.classList.toggle("active", btn.getAttribute("data-src") === src);
     });
   }
-  function mountSourceSegments() {
-    var html = '<button type="button" data-src="both" class="active">全部赛事</button>' +
-      store.sources.map(function (s) {
-        var note = s.id === "pcgai" ? '<span class="note-pill">获奖12</span>' : "";
-        var label = s.id === "pcgai" ? "腾讯PCG" : s.label;
-        return '<button type="button" data-src="' + esc(s.id) + '">' + esc(label) + note + "</button>";
-      }).join("");
-    ["src-seg", "browse-src-seg"].forEach(function (id) {
-      var el = document.getElementById(id);
-      if (el) el.innerHTML = html;
-    });
-  }
+  /* Shared source segments inserted below. */
   function renderKpis(list) {
     var n = list.length;
     var rows = aggregateTopic(list).filter(function (r) { return r[0] !== "不符合"; });
@@ -155,7 +144,7 @@ def js_bundle() -> str:
     var low = list.filter(function (p) { return p.topic_conf === "low"; }).length;
     document.getElementById("overview-kpis").innerHTML =
       '<div class="kpi"><div class="k">当前 N</div><div class="v">' + n + ' <small>作品</small></div></div>' +
-      store.sources.map(function (s) {
+      store.sources.filter(function (s) { return s.id !== "pcgai"; }).map(function (s) {
         var count = list.filter(function (p) { return p.src === s.id; }).length;
         var label = s.id === "zh" ? "知乎校园黑客松" : s.id === "pcgai" ? "腾讯PCG" : s.label;
         var small = s.id === "pcgai" ? ' <small>获奖</small>' : "";
@@ -183,10 +172,11 @@ def js_bundle() -> str:
   }
   /* Heatmap renderer inserted from app/js/ui/heatmap.js below. */
   function renderOverview() {
-    var list = currentPool().filter(function (p) { return p.topic !== "不符合"; });
+    var pool = store.src === "pcgai" ? store.sources.flatMap(function (s) { return store.worksBySrc[s.id] || []; }) : currentPool();
+    var list = pool.filter(function (p) { return p.topic !== "不符合" && p.src !== "pcgai"; });
     var n = list.length;
     document.getElementById("topic-hint").textContent =
-      "对「" + srcLabel() + "」内嵌作品按七个目标领域计数（分母仅含符合条件的作品）。分母 N=" + n + "。";
+      "对「" + (store.src === "pcgai" ? "全部统计赛事" : srcLabel()) + "」内嵌作品按七个目标领域计数（分母仅含符合条件的作品）。分母 N=" + n + "。";
     renderBarRows(document.getElementById("topic-bars"), aggregateTopic(list).filter(function (r) { return r[0] !== "不符合"; }), { den: n, kind: "topic" });
     renderCompareHeatmap(document.getElementById("compare-bars"));
     renderKpis(list);
@@ -264,14 +254,7 @@ def js_bundle() -> str:
 
   mountSourceSegments();
   var footer = document.querySelector("footer.page");
-  if (footer) {
-    footer.innerHTML = "离线单文件 · 由 scripts/build_bundle.py 从 app/ 生成 · 青年需求 · 七个目标领域<br/>" +
-      store.sources.map(function (s) {
-        var n = (store.worksBySrc[s.id] || []).length;
-        var label = s.id === "zh" ? "知乎校园黑客松" : s.id === "pcgai" ? "腾讯PCG获奖" : s.label;
-        return label + " " + n;
-      }).join(" + ");
-  }
+  if (footer) footer.textContent = "青年需求 · 七个目标领域 · 原始作品与筛选依据见原帖浏览";
   document.getElementById("tabs").addEventListener("click", function (e) {
     var btn = e.target.closest("button[data-tab]");
     if (!btn) return;
@@ -331,6 +314,9 @@ def js_bundle() -> str:
     browse = read(APP / "js" / "ui" / "browse.js")
     browse = browse[browse.index("export function renderBrowse"):browse.index("export { updateChartChip }")].replace("export function", "function", 1)
     runtime = runtime.replace("  /* Shared browse renderer inserted below. */", browse)
+    segments = read(APP / "js" / "ui" / "shell.js")
+    segments = segments[segments.index("export function mountSourceSegments"):].replace("export function", "function", 1)
+    runtime = runtime.replace("  /* Shared source segments inserted below. */", segments)
     return boot + "\n" + runtime
 
 
