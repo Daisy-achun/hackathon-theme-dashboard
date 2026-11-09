@@ -41,21 +41,25 @@ export function renderBrowse() {
   document.getElementById("total-n").textContent = String(list.length);
 
   const q = (document.getElementById("q").value || "").trim().toLowerCase();
+  // Ignore case, full-width forms, spacing and punctuation in mixed-language names.
+  const normalize = (value) => String(value || "").normalize("NFKC").toLowerCase().replace(/[^\p{L}\p{N}]/gu, "");
+  const terms = q.split(/\s+/u).map(normalize).filter(Boolean);
   const topicF = document.getElementById("topic-filter").value;
   const filtered = list.filter((p) => {
     if (topicF && p.topic !== topicF) return false;
     if (!q) return true;
     const hay = [
-      p.title, p.desc, p.topic, p.event_theme,
+      p.title, p.desc, p.topic, p.event_theme, p.previous_topic, p.youth_reason, p.youth_evidence,
       (p.tracks || []).join(" "), p.award, p.author,
     ].join(" ").toLowerCase();
-    return hay.includes(q);
+    return terms.every((term) => normalize(hay).includes(term));
   });
 
   document.getElementById("shown-n").textContent = String(filtered.length);
   const grid = document.getElementById("work-grid");
   const empty = document.getElementById("browse-empty");
   if (!filtered.length) {
+    grid.innerHTML = "";
     grid.hidden = true;
     empty.hidden = false;
     return;

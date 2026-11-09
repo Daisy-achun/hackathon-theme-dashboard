@@ -37,3 +37,6 @@ footer.page { margin-top: 20px; text-align: center; color: var(--mute); font-siz
 @media (max-width: 860px) {
   main { padding-left: 14px; padding-right: 14px; }
 }
+
+/* Component display rules must not override the hidden state. */
+[hidden] { display: none !important; }
